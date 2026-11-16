@@ -1,29 +1,35 @@
 (kicad_sch
-	(version 20231120)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "8.0")
+	(generator_version "10.0")
 	(uuid "8ef12b84-4556-413e-8e5a-ce52402aeac0")
 	(paper "A4")
 	(title_block
-		(title "Homekey PCB ESP32C3")
-		(date "2024-07-03")
+		(title "Homekey PCB ESP32S3")
+		(date "2026-11-11")
 		(rev "Rev A")
 	)
 	(lib_symbols)
 	(sheet
 		(at 100.33 31.75)
 		(size 17.78 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "18dde409-6af5-4dc2-8e7a-03cef80bd424")
 		(property "Sheetname" "NFC"
 			(at 100.33 31.0384 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33,6 +39,8 @@
 		)
 		(property "Sheetfile" "NFC.kicad_sch"
 			(at 100.33 43.7646 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -51,17 +59,23 @@
 	(sheet
 		(at 129.54 31.75)
 		(size 20.32 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "41d98d3b-40e8-42b4-9eac-bd82a45a039c")
 		(property "Sheetname" "ESP32"
 			(at 129.54 31.0384 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -71,6 +85,8 @@
 		)
 		(property "Sheetfile" "ESP32.kicad_sch"
 			(at 129.54 43.7646 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -89,17 +105,23 @@
 	(sheet
 		(at 160.02 31.75)
 		(size 19.05 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "e280ed20-7e15-4ef2-ac9d-516095406e26")
 		(property "Sheetname" "Power"
 			(at 160.02 31.0384 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -109,6 +131,8 @@
 		)
 		(property "Sheetfile" "Power.kicad_sch"
 			(at 160.02 43.7646 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -129,4 +153,5 @@
 			(page "1")
 		)
 	)
+	(embedded_fonts no)
 )

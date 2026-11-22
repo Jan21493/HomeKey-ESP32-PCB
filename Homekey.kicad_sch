@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Homekey PCB ESP32S3")
-		(date "2026-11-11")
+		(date "2026-11-17")
 		(rev "Rev A")
 	)
 	(lib_symbols)
@@ -144,6 +144,52 @@
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0"
 					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 190.5 31.75)
+		(size 17.78 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f2224717-5a5a-458b-8809-3eafe98a3433")
+		(property "Sheetname" "Ethernet"
+			(at 190.5 31.0384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Ethernet.kicad_sch"
+			(at 190.5 43.7646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Homekey"
+				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0"
+					(page "5")
 				)
 			)
 		)

@@ -87,14 +87,6 @@
         [
           "solder_mask_bridge|159800000|65750000|5baa6feb-68e0-48b4-8ee8-ee831034b5e2|5299090e-27ec-4b7f-ae0c-fae18b86d9bd",
           ""
-        ],
-        [
-          "starved_thermal|181225000|77850000|de1f06c0-d8d2-4572-b67f-a02747c76fdc|8a361eea-7880-4305-a10b-44d6c459a4fc|F.Cu",
-          ""
-        ],
-        [
-          "starved_thermal|183250000|82125000|de1f06c0-d8d2-4572-b67f-a02747c76fdc|263a9f7a-42b5-42b7-bce1-95040ad61168|F.Cu",
-          ""
         ]
       ],
       "meta": {
@@ -646,41 +638,77 @@
           "group_by": false,
           "label": "Manufacturer",
           "name": "Manufacturer",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Mouser",
-          "name": "Mouser",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Note",
           "name": "Note",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "PN",
-          "name": "PN",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Part No",
-          "name": "Part No",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Description",
           "name": "Description",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MFR Part No",
+          "name": "MFR Part No",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Tolerance",
+          "name": "Tolerance",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer_Name",
+          "name": "Manufacturer_Name",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer_Part_Number",
+          "name": "Manufacturer_Part_Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser Part Number",
+          "name": "Mouser Part Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser Price/Stock",
+          "name": "Mouser Price/Stock",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Height",
+          "name": "Height",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Arrow Price/Stock",
+          "name": "Arrow Price/Stock",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Arrow Part Number",
+          "name": "Arrow Part Number",
+          "show": false
         }
       ],
       "filter_string": "",
-      "group_symbols": true,
+      "group_symbols": false,
       "include_excluded_from_bom": false,
       "name": "",
       "sort_asc": true,
@@ -744,7 +772,7 @@
         "uuid": "8ef12b84-4556-413e-8e5a-ce52402aeac0"
       }
     ],
-    "used_designators": "#FLG1-6,#PWR22-23,#PWR33,#PWR53-69,C2,C29,C31,C35-44,D4-6,FB2,J4-6,L4,R16-20,SW2,U3,U5-6",
+    "used_designators": "#FLG1-13,#PWR22-31,#PWR33-34,#PWR53-101,C2-3,C24-29,C31,C35-58,D4-6,FB2-4,IC1,J4-7,L3-5,R16-36,SEL2-3,SW2,U3,U5-6,Y2",
     "variants": []
   },
   "sheets": [
@@ -763,9 +791,15 @@
     [
       "e280ed20-7e15-4ef2-ac9d-516095406e26",
       "Power"
+    ],
+    [
+      "f2224717-5a5a-458b-8809-3eafe98a3433",
+      "Ethernet"
     ]
   ],
-  "text_variables": {},
+  "text_variables": {
+    "PAGESETUP": "Record=PageOptions¦CenterHorizontal=True¦CenterVertical=True¦PrintScale=0.97¦XCorrection=1.00¦YCorrection=1.00¦PrintKind=1¦BorderSize=5000000¦LeftOffset=0¦BottomOffset=0¦Orientation=2¦PaperLength=1000¦PaperWidth=1000¦Scale=100¦PaperSource=7¦PrintQuality=-3¦MediaType=1¦DitherType=10¦PrintScaleMode=1¦PaperKind=A4¦PaperIndex=9"
+  },
   "tuning_profiles": {
     "meta": {
       "version": 0

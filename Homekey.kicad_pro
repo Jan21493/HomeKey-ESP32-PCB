@@ -70,25 +70,14 @@
           "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
-      "drc_exclusions": [
-        [
-          "items_not_allowed|192400000|105100000|8c8be27d-6737-4040-8fd5-c9b56376f4c3|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "solder_mask_bridge|156550000|65750000|16654ff5-7534-48f6-a180-eef14b33599d|dd226416-a62f-4ea2-a048-4909badf4f13",
-          ""
-        ],
-        [
-          "solder_mask_bridge|159050000|63850000|68f0f20f-d671-4287-b800-2f356d14c543|5aa045a8-706b-41ac-8f08-91ce3a5bc8ab",
-          ""
-        ],
-        [
-          "solder_mask_bridge|159800000|65750000|5baa6feb-68e0-48b4-8ee8-ee831034b5e2|5299090e-27ec-4b7f-ae0c-fae18b86d9bd",
-          ""
-        ]
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
       ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -230,7 +219,12 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -257,7 +251,12 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        }
+      ],
       "zones_allow_external_fillets": false,
       "zones_use_no_outline": true
     },

@@ -152,8 +152,8 @@
 		(at 190.5 31.75)
 		(size 17.78 11.43)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
+		(in_bom no)
+		(on_board no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(stroke

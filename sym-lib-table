@@ -1,4 +1,5 @@
 (sym_lib_table
 	(version 7)
 	(lib (name "USR-ES1") (type "KiCad") (uri "${KIPRJMOD}/Libraries/USR-ES1.kicad_sym") (options "") (descr ""))
+	(lib (name "WIZnet") (type "KiCad") (uri "${KIPRJMOD}/Libraries/WIZnet.kicad_sym") (options "") (descr ""))
 )

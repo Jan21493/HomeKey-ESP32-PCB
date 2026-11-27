@@ -2467,7 +2467,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "USRES1"
+			(property "Footprint" "USR-ES1:USR-ES1"
 				(at 26.67 -94.92 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2514,7 +2514,7 @@
 					(justify left top)
 				)
 			)
-			(property "Manufacturer_Name" "Smart Electronics"
+			(property "Manufacturer" "Jinan USR IOT Technology Co., Ltd. "
 				(at 26.67 -494.92 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2526,7 +2526,7 @@
 					(justify left top)
 				)
 			)
-			(property "Manufacturer_Part_Number" "USR-ES1"
+			(property "MFR Part No" "USR-ES1"
 				(at 26.67 -594.92 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2538,8 +2538,8 @@
 					(justify left top)
 				)
 			)
-			(property "Mouser Part Number" ""
-				(at 26.67 -694.92 0)
+			(property "LCSC" "C9900201496"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2547,43 +2547,6 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
-				)
-			)
-			(property "Mouser Price/Stock" ""
-				(at 26.67 -794.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Arrow Part Number" ""
-				(at 26.67 -894.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Arrow Price/Stock" ""
-				(at 26.67 -994.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
 				)
 			)
 			(symbol "USR-ES1_1_1"
@@ -3095,12 +3058,6 @@
 		(uuid "67f1b288-d069-4407-b69c-88b67577da1e")
 	)
 	(junction
-		(at 166.37 90.17)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0dd999d6-dcfc-4166-9826-44f66258b88b")
-	)
-	(junction
 		(at 76.2 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3147,12 +3104,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "968a1971-7559-41a0-8437-01a550211321")
-	)
-	(junction
-		(at 166.37 87.63)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "accb038d-1ba3-434f-baa0-c4e16a3545b9")
 	)
 	(junction
 		(at 142.24 59.69)
@@ -3234,6 +3185,16 @@
 	)
 	(wire
 		(pts
+			(xy 166.37 90.17) (xy 175.26 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01ecb00c-3f5e-40c3-8334-e18c74d0aab7")
+	)
+	(wire
+		(pts
 			(xy 57.15 67.31) (xy 63.5 67.31)
 		)
 		(stroke
@@ -3294,7 +3255,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 90.17) (xy 181.61 90.17)
+			(xy 187.96 90.17) (xy 182.88 90.17)
 		)
 		(stroke
 			(width 0)
@@ -3584,16 +3545,6 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 87.63) (xy 166.37 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4e63d0c6-537e-413a-ac3b-1c403ab1ec12")
-	)
-	(wire
-		(pts
 			(xy 166.37 102.87) (xy 170.18 102.87)
 		)
 		(stroke
@@ -3754,7 +3705,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 87.63) (xy 181.61 87.63)
+			(xy 187.96 87.63) (xy 182.88 87.63)
 		)
 		(stroke
 			(width 0)
@@ -4004,16 +3955,6 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 90.17) (xy 166.37 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c3d79f9a-a0f9-4afd-84be-2e7ccff06cf9")
-	)
-	(wire
-		(pts
 			(xy 90.17 106.68) (xy 86.36 106.68)
 		)
 		(stroke
@@ -4084,26 +4025,6 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 90.17) (xy 173.99 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "de2b1762-4952-45a3-a7e2-fe9c38e204c9")
-	)
-	(wire
-		(pts
-			(xy 166.37 87.63) (xy 173.99 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "deddb86d-4738-48f7-a521-555afec30855")
-	)
-	(wire
-		(pts
 			(xy 132.08 87.63) (xy 135.89 87.63)
 		)
 		(stroke
@@ -4141,6 +4062,16 @@
 			(type default)
 		)
 		(uuid "e71cf42f-6e87-4f5d-ab51-ea7b39f3b311")
+	)
+	(wire
+		(pts
+			(xy 166.37 87.63) (xy 175.26 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e755ad4c-7bda-4a0c-92d2-579d8f1e6ed9")
 	)
 	(wire
 		(pts
@@ -4948,7 +4879,7 @@
 	)
 	(global_label "USB_D+"
 		(shape input)
-		(at 186.69 90.17 0)
+		(at 187.96 90.17 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4958,7 +4889,7 @@
 		)
 		(uuid "a96cc344-3140-40d5-996f-d32c2ef4e1ce")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 197.2952 90.17 0)
+			(at 198.5652 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5140,7 +5071,7 @@
 	)
 	(global_label "USB_D-"
 		(shape input)
-		(at 186.69 87.63 0)
+		(at 187.96 87.63 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5150,7 +5081,7 @@
 		)
 		(uuid "bfc8804c-b2e5-4490-9e8d-fed17dda4169")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 197.2952 87.63 0)
+			(at 198.5652 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7253,7 +7184,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 177.8 87.63 270)
+		(at 179.07 87.63 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -7264,7 +7195,7 @@
 		(dnp no)
 		(uuid "5f0583e1-dba7-4617-8285-320bb8dedfc5")
 		(property "Reference" "R8"
-			(at 182.118 86.36 90)
+			(at 183.388 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7274,7 +7205,7 @@
 			)
 		)
 		(property "Value" "22R"
-			(at 172.72 86.36 90)
+			(at 173.99 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7284,7 +7215,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 177.8 89.408 90)
+			(at 179.07 89.408 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7295,7 +7226,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 177.8 87.63 0)
+			(at 179.07 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7306,7 +7237,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 177.8 87.63 0)
+			(at 179.07 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7317,7 +7248,7 @@
 			)
 		)
 		(property "Note" "0603"
-			(at 177.8 87.63 90)
+			(at 179.07 87.63 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7328,7 +7259,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 177.8 87.63 90)
+			(at 179.07 87.63 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7339,7 +7270,7 @@
 			)
 		)
 		(property "MFR Part No" "RC0603FR-1022RL "
-			(at 177.8 87.63 90)
+			(at 179.07 87.63 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7350,7 +7281,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 177.8 87.63 0)
+			(at 179.07 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7361,7 +7292,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 177.8 87.63 90)
+			(at 179.07 87.63 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7372,7 +7303,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 177.8 87.63 90)
+			(at 179.07 87.63 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7383,7 +7314,7 @@
 			)
 		)
 		(property "Manufacturer_Name" ""
-			(at 177.8 87.63 90)
+			(at 179.07 87.63 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7394,7 +7325,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 177.8 87.63 90)
+			(at 179.07 87.63 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7405,7 +7336,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" ""
-			(at 177.8 87.63 90)
+			(at 179.07 87.63 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9217,7 +9148,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 177.8 90.17 270)
+		(at 179.07 90.17 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -9228,7 +9159,7 @@
 		(dnp no)
 		(uuid "9cefaa15-5e38-4481-a1f6-c9f9c8b00a1f")
 		(property "Reference" "R9"
-			(at 182.118 89.154 90)
+			(at 183.388 89.154 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9238,7 +9169,7 @@
 			)
 		)
 		(property "Value" "22R"
-			(at 172.72 88.9 90)
+			(at 173.99 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9248,7 +9179,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 177.8 91.948 90)
+			(at 179.07 91.948 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9259,7 +9190,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 177.8 90.17 0)
+			(at 179.07 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9270,7 +9201,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 177.8 90.17 0)
+			(at 179.07 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9281,7 +9212,7 @@
 			)
 		)
 		(property "Note" "0603"
-			(at 177.8 90.17 90)
+			(at 179.07 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9292,7 +9223,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 177.8 90.17 90)
+			(at 179.07 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9303,7 +9234,7 @@
 			)
 		)
 		(property "MFR Part No" "RC0603FR-1022RL "
-			(at 177.8 90.17 90)
+			(at 179.07 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9314,7 +9245,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 177.8 90.17 0)
+			(at 179.07 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9325,7 +9256,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 177.8 90.17 90)
+			(at 179.07 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9336,7 +9267,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 177.8 90.17 90)
+			(at 179.07 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9347,7 +9278,7 @@
 			)
 		)
 		(property "Manufacturer_Name" ""
-			(at 177.8 90.17 90)
+			(at 179.07 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9358,7 +9289,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 177.8 90.17 90)
+			(at 179.07 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9369,7 +9300,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" ""
-			(at 177.8 90.17 90)
+			(at 179.07 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9888,7 +9819,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
@@ -9926,7 +9857,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://www.pusr.com/download/ES1/USR-ES1-EN%20V1.3.pdf"
+		(property "Datasheet" "https://www.aliexpress.com/item/Free-Shipping-USR-ES1-W5500-Chip-New-SPI-to-LAN-Ethernet-Converter-TCP-IP-Mod/32714438223.html?spm=a2g0s.9042311.0.0.27424c4dBBEz2G"
 			(at 231.14 -88.24 0)
 			(hide yes)
 			(show_name no)
@@ -9974,7 +9905,7 @@
 			)
 		)
 		(property "Manufacturer" "Jinan USR IOT Technology Co., Ltd. "
-			(at 257.81 106.68 0)
+			(at 231.14 -388.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9982,10 +9913,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
 			)
 		)
 		(property "MFR Part No" "USR-ES1"
-			(at 257.81 106.68 0)
+			(at 231.14 -488.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9993,64 +9925,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
 			)
 		)
-		(property "LCSC" ""
-			(at 257.81 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Arrow Part Number" ""
-			(at 257.81 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Arrow Price/Stock" ""
-			(at 257.81 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Name" ""
-			(at 257.81 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Part Number" ""
-			(at 257.81 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Price/Stock" ""
+		(property "LCSC" "C9900201496"
 			(at 257.81 106.68 0)
 			(hide yes)
 			(show_name no)

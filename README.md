@@ -2,117 +2,135 @@
 
 # HomeKey-ESP32-PCB
 
-**A miniaturized, wall-mountable HomeKey reader board**
-
-A custom PCB implementation of [rednblkx/HomeKey-ESP32](https://github.com/rednblkx/HomeKey-ESP32) that brings Apple HomeKey NFC unlocking into a form factor small enough to hide behind your existing wall plate.
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+**An ESP32-S3-based NFC/RFID reader board for HomeKey and secure card access**
 
 <img src="Homekey-3D-render.png" alt="HomeKey-ESP32-PCB 3D render" width="480" />
 
 </div>
 
-## What is this?
+## Project
 
-This project is a **hardware redesign** of the excellent [HomeKey-ESP32](https://github.com/rednblkx/HomeKey-ESP32) firmware by [@rednblkx](https://github.com/rednblkx). Instead of using a separate development board wired to a breakout PN532 module, everything is integrated onto a single, compact PCB.
+This repository is a fork of [lollokara/HomeKey-ESP32-PCB](https://github.com/lollokara/HomeKey-ESP32-PCB). It is being adapted for a different use case: replacing an existing **D-Logic uFR nano** reader with a custom board that can support both Apple HomeKey on iPhone and RFID cards.
 
-The board packs an **ESP32-C3** and an **NFC reader front-end with an on-board coaxial NFC antenna** into a footprint designed to fit inside a **European 503 (3-module) flush-mount wall box**. This lets you install a fully functional Apple HomeKey reader directly behind a standard wall plate — no external modules, no messy wiring.
+This is the author's first custom PCB project. The design is a prototype and has not yet been validated for production or security-critical access control.
 
-## Key Highlights
+This repository contains **hardware only**. Firmware development, including secure DESFire authentication, is maintained separately in [Jan21493/HomeKey-ESP32](https://github.com/Jan21493/HomeKey-ESP32). Hardware interfaces described here do not imply that the corresponding firmware features are implemented.
 
-- **All-in-one PCB** — ESP32-C3 + NFC front-end + coaxial antenna on a single board
-- **Fits a European 503 plug slot** — designed for standard flush-mount wall boxes
-- **Integrated coaxial NFC antenna** — tuned on-board antenna, no external coil needed
-- **Runs the original HomeKey-ESP32 firmware** — full Apple HomeKey / HomeKit compatibility
-- **Fully open hardware** — designed in **KiCad**, with schematics, layout, Gerbers and a 3D model included
+## Design goals
 
-## Get the Board
+- **Apple HomeKey and RFID cards:** support HomeKey alongside card access using **MIFARE DESFire EV1** with secure authentication. The current NFC schematic uses an NXP PN532 frontend; secure DESFire authentication also depends on the firmware, key management, and correct implementation of the protocol.
+- **ESP32-S3 and Wi-Fi:** use an **ESP32-S3-WROOM-1-N16R8** with an integrated PCB Wi-Fi antenna, 16 MB flash, and 8 MB PSRAM. Wi-Fi is the default intended network interface; actual operation depends on firmware configuration.
+- **External NFC antenna:** connect an external 13.56 MHz NFC antenna through **J1, a Hirose U.FL connector**. The reader PCB contains the PN532 and antenna matching/filter circuitry, not an integrated NFC loop antenna.
+- **Optional Ethernet:** allow users to add a **USR-ES1 / W5500 Ethernet module** to the provided through-hole footprint. IC1 is marked DNP (do not populate); the module and its pin headers are intentionally left for optional user installation.
+- **Expansion GPIO:** bring GPIOs to pin headers for additions such as LEDs or relays. Drive external loads through suitable interface circuitry; do not connect them directly to ESP32 GPIOs.
+- **Tamper input:** expose **GPIO21** for an enclosure contact, such as a reed switch held closed by a magnet when the enclosure is closed.
+- **Addressable pixel output:** expose **GPIO48**, **+3.3 V**, and **GND** for an external WS2812-compatible pixel explicitly rated for the available supply voltage. This is a data/power interface, not an onboard RGB pixel or a 5 V output.
 
-Don't want to fabricate it yourself? You can order the PCB directly from PCBWay:
+The integrated **Wi-Fi antenna and external NFC antenna are separate RF systems**. J1 is not an external Wi-Fi antenna connector. The selected WROOM-1 module does not provide a user-selectable internal/external Wi-Fi antenna jumper; using an external Wi-Fi antenna requires an appropriate module variant, such as WROOM-1U, and a reviewed footprint/layout.
 
-**➡️ [ESP32 HomeKey on PCBWay](https://www.pcbway.com/project/shareproject/ESP32_Homekey_77a119d7.html)**
+## Tamper and pixel interface
 
-## Designed in KiCad
+The following pinout describes **J9 in layout draft [`3b9e6b2`](https://github.com/Jan21493/HomeKey-ESP32-PCB/commit/3b9e6b2ee98651fcf6220ecd655baafc2c194c33)** (2026-11-30). Older PCB revisions may differ; verify the schematic and pad numbers of the board being assembled. J9 is currently a straight **1x5, 2.54 mm** header and is not mechanically keyed.
 
-The entire board is designed with **[KiCad](https://www.kicad.org/)**, so the complete hardware source is open and editable. The repository includes:
+| J9 pin | Signal | Function |
+|---|---|---|
+| 1 | Pull-up node | Connected to +3.3 V through R35 (10 kOhm); not internally connected to GPIO21 |
+| 2 | `IO21_TAMPER` | GPIO21 tamper input |
+| 3 | `IO48_PIXEL` | GPIO48 pixel data output |
+| 4 | `+3.3V` | Peripheral supply; not 5 V |
+| 5 | `GND` | Common ground |
 
-- Hierarchical KiCad schematics (`Homekey.kicad_sch`, `ESP32.kicad_sch`, `NFC.kicad_sch`, `Power.kicad_sch`, `Square.kicad_sch`)
-- KiCad PCB layout (`Homekey.kicad_pcb`) and project file (`Homekey.kicad_pro`)
-- Exported schematic PDF (`Homekey.pdf`)
-- Bill of Materials (`Homekey.xlsx`)
-- A 3D model of the assembly (`Homekey 3D.step.zip`)
+### Enclosure tamper contact
 
-You can open the project directly in KiCad to review, modify, or re-fabricate the board.
+The intended circuit uses a pull-up to +3.3 V and a voltage-free reed contact between GPIO21 and GND:
 
-## Repository Structure
-
-```
-HomeKey-ESP32-PCB/
-├── Firmware/              # HomeKey-ESP32 firmware (based on the original repo)
-├── Gerbers/               # Fabrication-ready Gerber files
-├── ESP32.kicad_sch        # ESP32-C3 subsheet
-├── NFC.kicad_sch          # NFC front-end + antenna subsheet
-├── Power.kicad_sch        # Power supply subsheet
-├── Square.kicad_sch       # Additional subsheet
-├── Homekey.kicad_sch      # Top-level schematic
-├── Homekey.kicad_pcb      # PCB layout
-├── Homekey.kicad_pro      # KiCad project file
-├── Homekey.pdf            # Schematic (PDF export)
-├── Homekey.xlsx           # Bill of Materials
-├── Homekey-job.gbrjob     # Gerber job file
-├── Homekey 3D.step.zip    # 3D model of the board
-├── Homekey-3D-render.png  # 3D render of the assembled board
-└── README.md
+```text
++3.3 V -- 10 kOhm --+-- GPIO21
+                   |
+                 Reed
+                   |
+                  GND
 ```
 
-## Getting Started
+With the magnet present and the enclosure closed, the reed contact is closed and the input reads **LOW**. Opening the enclosure removes the magnet, opens the contact, and produces **HIGH**. A broken contact wire also produces HIGH, provided the pull-up remains connected at the reader.
 
-### 1. Get the Board
+**Draft wiring caveat:** R35 currently pulls up J9.1, not J9.2. To use that resistor with this draft, bridge J9.1 to J9.2 on the mating connector and connect the reed between that joined node and J9.5. Alternatively, a future schematic revision can connect R35 directly to `IO21_TAMPER`. Without this connection or another enabled pull-up, the open-contact input floats.
 
-- **Buy it ready-made:** order the PCB directly from [PCBWay](https://www.pcbway.com/project/shareproject/ESP32_Homekey_77a119d7.html).
-- **Fabricate it yourself:** use the ready-to-order files in the [`Gerbers`](Gerbers) folder with your preferred PCB fab house.
-- Refer to `Homekey.xlsx` for the Bill of Materials and `Homekey.pdf` for the schematic.
-- To modify the design first, open `Homekey.kicad_pro` in KiCad.
+Firmware must configure the input, evaluate it at startup, and debounce state changes. Consider input filtering and ESD protection for external wiring. This simple circuit does not detect a shorted cable and can be defeated by an additional magnet; it is not a supervised alarm loop.
 
-### 2. Flash the Firmware
+### WS2812-compatible pixel at +3.3 V
 
-The board runs the standard HomeKey-ESP32 firmware. The [`Firmware`](Firmware) folder contains a build based on the original repository.
+Connect J9.3 to the pixel's **DIN**, J9.4 to **VDD**, and J9.5 to **GND**. GPIO48 carries data only; the pixel draws its supply current from the +3.3 V rail. The current draft connects GPIO48 directly to J9.3, without a series resistor or level shifter.
 
-```bash
-# Install esptool (one-time setup)
-pip install esptool
+Use the exact LED manufacturer's voltage range, pinout, logic thresholds, and timing requirements. A generic "WS2812" designation does **not** guarantee 3.3 V operation. For example, the [Worldsemi WS2812B-2427-V6 datasheet](https://www.world-semi.com/downloads/datasheets/en/ws2812b-2427-v6-1.0.pdf) lists 3.3-5.3 V, but a nominal 3.3 V rail has no lower-voltage margin for this part. Account for regulator tolerance, wiring losses, and transient dips before selecting it.
 
-# Flash the firmware (replace YOUR_PORT)
-esptool.py --port YOUR_PORT write_flash 0x0 firmware.factory.bin
+Provide local decoupling at the external pixel (for example, 100 nF where required by its datasheet), consider a data-line series resistor, and budget the worst-case LED current together with ESP32, NFC, and optional Ethernet consumption. Do not power an arbitrary LED strip from this header. A 5 V-only pixel needs a separate suitable supply and, where required, a compatible level shifter; do not apply 5 V to an ESP32 GPIO.
+
+## First prototype and assembly
+
+The first build is planned as approximately **2–3 boards from JLCPCB**. The goal is to populate the base board except for the optional Ethernet module/header installation and intentionally unpopulated tuning parts, while favoring JLCPCB Basic parts and keeping Extended parts to a minimum. External NFC antenna, reed contact, magnet, and pixel are separate peripherals.
+
+Use `JLCPCB` for the assembly catalog number and `JLC Class` for `Basic` or `Extended` where these fields are provided. Recheck availability, classification, DNP status, connector orientation, and through-hole assembly requirements when preparing the order; the current BOM is not a validated JLCPCB order.
+
+## KiCad project
+
+Open `Homekey.kicad_pro` in KiCad. `Homekey.kicad_sch` is the top-level schematic and includes `NFC.kicad_sch`, `ESP32.kicad_sch`, `Power.kicad_sch`, and `Ethernet.kicad_sch`. The optional USR-ES1 module interface is on the ESP32 sheet. The separate Ethernet sheet contains an alternative discrete Ethernet implementation whose symbols are excluded from the main board; do not confuse it with the optional module footprint.
+
+`Square.kicad_sch` is present in the repository but is **not referenced by the top-level schematic**; treat it as a legacy/standalone sheet unless it is intentionally brought back into the design.
+
+The repository also contains:
+
+- `Homekey.kicad_pcb` — PCB layout
+- `Ethernet.kicad_pcb` — separate Ethernet layout; not the main reader board
+- `Homekey.pdf` — exported schematic
+- `Homekey.xlsx` and `Gerbers/Homekey.xlsx` — BOM exports
+- `Gerbers/` — fabrication exports
+- `Homekey 3D.step.zip` and `Homekey-3D-render.png` — 3D exports
+
+Regenerate the PDF, BOM, and fabrication files from the reviewed KiCad project after design changes. Do not assume the checked-in exports match a later schematic or PCB revision.
+
+### Project-specific libraries
+
+KiCad does not require a fixed folder name for a custom symbol or footprint library. The project includes these project-local libraries:
+
+```text
+Libraries/
+├── USR-ES1.kicad_sym
+├── WIZnet.kicad_sym
+└── USR-ES1.pretty/
+    └── USR-ES1.kicad_mod
+sym-lib-table
+fp-lib-table
 ```
 
-> Prefer a GUI? Use the [browser-based flasher](https://espressif.github.io/esptool-js/) — no command line needed.
+`sym-lib-table` and `fp-lib-table` register these libraries using `${KIPRJMOD}` paths. Standard KiCad libraries are also required. Embedded symbol/footprint copies let KiCad display a design, but do not by themselves guarantee that every library reference can be resolved when updating it.
 
-For firmware configuration, pairing, and usage, follow the official documentation:
-- **Docs:** https://rednblkx.github.io/HomeKey-ESP32/
-- **Upstream firmware:** https://github.com/rednblkx/HomeKey-ESP32
+## Layout review and open prototype issues
 
-### 3. Install & Pair
+These observations refer to main-branch draft **`3b9e6b2`**, reviewed with KiCad 10.0.8. They are recommendations, not schematic or layout changes.
 
-1. Mount the board inside your 503 wall box behind the plate.
-2. Connect to the device's setup WiFi AP and configure your WiFi + HomeKit setup code.
-3. Pair with Apple Home and start unlocking with a tap of your iPhone or Apple Watch. 🎉
+| Priority | Finding | Recommended action |
+|---|---|---|
+| Before fabrication | The rectangular outline has four valid sides plus a zero-length Edge.Cuts segment at **X=109.037866, Y=117.713758 mm**. DRC reports malformed/self-intersecting outline errors. | Remove the extra segment, verify one closed outline, then refill zones and rerun DRC. The intended rectangle is approximately **90.37 x 50.01 mm**. |
+| Before fabrication | Twelve U1 ground-pad holes and five PN532-area vias have **0.2 mm drills**, below the project's 0.3 mm minimum. The five vias are **0.4/0.2 mm**, also below the 0.5 mm minimum via diameter. | Prefer **0.6/0.3 mm** ordinary vias where space permits. Review U1 ground-pad holes separately against module land-pattern and assembly requirements; do not just delete them or relax constraints. Assess solder wicking and any filling/capping requirement for holes in solder pads. |
+| Before fabrication | Minimum copper-to-board-edge clearance is configured as **0 mm**. | Set a nonzero constraint suitable for the chosen fabrication process, then check the whole board again. A clean DRC with this disabled constraint is not proof of safe edge clearance. |
+| Functional | R35 and GPIO21 terminate on different J9 pins; the pixel data output has no series resistor. | Resolve/document the tamper connection as described above. Consider a source-side resistor for GPIO48 and appropriate external-interface protection. |
+| Power integrity | U5's PH pad faces away from D4/L4, producing a spread-out switching-node connection. | Review rotating/repositioning U5, D4, L4, and the input bypass capacitor to reduce the high-di/dt loop area. Keep PH copper compact and feedback routing away from it; a wider trace alone does not solve loop inductance. Use the TPS5430 reference layout. |
+| NFC performance | C15's RX-side pad is about **7.2 mm** from the PN532 RX pad; the matching network extends toward J1. | Bring the RX input branch closer to U2 where practical, preserve short RF return paths, and keep switching/pixel signals away. Validate matching with the actual external antenna, cable, and enclosure; component values are not universal. |
+| RF/mechanical | The WROOM-1 antenna is at the left board edge with an F.Cu/B.Cu keepout. | Preserve the antenna keepout, including against copper additions, wiring, screws, metal enclosure parts, and external modules. Follow Espressif's antenna placement guidance. Do not treat the NFC connector as a Wi-Fi antenna option. |
+| Mechanical | Four **3.2 mm NPTH mounting-hole footprints** have replaced large vias. They still share `REF**`; the lower-left hole is slightly offset from the upper-left hole's X coordinate and lower-right hole's Y coordinate. | Confirm against the enclosure drawing, align if intended, assign unique references such as H1-H4, and reserve clearance for screw heads, washers, and standoffs on both sides. A courtyard is not an automatic copper keepout. |
+| Assembly/documentation | C18/C19 are labeled `NC`, but are not DNP or excluded from the BOM. PCB fields lag the schematic's `JLCPCB` fields; one ground test point also has a reference mismatch. | Explicitly mark unused tuning capacitors DNP, synchronize relevant fields/references without overwriting intentional footprint edits, and regenerate BOM/placement files. Inspect library-mismatch warnings individually. |
+| Legibility | U1 silkscreen reaches the board edge. | Adjust nonessential footprint graphics; aim for readable labels around **1.0 mm height / 0.15 mm stroke**, with pin 1, polarity, TAMPER, PIXEL, +3.3 V, and GND clearly identified. |
 
-## Credits
+The review reported **25 DRC errors, 16 warnings, and no unconnected items**, plus **49 schematic-parity warnings** (mostly missing PCB fields, duplicate mechanical references, and a test-point reference mismatch). The malformed outline must be fixed before relying on filled-zone geometry or final clearance results. These counts describe the reviewed draft, not subsequent revisions, and the board is **not fabrication-ready**.
 
-- **[@rednblkx](https://github.com/rednblkx)** — creator of the original [HomeKey-ESP32](https://github.com/rednblkx/HomeKey-ESP32) firmware this board is built for
-- **[@kormax](https://github.com/kormax)** — reverse-engineered the HomeKey NFC protocol
-- **[@kupa22](https://github.com/kupa22)** — researched the HAP side of HomeKey
+Before ordering, run ERC and DRC on the synchronized final files, review ignored checks, verify solder-mask/paste and thermal-pad construction, and validate the power supply and NFC matching on assembled prototypes. `Square.kicad_sch` still contains standalone `RevK:` references that are not supplied as project libraries.
+
+## Upstream
+
+- [Original PCB project: lollokara/HomeKey-ESP32-PCB](https://github.com/lollokara/HomeKey-ESP32-PCB)
+- [KiCad](https://www.kicad.org/)
 
 ## License
 
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
-
-## Disclaimer
-
-This project implements Apple HomeKey functionality through reverse engineering.
-
-- **Not affiliated** with, nor condoned by, Apple Inc.
-- **Use at your own risk** for security-critical applications.
-- **Apple**, **iPhone**, and **Apple Watch** are trademarks of Apple Inc.
-- **ESP32** is a trademark of Espressif Systems (Shanghai) Co., Ltd.
+There is currently no `LICENSE` file in this repository. Confirm the applicable license with the upstream project before redistributing this fork.

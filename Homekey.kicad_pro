@@ -710,6 +710,12 @@
           "label": "Manufacturer",
           "name": "Manufacturer",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "LCSC",
+          "name": "LCSC",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -777,7 +783,7 @@
         "uuid": "8ef12b84-4556-413e-8e5a-ce52402aeac0"
       }
     ],
-    "used_designators": "#FLG1-13,#PWR22-31,#PWR33-34,#PWR53-101,C2-3,C24-29,C31,C35-58,D4-6,FB2-4,IC1,J4-9,L3-5,R16-37,SEL2-3,SW2,U3,U5-6,Y2",
+    "used_designators": "#FLG1-13,#PWR22-31,#PWR33-34,#PWR53-101,C2-3,C24-29,C31,C35-58,D4-6,FB2-4,IC1,J4-10,L3-5,R16-37,SEL2-3,SW2,U3,U5-6,Y2",
     "variants": []
   },
   "sheets": [

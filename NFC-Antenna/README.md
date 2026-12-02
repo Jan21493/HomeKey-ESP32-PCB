@@ -8,6 +8,6 @@
 - Schaltplan: pruefen, ob J1 beide TX-Zweige fuehrt (Schirm = GND wuerde nicht passen)
 
 - Lichtfenster 50x28 mm (Radius 1 mm) in der Spulenmitte; kleine PMMA (2-2,5 mm) darin, dahinter ein PMMA-Streifen (ca. 94x30 mm, 0,5-0,8 mm) bis zu den LEDs
-- 6 Side-View-LEDs 0603 (D1-D6, je 3 pro Platinenende bei x=+-48 mm) mit je einem Vorwiderstand R1-R6 (0603, 100R Platzhalter, je nach LED/Strom anpassen); Versorgung ueber Pads LED+/LED- am oberen Rand
+- 6 Side-View-LEDs 0603 (D1-D6, je 3 pro Platinenende bei x=+-48 mm) mit je einem Vorwiderstand R1-R6 (0603, 100R Platzhalter, je nach LED/Strom anpassen); Versorgung ueber J2 (JST SH SM02B-SRSS-TB, 1,0 mm, SMD, Pin 1 = +3V3 ueber Transistor, Pin 2 = GND/Kathode) am oberen Rand, Kabel zeigt nach +x
 - LED-Strom: ESP32-GPIO nur bis ca. 10-12 mA; bei mehreren LEDs N-MOSFET/NPN-Transistor auf der Hauptplatine (Schaltplan erweitern)
 - Ferrit (84x46) durchgehend; Ausschnitte nur fuer Kabel-Pads und LED-Pads (Cmts.User)

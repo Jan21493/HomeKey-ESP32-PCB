@@ -1,0 +1,441 @@
+(footprint "LED-SMD_L2.1-W1.0-FD_WHITE"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "D1"
+		(at 0 1.3 180)
+		(layer "F.SilkS")
+		(uuid "efff2368-5451-4d20-be81-3eaf1c9197d9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "E6X0802CWAY1UDA"
+		(at 0 4 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "abd78f95-0525-42a5-a4a6-4720ceda4c78")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "kicad-embed://EKINGLUX - E6X0802CWAY1UDA.pdf"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f49585b7-5ff9-445a-8d79-4b447ba7d268")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "-40℃~+85℃ 120° 20mA 3V 800mcd 85mW Discrete Diode Frosted Yellow Lens Side View Mount White SMD,2.1x1mm LED Indication - Discrete ROHS"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5288079b-8528-41c1-99ea-adc95def3004")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Manufacturer" "EKINGLUX"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "47eb447b-6969-4465-a347-1c52e3898820")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "JLCPCB" "C375476"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1b391940-1660-4dd9-a1d3-74e7e2a556b6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "JLC Class" "Extended"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "19c5f10a-b590-4652-8276-03c8099fe363")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MFR Part No" "E6X0802CWAY1UDA"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "099e168d-bbcc-4376-ada1-d072c213d62f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Note" "Sideview LEDs, white, size 0603"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "17468899-7ca3-409e-9505-73ed9301eec8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
+	(sheetname "/")
+	(sheetfile "NFC-Front.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.02 -0.72)
+		(end -1.47 -0.72)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f5a90cda-45ec-4021-b894-041bfe5baac9")
+	)
+	(fp_line
+		(start 0.4 0.25)
+		(end -0.4 0.25)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1b264ced-6f6a-472f-8136-ecb7eee79064")
+	)
+	(fp_line
+		(start 1.2 -0.92)
+		(end 1.2 -0.52)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6fca2030-940c-47a4-bed5-1eb5145545ae")
+	)
+	(fp_line
+		(start 1.4 -0.72)
+		(end 1 -0.72)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e0eeb0ad-ba4d-4eda-b953-342a70e8b57d")
+	)
+	(fp_arc
+		(start -0.700542 -0.590289)
+		(mid 0.002358 -0.916076)
+		(end 0.703572 -0.586675)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "968b5055-8a61-49fc-8253-b3dc53d54c54")
+	)
+	(fp_circle
+		(center -1.05 0.24)
+		(end -1.02 0.24)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "da434ec5-ec9f-4947-a697-90a15f38f6c6")
+	)
+	(fp_poly
+		(pts
+			(xy -0.4913 -0.377114) (xy -0.25 -0.377114) (xy -0.25 0.101854) (xy -0.493103 0.101854) (xy -0.493103 0.090983)
+			(xy -0.4913 -0.377114)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "985a36b2-b99a-43f0-819a-fac890578294")
+	)
+	(fp_line
+		(start -1.05 -0.26)
+		(end -1.05 0.24)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "df8883ac-0358-43e1-85be-f6f96944aac5")
+	)
+	(fp_line
+		(start -1.05 0.24)
+		(end 1.05 0.24)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "481f7862-0e4f-4e6a-b42b-4a61490377f3")
+	)
+	(fp_line
+		(start -0.85 -0.26)
+		(end -1.05 -0.26)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "22ab831e-9064-4828-84b0-fccf21364a75")
+	)
+	(fp_line
+		(start -0.84 -0.35)
+		(end -0.85 -0.26)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d5180d11-63ec-4f25-bdce-b4ca224a4dff")
+	)
+	(fp_line
+		(start -0.79 -0.49)
+		(end -0.84 -0.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "bb1ad855-04ae-4a7c-ab32-3cfa7f43f512")
+	)
+	(fp_line
+		(start -0.71 -0.59)
+		(end -0.79 -0.49)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "053e8ca5-e11e-4b44-8826-1e377f81ffb4")
+	)
+	(fp_line
+		(start -0.62 -0.67)
+		(end -0.71 -0.59)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e5dd15ad-9f66-45c8-87a9-9e37e9505454")
+	)
+	(fp_line
+		(start -0.52 -0.73)
+		(end -0.62 -0.67)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b7725c66-7d6a-41c6-add7-08eaf6185f5b")
+	)
+	(fp_line
+		(start -0.47 -0.74)
+		(end -0.52 -0.73)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "65d7d6ef-22ed-4f74-97e7-4c38e6c72c2d")
+	)
+	(fp_line
+		(start -0.41 -0.76)
+		(end -0.47 -0.74)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e33936cf-6066-40cb-8d82-edf2d62b8914")
+	)
+	(fp_line
+		(start 0.4 -0.76)
+		(end -0.41 -0.76)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1c08f11b-3673-4671-8dad-a0a9bdc976b9")
+	)
+	(fp_line
+		(start 0.48 -0.73)
+		(end 0.4 -0.76)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4e1525e4-7cad-4e4b-8986-4e6fe64a54d7")
+	)
+	(fp_line
+		(start 0.55 -0.7)
+		(end 0.48 -0.73)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "de1ee358-51aa-4f7d-930b-3c484b441d9e")
+	)
+	(fp_line
+		(start 0.61 -0.67)
+		(end 0.55 -0.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0253af41-ea6c-439f-a263-588be714c7cd")
+	)
+	(fp_line
+		(start 0.7 -0.6)
+		(end 0.61 -0.67)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d92924da-df68-450c-8134-7e9cbb6860a5")
+	)
+	(fp_line
+		(start 0.79 -0.48)
+		(end 0.7 -0.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8b4275cf-890e-414d-b8ed-b4d5662376ef")
+	)
+	(fp_line
+		(start 0.82 -0.41)
+		(end 0.79 -0.48)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6951cb8b-5585-4fe3-ad25-db079c2a6df7")
+	)
+	(fp_line
+		(start 0.84 -0.35)
+		(end 0.82 -0.41)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "057a807c-c647-4856-86d0-546fddf3bd90")
+	)
+	(fp_line
+		(start 0.85 -0.26)
+		(end 0.84 -0.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e06bd3f1-d435-48ce-8525-0788676e3c51")
+	)
+	(fp_line
+		(start 1.05 -0.26)
+		(end 0.85 -0.26)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b5e0fbdc-4c64-4ad1-8359-ad55d7fda074")
+	)
+	(fp_line
+		(start 1.05 0.24)
+		(end 1.05 -0.26)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "13a2fa04-b96e-457f-b751-2d2f04d1b20b")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -3.6 -0.1 0)
+		(layer "F.Fab")
+		(uuid "dcb1501d-8e24-452d-aa8f-ef277e1ceeb0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.1 0)
+		(size 0.9 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b2df45b7-04aa-477a-afbb-81ec221852e4")
+	)
+	(pad "2" smd rect
+		(at 1.1 0)
+		(size 0.9 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "bcef40db-51e2-48e0-a78c-5e17b4c32183")
+	)
+	(embedded_fonts no)
+	(model "${KICAD_3RD_PARTY}/EasyEDA.3dshapes/LED-SMD_L2.1-W1.0-FD_WHITE.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

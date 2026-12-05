@@ -5,192 +5,12 @@
 	(uuid "08d50a8d-5302-47d2-ac41-35d34302a84e")
 	(paper "A3")
 	(title_block
-		(title "NFC-Front")
-		(rev "0.2")
+		(title "Intercom Lower Front with NFC and Microphone")
+		(date "2026-12-05")
+		(rev "0.5")
 		(company "HomeKey-ESP32-PCB")
 	)
 	(lib_symbols
-		(symbol "Connector:Conn_01x02_Pin"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x02_Pin"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x02, script generated"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x02_Pin_1_1"
-				(rectangle
-					(start 0.8636 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 0.8636 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -2.54) (xy 0.8636 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector_Generic:Conn_01x02"
 			(pin_names
 				(offset 1.016)
@@ -2745,12 +2565,6 @@
 		(uuid "44856cd5-34a1-4e4c-a7ef-4c37f10086b6")
 	)
 	(junction
-		(at 101.6 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4597aecc-fb98-4eb4-8329-49c4742f53f2")
-	)
-	(junction
 		(at 289.56 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2803,12 +2617,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "98cf4d8d-06de-4e5c-8806-af15113a7ab1")
-	)
-	(junction
-		(at 101.6 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ab46452e-2456-488f-a4b7-080d876d26e6")
 	)
 	(junction
 		(at 245.11 92.71)
@@ -2884,23 +2692,13 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 76.2) (xy 101.6 76.2)
+			(xy 99.06 76.2) (xy 109.22 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "00150e64-6b60-4700-a78b-601ff11361e9")
-	)
-	(wire
-		(pts
-			(xy 129.54 71.12) (xy 129.54 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0052ced9-6a6d-4ae2-9e31-702ac5683d62")
 	)
 	(wire
 		(pts
@@ -2931,6 +2729,16 @@
 			(type default)
 		)
 		(uuid "00f1966b-2117-4b3c-b560-c144368619da")
+	)
+	(wire
+		(pts
+			(xy 130.81 76.2) (xy 130.81 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03442937-a659-45ec-be2d-579209059bad")
 	)
 	(wire
 		(pts
@@ -2984,7 +2792,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 63.5) (xy 129.54 63.5)
+			(xy 109.22 63.5) (xy 130.81 63.5)
 		)
 		(stroke
 			(width 0)
@@ -3414,6 +3222,16 @@
 	)
 	(wire
 		(pts
+			(xy 130.81 63.5) (xy 130.81 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f4e8332-f1c0-46f0-a3a9-6d11882f3631")
+	)
+	(wire
+		(pts
 			(xy 283.21 102.87) (xy 293.37 102.87)
 		)
 		(stroke
@@ -3554,17 +3372,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 76.2) (xy 109.22 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "77e1ff11-56fd-43af-b6ca-817ec12b769f")
-	)
-	(wire
-		(pts
-			(xy 99.06 63.5) (xy 101.6 63.5)
+			(xy 99.06 63.5) (xy 109.22 63.5)
 		)
 		(stroke
 			(width 0)
@@ -3611,16 +3419,6 @@
 			(type default)
 		)
 		(uuid "7d709a98-346b-48a9-ac29-08285fc3f7aa")
-	)
-	(wire
-		(pts
-			(xy 101.6 72.39) (xy 101.6 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7ec9a8be-7788-4397-be11-1dea55ec109c")
 	)
 	(wire
 		(pts
@@ -3694,7 +3492,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 76.2) (xy 129.54 76.2)
+			(xy 109.22 76.2) (xy 130.81 76.2)
 		)
 		(stroke
 			(width 0)
@@ -3934,16 +3732,6 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 63.5) (xy 109.22 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c4969a4f-4259-447f-a803-a5c4ba26e8e0")
-	)
-	(wire
-		(pts
 			(xy 289.56 90.17) (xy 290.83 90.17)
 		)
 		(stroke
@@ -4001,16 +3789,6 @@
 			(type default)
 		)
 		(uuid "cd89f058-c82c-4062-8927-1b1cad56522e")
-	)
-	(wire
-		(pts
-			(xy 101.6 63.5) (xy 101.6 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cef97b51-19e2-40b8-89ae-5c47ee3a6dc5")
 	)
 	(wire
 		(pts
@@ -4302,17 +4080,7 @@
 		)
 		(uuid "fbff06cc-ddea-483e-ac20-7df3d8af4daa")
 	)
-	(wire
-		(pts
-			(xy 129.54 63.5) (xy 129.54 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fe062321-d22b-4b1a-8d5a-d4f865b9141a")
-	)
-	(label "ANT_SHIELD"
+	(label "ANTENNA"
 		(at 99.06 76.2 180)
 		(effects
 			(font
@@ -4342,7 +4110,7 @@
 		)
 		(uuid "0c4621f3-0989-4db1-9fb2-8b418f18edf4")
 	)
-	(label "ANT_CENTER"
+	(label "ANTENNA"
 		(at 67.31 76.2 180)
 		(effects
 			(font
@@ -4382,7 +4150,7 @@
 		)
 		(uuid "74dc5c17-fe73-4e14-b57f-14e9d74b927f")
 	)
-	(label "ANT_CENTER"
+	(label "ANTENNA"
 		(at 99.06 63.5 180)
 		(effects
 			(font
@@ -4392,7 +4160,7 @@
 		)
 		(uuid "88889650-bf7b-4f70-af7e-4480204a9012")
 	)
-	(label "ANT_SHIELD"
+	(label "ANTENNA"
 		(at 69.85 76.2 0)
 		(effects
 			(font
@@ -4497,9 +4265,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "1693aaac-3f45-4181-92fe-946a4b52de3c")
 		(property "Reference" "J5"
@@ -4840,7 +4608,7 @@
 				)
 			)
 		)
-		(property "Value" "100R"
+		(property "Value" "22R"
 			(at 134.62 195.58 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4872,7 +4640,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 100Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 100mW 1MΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 134.62 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -4894,7 +4662,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22775"
+		(property "JLCPCB" "C23345"
 			(at 134.62 189.23 90)
 			(hide yes)
 			(show_name no)
@@ -4905,7 +4673,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "0603WAF1000T5E"
+		(property "MFR Part No" "0603WAF220JT5E"
 			(at 134.62 189.23 90)
 			(hide yes)
 			(show_name no)
@@ -5096,7 +4864,7 @@
 				)
 			)
 		)
-		(property "Value" "LED_SideView_0603"
+		(property "Value" "E6X0802CWAY1UDA"
 			(at 122.8725 201.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5173,6 +4941,17 @@
 			)
 		)
 		(property "Manufacturer" "EKINGLUX"
+			(at 124.46 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "Sideview LEDs, white, size 0603"
 			(at 124.46 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -5535,8 +5314,8 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
+		(on_board no)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4d2037bd-9e2e-4658-8d66-ae14d3d1e1e7")
@@ -5800,7 +5579,7 @@
 				)
 			)
 		)
-		(property "Value" "100R"
+		(property "Value" "22R"
 			(at 134.62 162.56 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5832,7 +5611,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 100Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 100mW 1MΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 134.62 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -5854,7 +5633,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22775"
+		(property "JLCPCB" "C23345"
 			(at 134.62 156.21 90)
 			(hide yes)
 			(show_name no)
@@ -5865,7 +5644,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "0603WAF1000T5E"
+		(property "MFR Part No" "0603WAF220JT5E"
 			(at 134.62 156.21 90)
 			(hide yes)
 			(show_name no)
@@ -6057,7 +5836,7 @@
 				)
 			)
 		)
-		(property "Value" "LED_SideView_0603"
+		(property "Value" "E6X0802CWAY1UDA"
 			(at 122.8725 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6134,6 +5913,17 @@
 			)
 		)
 		(property "Manufacturer" "EKINGLUX"
+			(at 124.46 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "Sideview LEDs, white, size 0603"
 			(at 124.46 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -6303,7 +6093,7 @@
 				)
 			)
 		)
-		(property "Value" "LED_SideView_0603"
+		(property "Value" "E6X0802CWAY1UDA"
 			(at 86.0425 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6380,6 +6170,17 @@
 			)
 		)
 		(property "MFR Part No" "E6X0802CWAY1UDA"
+			(at 87.63 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "Sideview LEDs, white, size 0603"
 			(at 87.63 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -6902,130 +6703,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x02_Pin")
-		(at 134.62 68.58 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6eb83840-54aa-47dd-be60-833e63084578")
-		(property "Reference" "J1"
-			(at 137.668 68.072 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "2x SMD pads"
-			(at 137.668 71.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Footprints:Solderpads_3x3mm_Coax_Pigtail"
-			(at 134.62 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 134.62 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 134.62 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 134.62 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB" ""
-			(at 134.62 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC Class" ""
-			(at 134.62 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFR Part No" ""
-			(at 134.62 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "89224224-43c3-4851-927d-ddb397351d91")
-		)
-		(pin "2"
-			(uuid "5eafbb22-0c15-46b4-886b-36ef40794fbf")
-		)
-		(instances
-			(project "NFC-Front"
-				(path "/08d50a8d-5302-47d2-ac41-35d34302a84e"
-					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 233.68 96.52 180)
 		(unit 1)
@@ -7314,7 +6991,7 @@
 				)
 			)
 		)
-		(property "Value" "100R"
+		(property "Value" "22R"
 			(at 97.79 179.07 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7346,7 +7023,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 100Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 100mW 1MΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 97.79 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -7368,7 +7045,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22775"
+		(property "JLCPCB" "C23345"
 			(at 97.79 172.72 90)
 			(hide yes)
 			(show_name no)
@@ -7379,7 +7056,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "0603WAF1000T5E"
+		(property "MFR Part No" "0603WAF220JT5E"
 			(at 97.79 172.72 90)
 			(hide yes)
 			(show_name no)
@@ -7562,7 +7239,7 @@
 				)
 			)
 		)
-		(property "Value" "100R"
+		(property "Value" "22R"
 			(at 134.62 179.07 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7594,7 +7271,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 100Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 100mW 1MΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 134.62 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -7616,7 +7293,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22775"
+		(property "JLCPCB" "C23345"
 			(at 134.62 172.72 90)
 			(hide yes)
 			(show_name no)
@@ -7627,7 +7304,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "0603WAF1000T5E"
+		(property "MFR Part No" "0603WAF220JT5E"
 			(at 134.62 172.72 90)
 			(hide yes)
 			(show_name no)
@@ -7666,18 +7343,18 @@
 	)
 	(symbol
 		(lib_id "Device:NetTie_2")
-		(at 101.6 69.85 90)
+		(at 130.81 69.85 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "90524c9a-e2f1-4321-83fb-5e99b5bdaa36")
 		(property "Reference" "NT1"
-			(at 100.33 68.5799 90)
+			(at 132.08 68.5799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7688,7 +7365,7 @@
 			)
 		)
 		(property "Value" "NetTie_2"
-			(at 100.33 71.1199 90)
+			(at 132.08 71.1199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7698,8 +7375,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 101.6 69.85 0)
+		(property "Footprint" "Footprints:Solderpads_3x3mm_Coax_Pigtail"
+			(at 130.81 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7710,7 +7387,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 69.85 0)
+			(at 130.81 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7721,7 +7398,51 @@
 			)
 		)
 		(property "Description" "Net tie, 2 pins"
-			(at 101.6 69.85 0)
+			(at 130.81 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 130.81 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" ""
+			(at 130.81 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Class" ""
+			(at 130.81 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFR Part No" ""
+			(at 130.81 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7894,7 +7615,7 @@
 				)
 			)
 		)
-		(property "Value" "LED_SideView_0603"
+		(property "Value" "E6X0802CWAY1UDA"
 			(at 86.0425 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7971,6 +7692,17 @@
 			)
 		)
 		(property "Manufacturer" "EKINGLUX"
+			(at 87.63 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "Sideview LEDs, white, size 0603"
 			(at 87.63 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -8597,7 +8329,7 @@
 				)
 			)
 		)
-		(property "Value" "LED_SideView_0603"
+		(property "Value" "E6X0802CWAY1UDA"
 			(at 122.8725 185.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8674,6 +8406,17 @@
 			)
 		)
 		(property "Manufacturer" "EKINGLUX"
+			(at 124.46 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "Sideview LEDs, white, size 0603"
 			(at 124.46 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -9028,7 +8771,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "b6bb9de5-9b67-4b91-9763-fe020770bbdc")
 		(property "Reference" "ANT1"
@@ -9151,7 +8894,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b9d9b39d-07d0-46b2-9e09-1d2a440e2d0e")
@@ -9421,7 +9164,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bf662537-989e-4fc5-beae-1164b0ac4fdd")
@@ -9545,7 +9288,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "c5846716-f77b-4378-a758-e0dff1cb13fa")
 		(property "Reference" "J2"
@@ -9815,7 +9558,7 @@
 				)
 			)
 		)
-		(property "Value" "100R"
+		(property "Value" "22R"
 			(at 97.79 162.56 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9847,7 +9590,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 100Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 100mW 1MΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 97.79 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -9869,7 +9612,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22775"
+		(property "JLCPCB" "C23345"
 			(at 97.79 156.21 90)
 			(hide yes)
 			(show_name no)
@@ -9880,7 +9623,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "0603WAF1000T5E"
+		(property "MFR Part No" "0603WAF220JT5E"
 			(at 97.79 156.21 90)
 			(hide yes)
 			(show_name no)
@@ -9939,7 +9682,7 @@
 				)
 			)
 		)
-		(property "Value" "LED_SideView_0603"
+		(property "Value" "E6X0802CWAY1UDA"
 			(at 86.0425 201.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10016,6 +9759,17 @@
 			)
 		)
 		(property "Manufacturer" "EKINGLUX"
+			(at 87.63 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "Sideview LEDs, white, size 0603"
 			(at 87.63 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -10261,7 +10015,7 @@
 				)
 			)
 		)
-		(property "Value" "100R"
+		(property "Value" "22R"
 			(at 97.79 195.58 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10293,7 +10047,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 100Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 100mW 1MΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 97.79 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -10315,7 +10069,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22775"
+		(property "JLCPCB" "C23345"
 			(at 97.79 189.23 90)
 			(hide yes)
 			(show_name no)
@@ -10326,7 +10080,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "0603WAF1000T5E"
+		(property "MFR Part No" "0603WAF220JT5E"
 			(at 97.79 189.23 90)
 			(hide yes)
 			(show_name no)
@@ -10385,7 +10139,7 @@
 				)
 			)
 		)
-		(property "Value" "LED_SideView_0603"
+		(property "Value" "E6X0802CWAY1UDA"
 			(at 122.8725 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10462,6 +10216,17 @@
 			)
 		)
 		(property "Manufacturer" "EKINGLUX"
+			(at 124.46 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "Sideview LEDs, white, size 0603"
 			(at 124.46 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -10642,7 +10407,7 @@
 				)
 			)
 		)
-		(property "Value" "100R"
+		(property "Value" "22R"
 			(at 97.79 212.09 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10674,7 +10439,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 100Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 100mW 1MΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 97.79 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -10696,7 +10461,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22775"
+		(property "JLCPCB" "C23345"
 			(at 97.79 205.74 90)
 			(hide yes)
 			(show_name no)
@@ -10707,7 +10472,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "0603WAF1000T5E"
+		(property "MFR Part No" "0603WAF220JT5E"
 			(at 97.79 205.74 90)
 			(hide yes)
 			(show_name no)
@@ -10766,7 +10531,7 @@
 				)
 			)
 		)
-		(property "Value" "LED_SideView_0603"
+		(property "Value" "E6X0802CWAY1UDA"
 			(at 86.0425 185.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10843,6 +10608,17 @@
 			)
 		)
 		(property "Manufacturer" "EKINGLUX"
+			(at 87.63 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "Sideview LEDs, white, size 0603"
 			(at 87.63 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -11012,7 +10788,7 @@
 				)
 			)
 		)
-		(property "Value" "100R"
+		(property "Value" "22R"
 			(at 134.62 212.09 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11044,7 +10820,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 100Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 100mW 1MΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 134.62 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -11066,7 +10842,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22775"
+		(property "JLCPCB" "C23345"
 			(at 134.62 205.74 90)
 			(hide yes)
 			(show_name no)
@@ -11077,7 +10853,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "0603WAF1000T5E"
+		(property "MFR Part No" "0603WAF220JT5E"
 			(at 134.62 205.74 90)
 			(hide yes)
 			(show_name no)
@@ -11120,9 +10896,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "f1e7f37e-f5a8-4f14-a0d4-730614a52e42")
 		(property "Reference" "J3"

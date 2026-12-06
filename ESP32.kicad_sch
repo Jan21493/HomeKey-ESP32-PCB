@@ -1589,6 +1589,171 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:Polyfuse"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "F"
+				(at -2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Polyfuse"
+				(at 2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 1.27 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "resettable fuse PTC PPTC polyfuse polyswitch"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*polyfuse* *PTC*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Polyfuse_0_1"
+				(polyline
+					(pts
+						(xy -1.524 2.54) (xy -1.524 1.524) (xy 1.524 -1.524) (xy 1.524 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -0.762 2.54)
+					(end 0.762 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Polyfuse_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -3350,171 +3515,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:Polyfuse"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "F"
-				(at -2.54 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Polyfuse"
-				(at 2.54 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 1.27 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "resettable fuse PTC PPTC polyfuse polyswitch"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "*polyfuse* *PTC*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Polyfuse_0_1"
-				(polyline
-					(pts
-						(xy -1.524 2.54) (xy -1.524 1.524) (xy 1.524 -1.524) (xy 1.524 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -0.762 2.54)
-					(end 0.762 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Polyfuse_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 	)
 	(text "USR-ES1 / W5500 lite Ethernet Module\nas a cheap solution to add an ethernet port"
 		(exclude_from_sim no)
@@ -3593,7 +3593,7 @@
 		(uuid "875a0f72-dddf-4132-bbfd-6980d7e95eb6")
 	)
 	(junction
-		(at 57.15 140.97)
+		(at 66.04 140.97)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9e67c454-d087-4f7c-84f5-831c19e3b6d4")
@@ -3623,7 +3623,7 @@
 		(uuid "eab3252b-3037-412e-910b-440ecb4e5da4")
 	)
 	(junction
-		(at 53.34 130.81)
+		(at 62.23 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ed997b86-5f62-4ef9-9a7a-f1ad60b3b48e")
@@ -3814,6 +3814,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 130.81) (xy 62.23 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ac5893c-df3a-42b6-b564-f4af675e0243")
+	)
+	(wire
+		(pts
 			(xy 260.35 104.14) (xy 260.35 106.68)
 		)
 		(stroke
@@ -3844,7 +3854,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 140.97) (xy 53.34 140.97)
+			(xy 66.04 140.97) (xy 62.23 140.97)
 		)
 		(stroke
 			(width 0)
@@ -3861,6 +3871,16 @@
 			(type default)
 		)
 		(uuid "26f35936-85e2-43e7-8b6f-7a2dc9dcd350")
+	)
+	(wire
+		(pts
+			(xy 44.45 130.81) (xy 48.26 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27a93002-f97b-4db3-a294-a9261df3773d")
 	)
 	(wire
 		(pts
@@ -3884,7 +3904,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 140.97) (xy 57.15 143.51)
+			(xy 66.04 140.97) (xy 66.04 143.51)
 		)
 		(stroke
 			(width 0)
@@ -4084,6 +4104,16 @@
 	)
 	(wire
 		(pts
+			(xy 55.88 130.81) (xy 62.23 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "621b170c-2a05-49fa-a940-f414a4cf32d9")
+	)
+	(wire
+		(pts
 			(xy 144.78 172.72) (xy 148.59 172.72)
 		)
 		(stroke
@@ -4144,7 +4174,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 140.97) (xy 57.15 140.97)
+			(xy 69.85 140.97) (xy 66.04 140.97)
 		)
 		(stroke
 			(width 0)
@@ -4154,7 +4184,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 128.27) (xy 57.15 128.27)
+			(xy 73.66 128.27) (xy 66.04 128.27)
 		)
 		(stroke
 			(width 0)
@@ -4184,7 +4214,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 140.97) (xy 53.34 139.7)
+			(xy 62.23 140.97) (xy 62.23 139.7)
 		)
 		(stroke
 			(width 0)
@@ -4234,7 +4264,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 132.08) (xy 53.34 130.81)
+			(xy 62.23 132.08) (xy 62.23 130.81)
 		)
 		(stroke
 			(width 0)
@@ -4294,7 +4324,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 133.35) (xy 60.96 140.97)
+			(xy 69.85 133.35) (xy 69.85 140.97)
 		)
 		(stroke
 			(width 0)
@@ -4404,7 +4434,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 133.35) (xy 60.96 133.35)
+			(xy 73.66 133.35) (xy 69.85 133.35)
 		)
 		(stroke
 			(width 0)
@@ -4664,7 +4694,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 128.27) (xy 44.45 128.27)
+			(xy 58.42 128.27) (xy 43.18 128.27)
 		)
 		(stroke
 			(width 0)
@@ -5956,7 +5986,7 @@
 	)
 	(global_label "IO48_PIXEL"
 		(shape input)
-		(at 44.45 128.27 180)
+		(at 43.18 128.27 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5966,7 +5996,7 @@
 		)
 		(uuid "e63cd325-9ede-42b1-a42e-311966531429")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 30.8815 128.27 0)
+			(at 29.6115 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6086,7 +6116,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0869b0b4-9f43-40b7-8ffc-474322c28723")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR037"
 			(at 95.25 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -6146,7 +6176,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "#PWR047")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -6163,7 +6193,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0e28e687-3041-4af3-a704-bedb9fde4d6a")
-		(property "Reference" "#PWR056"
+		(property "Reference" "#PWR029"
 			(at 62.23 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -6223,7 +6253,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "#PWR056")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -6240,7 +6270,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "12907975-f5e7-4617-8891-6dff4320b4ac")
-		(property "Reference" "#PWR057"
+		(property "Reference" "#PWR023"
 			(at 41.91 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -6300,7 +6330,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "#PWR057")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -6319,7 +6349,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1b5b0d6f-5c39-43e8-9e54-52795917c5c7")
-		(property "Reference" "#PWR055"
+		(property "Reference" "#PWR035"
 			(at 62.23 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -6380,7 +6410,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "#PWR055")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -6398,7 +6428,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "20c052e4-5a49-4473-9c68-99f92434e534")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR032"
 			(at 62.23 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -6458,7 +6488,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "#PWR046")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -6476,7 +6506,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "271d4199-edd1-43ba-a412-1225ef7f8a69")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR039"
 			(at 121.92 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -6537,7 +6567,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "#PWR041")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -6555,7 +6585,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "27efc634-b714-457c-abae-95fb8d224bd2")
-		(property "Reference" "#PWR053"
+		(property "Reference" "#PWR034"
 			(at 62.23 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -6616,7 +6646,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "#PWR053")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -6633,7 +6663,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2e839ab7-c46a-42a7-886e-5635ed2656a6")
-		(property "Reference" "R10"
+		(property "Reference" "R9"
 			(at 63.5 167.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6730,7 +6760,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "R10")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -6748,7 +6778,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2f10694c-98a4-4ab0-9f11-629fdc86ab12")
-		(property "Reference" "J9"
+		(property "Reference" "J4"
 			(at 72.39 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6867,7 +6897,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "J9")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -6875,7 +6905,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
-		(at 69.85 130.81 0)
+		(at 78.74 130.81 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6884,8 +6914,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2f520cf9-6c59-4b00-b674-abfcf3919818")
-		(property "Reference" "J7"
-			(at 81.28 129.032 0)
+		(property "Reference" "J5"
+			(at 90.17 129.032 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6895,7 +6925,7 @@
 			)
 		)
 		(property "Value" "B3B-PH-K-S"
-			(at 81.28 131.572 0)
+			(at 90.17 131.572 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6905,7 +6935,7 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical"
-			(at 69.85 130.81 0)
+			(at 78.74 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6916,7 +6946,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 130.81 0)
+			(at 78.74 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6927,7 +6957,7 @@
 			)
 		)
 		(property "Description" "-25℃~+85℃ 1 100V 1x3P 2A 2mm 3 3P 4.5mm 6mm 7.9mm Brass K Pin PA66 PH Through Hole Tin UL94V-0 White 插件,P=2mm Wire To Board Connector ROHS"
-			(at 69.85 130.81 0)
+			(at 78.74 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6938,7 +6968,7 @@
 			)
 		)
 		(property "Manufacturer" "JST"
-			(at 69.85 130.81 0)
+			(at 78.74 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6949,7 +6979,7 @@
 			)
 		)
 		(property "MFR Part No" "B3B-PH-K-S(LF)(SN)"
-			(at 69.85 130.81 0)
+			(at 78.74 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6960,7 +6990,7 @@
 			)
 		)
 		(property "JLC Class" "Extended"
-			(at 69.85 130.81 0)
+			(at 78.74 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6971,7 +7001,7 @@
 			)
 		)
 		(property "JLCPCB" "C131339"
-			(at 69.85 130.81 0)
+			(at 78.74 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6982,7 +7012,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 69.85 130.81 0)
+			(at 78.74 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7004,7 +7034,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "J7")
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -7213,7 +7243,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3fca423c-d4d1-45a9-9607-3a0de850372a")
-		(property "Reference" "C33"
+		(property "Reference" "C25"
 			(at 134.874 65.786 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7277,7 +7307,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "C33")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -7296,7 +7326,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4127badc-f87e-49b1-9532-e9dca033cbf6")
-		(property "Reference" "#PWR074"
+		(property "Reference" "#PWR030"
 			(at 62.23 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -7356,7 +7386,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "#PWR074")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -7452,7 +7482,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "478d3db1-d723-4f0e-b7d9-0646e21a9191")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR033"
 			(at 62.23 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -7512,7 +7542,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "#PWR044")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -7520,7 +7550,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 57.15 143.51 0)
+		(at 66.04 143.51 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -7530,8 +7560,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "49a5ca9d-445c-4ed4-894f-9bd88e1bb7e9")
-		(property "Reference" "#PWR070"
-			(at 57.15 149.86 0)
+		(property "Reference" "#PWR027"
+			(at 66.04 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7542,7 +7572,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 57.15 147.32 0)
+			(at 66.04 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7552,7 +7582,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 57.15 143.51 0)
+			(at 66.04 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7563,7 +7593,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 57.15 143.51 0)
+			(at 66.04 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7574,7 +7604,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 57.15 143.51 0)
+			(at 66.04 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7590,7 +7620,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "#PWR070")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -7607,7 +7637,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4e021f57-e57c-4d34-8769-d213a41ef799")
-		(property "Reference" "C34"
+		(property "Reference" "C24"
 			(at 65.024 178.054 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7671,7 +7701,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "C34")
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -7688,7 +7718,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "59e32abe-b1d0-4914-b66f-13d9ce9483f7")
-		(property "Reference" "R11"
+		(property "Reference" "R10"
 			(at 96.774 167.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7785,7 +7815,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "R11")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -7803,7 +7833,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5f0583e1-dba7-4617-8285-320bb8dedfc5")
-		(property "Reference" "R8"
+		(property "Reference" "R11"
 			(at 183.388 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7898,7 +7928,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "R8")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -7994,7 +8024,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "67a898ad-d198-4aa0-950c-af2083cfad8b")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR041"
 			(at 142.24 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -8054,7 +8084,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "#PWR043")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -8071,7 +8101,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "717d5bc3-9e75-4dfe-9091-94f5247ea751")
-		(property "Reference" "#PWR051"
+		(property "Reference" "#PWR043"
 			(at 151.13 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -8131,7 +8161,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "#PWR051")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -8148,7 +8178,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "725b15d1-18b5-47d7-b6aa-2e03d0c09f6e")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR040"
 			(at 134.62 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -8208,7 +8238,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "#PWR042")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -8225,7 +8255,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "763bccd3-9701-4158-b4dd-925531de4b40")
-		(property "Reference" "#PWR052"
+		(property "Reference" "#PWR042"
 			(at 147.32 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -8285,7 +8315,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "#PWR052")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -8303,7 +8333,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "76da7078-de16-4b0c-b526-cee0adf8a625")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR031"
 			(at 62.23 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -8363,7 +8393,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "#PWR050")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -8380,7 +8410,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7da9c3a0-d4d8-4f41-917d-5f03ce7eeee5")
-		(property "Reference" "R12"
+		(property "Reference" "R6"
 			(at 43.18 167.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8477,7 +8507,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "R12")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -8494,7 +8524,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "803c8084-ea34-40cf-a2ce-10caa457bef1")
-		(property "Reference" "J5"
+		(property "Reference" "J3"
 			(at 54.61 49.784 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8595,7 +8625,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "J5")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -8612,7 +8642,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "80e44ebf-be2c-4dd0-93a5-31c627108ea1")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR036"
 			(at 80.01 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -8672,7 +8702,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "#PWR045")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -8690,7 +8720,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8f0b727c-c54b-488a-9802-692e577e83c7")
-		(property "Reference" "R35"
+		(property "Reference" "R7"
 			(at 58.166 104.14 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8785,7 +8815,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "R35")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -8803,7 +8833,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8fa18edb-e734-460b-8544-4efc45543956")
-		(property "Reference" "#PWR085"
+		(property "Reference" "#PWR045"
 			(at 260.35 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -8863,7 +8893,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "#PWR085")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -8871,7 +8901,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 45.72 130.81 90)
+		(at 44.45 130.81 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -8881,8 +8911,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "909e69e1-fa8d-475d-adac-c0e3cc71684b")
-		(property "Reference" "#PWR072"
-			(at 49.53 130.81 0)
+		(property "Reference" "#PWR026"
+			(at 48.26 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8893,7 +8923,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 41.91 130.81 90)
+			(at 40.64 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8904,7 +8934,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 45.72 130.81 0)
+			(at 44.45 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8915,7 +8945,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 130.81 0)
+			(at 44.45 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8926,7 +8956,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 45.72 130.81 0)
+			(at 44.45 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8942,7 +8972,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "#PWR072")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -8959,7 +8989,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "92ed5982-d79e-44c2-bdf9-c263981445ec")
-		(property "Reference" "C32"
+		(property "Reference" "C26"
 			(at 142.494 65.532 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9023,7 +9053,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "C32")
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -9031,7 +9061,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 53.34 128.27 270)
+		(at 62.23 128.27 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -9041,8 +9071,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "95121e2c-f883-494a-8894-c54d84349edf")
-		(property "Reference" "R36"
-			(at 58.166 127 90)
+		(property "Reference" "R8"
+			(at 67.056 127 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9052,7 +9082,7 @@
 			)
 		)
 		(property "Value" "330R"
-			(at 47.752 127 90)
+			(at 56.642 127 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9062,7 +9092,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 53.34 130.048 90)
+			(at 62.23 130.048 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9073,7 +9103,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 53.34 128.27 0)
+			(at 62.23 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9084,7 +9114,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 53.34 128.27 0)
+			(at 62.23 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9095,7 +9125,7 @@
 			)
 		)
 		(property "Note" ""
-			(at 53.34 128.27 90)
+			(at 62.23 128.27 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9106,7 +9136,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 53.34 128.27 90)
+			(at 62.23 128.27 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9117,7 +9147,7 @@
 			)
 		)
 		(property "MFR Part No" ""
-			(at 53.34 128.27 90)
+			(at 62.23 128.27 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9128,7 +9158,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 53.34 128.27 0)
+			(at 62.23 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9147,7 +9177,154 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "R36")
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Polyfuse")
+		(at 52.07 130.81 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "965c9b94-3dee-41b8-a610-d7e90be5321f")
+		(property "Reference" "F1"
+			(at 52.07 134.62 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2A"
+			(at 52.07 137.16 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_1812_4532Metric"
+			(at 52.07 132.588 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "PTC resettable fuse 2A hold 24V 1812"
+			(at 52.07 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" ""
+			(at 52.07 130.81 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 52.07 130.81 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFR Part No" "SMD1812P200TF/24"
+			(at 52.07 130.81 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 52.07 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C434887"
+			(at 2.54 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Class" "Extended"
+			(at 2.54 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f9bac616-91ee-4466-aebc-60d5fc17c520")
+		)
+		(pin "2"
+			(uuid "d24ef2c8-673e-4363-842c-80e1d51be4a9")
+		)
+		(instances
+			(project "Homekey"
+				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
+					(reference "F1")
 					(unit 1)
 				)
 			)
@@ -9164,7 +9341,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "98da4223-9b52-4863-9560-d7ad244144c1")
-		(property "Reference" "#PWR049"
+		(property "Reference" "#PWR038"
 			(at 113.03 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -9224,7 +9401,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "#PWR049")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -9355,7 +9532,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9c654889-755b-4423-918f-753eecd20d94")
-		(property "Reference" "J4"
+		(property "Reference" "J2"
 			(at 54.61 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9480,7 +9657,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "J4")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -9498,7 +9675,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9cefaa15-5e38-4481-a1f6-c9f9c8b00a1f")
-		(property "Reference" "R9"
+		(property "Reference" "R12"
 			(at 183.388 89.154 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9593,7 +9770,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "R9")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -9756,7 +9933,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b658d125-08fa-4838-95da-e8c43731970c")
-		(property "Reference" "C29"
+		(property "Reference" "C22"
 			(at 44.704 178.054 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9831,7 +10008,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "C29")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -9848,7 +10025,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bb23d076-f46f-47a6-9003-ee2d394896f6")
-		(property "Reference" "#PWR054"
+		(property "Reference" "#PWR024"
 			(at 45.72 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -9908,7 +10085,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "#PWR054")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -9916,7 +10093,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 53.34 135.89 0)
+		(at 62.23 135.89 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -9926,8 +10103,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c20616ac-64e5-4cf2-8057-92808c8d8050")
-		(property "Reference" "C54"
-			(at 52.832 133.604 0)
+		(property "Reference" "C23"
+			(at 61.722 133.604 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9938,7 +10115,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 52.832 138.176 0)
+			(at 61.722 138.176 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9949,7 +10126,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 54.3052 132.08 0)
+			(at 63.1952 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9960,7 +10137,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 53.34 135.89 0)
+			(at 62.23 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9971,7 +10148,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 53.34 135.89 0)
+			(at 62.23 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9990,7 +10167,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "C54")
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -10007,7 +10184,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dc12efd1-79e7-4c36-9d35-1b4c3743b6c0")
-		(property "Reference" "U1"
+		(property "Reference" "U2"
 			(at 153.2733 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10199,7 +10376,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "U1")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -10387,7 +10564,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e0ee18b2-3632-4482-b8e2-d97e33a5903d")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR022"
 			(at 41.91 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -10447,7 +10624,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "#PWR048")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -10466,7 +10643,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e9141f72-0bce-4542-9773-f23caf7dcff3")
-		(property "Reference" "#PWR071"
+		(property "Reference" "#PWR025"
 			(at 49.53 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -10527,7 +10704,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "#PWR071")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -10544,7 +10721,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eb5c137c-e2ff-41b1-9968-41cf587198e4")
-		(property "Reference" "#PWR073"
+		(property "Reference" "#PWR028"
 			(at 60.96 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -10604,7 +10781,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "#PWR073")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -10622,7 +10799,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f0adeaa8-d910-4a2c-bf84-25a601b6109f")
-		(property "Reference" "#PWR083"
+		(property "Reference" "#PWR044"
 			(at 210.82 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -10682,166 +10859,10 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "#PWR083")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
 		)
-	)
-	(symbol
-		(lib_id "Device:Polyfuse")
-		(at 49.53 130.81 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "965c9b94-3dee-41b8-a610-d7e90be5321f")
-		(property "Reference" "F2"
-			(at 46.53 133.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "2A"
-			(at 46.53 136.21 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Fuse:Fuse_1812_4532Metric"
-			(at 49.53 132.588 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 49.53 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "PTC resettable fuse 2A hold 24V 1812"
-			(at 49.53 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" ""
-			(at 49.53 130.81 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 49.53 130.81 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFR Part No" "SMD1812P200TF/24"
-			(at 49.53 130.81 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" ""
-			(at 49.53 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB" "C434887"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC Class" "Extended"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f9bac616-91ee-4466-aebc-60d5fc17c520")
-		)
-		(pin "2"
-			(uuid "d24ef2c8-673e-4363-842c-80e1d51be4a9")
-		)
-		(instances
-			(project "Homekey"
-				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/41d98d3b-40e8-42b4-9eac-bd82a45a039c"
-					(reference "F2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 64.77 130.81) (xy 53.34 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1ac5893c-df3a-42b6-b564-f4af675e0243")
 	)
 )

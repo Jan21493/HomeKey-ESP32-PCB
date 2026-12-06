@@ -4674,7 +4674,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "03be8add-8ac5-461a-8299-c91bcca2aad3")
-		(property "Reference" "U2"
+		(property "Reference" "U1"
 			(at 151.892 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4888,7 +4888,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/18dde409-6af5-4dc2-8e7a-03cef80bd424"
-					(reference "U2")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -4982,7 +4982,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "06c6f26e-db93-473d-84ef-43a496024676")
-		(property "Reference" "C9"
+		(property "Reference" "C7"
 			(at 146.304 78.232 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5046,7 +5046,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/18dde409-6af5-4dc2-8e7a-03cef80bd424"
-					(reference "C9")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -5223,7 +5223,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "09cb3c91-5c99-4d83-8b50-4d5ed97a698c")
-		(property "Reference" "C5"
+		(property "Reference" "C3"
 			(at 117.094 78.232 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5309,7 +5309,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/18dde409-6af5-4dc2-8e7a-03cef80bd424"
-					(reference "C5")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -5326,7 +5326,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0a77ef65-a9b6-4353-912b-e305db84db8b")
-		(property "Reference" "C11"
+		(property "Reference" "C9"
 			(at 148.844 59.436 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5390,7 +5390,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/18dde409-6af5-4dc2-8e7a-03cef80bd424"
-					(reference "C11")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -5723,7 +5723,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2e2434fc-92e0-442f-a9bd-f2fbb6aa09e6")
-		(property "Reference" "C8"
+		(property "Reference" "C6"
 			(at 141.224 59.182 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5809,7 +5809,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/18dde409-6af5-4dc2-8e7a-03cef80bd424"
-					(reference "C8")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -6061,7 +6061,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "34226e3f-8973-4994-9866-1065bb0375d5")
-		(property "Reference" "SEL1"
+		(property "Reference" "SEL2"
 			(at 204.47 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6148,7 +6148,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/18dde409-6af5-4dc2-8e7a-03cef80bd424"
-					(reference "SEL1")
+					(reference "SEL2")
 					(unit 1)
 				)
 			)
@@ -6740,7 +6740,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "52da55ab-872f-45bd-97ca-70c8bb33b674")
-		(property "Reference" "C6"
+		(property "Reference" "C4"
 			(at 124.714 78.486 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6804,7 +6804,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/18dde409-6af5-4dc2-8e7a-03cef80bd424"
-					(reference "C6")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -6821,7 +6821,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5461fbcf-42c2-4a11-bada-23616ec387a6")
-		(property "Reference" "C12"
+		(property "Reference" "C10"
 			(at 167.894 75.692 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6885,7 +6885,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/18dde409-6af5-4dc2-8e7a-03cef80bd424"
-					(reference "C12")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -6904,7 +6904,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5537f23b-82c1-4e1d-8592-9f294c0332e8")
-		(property "Reference" "SEL0"
+		(property "Reference" "SEL1"
 			(at 204.47 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6991,7 +6991,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/18dde409-6af5-4dc2-8e7a-03cef80bd424"
-					(reference "SEL0")
+					(reference "SEL1")
 					(unit 1)
 				)
 			)
@@ -7119,7 +7119,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5ce79dbc-da82-41b2-ad6f-27069e97a12a")
-		(property "Reference" "#FLG04"
+		(property "Reference" "#FLG01"
 			(at 139.7 32.385 0)
 			(hide yes)
 			(show_name no)
@@ -7213,7 +7213,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/18dde409-6af5-4dc2-8e7a-03cef80bd424"
-					(reference "#FLG04")
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -7307,7 +7307,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5f3f7c7f-fbf8-4644-bab7-b1cc52298069")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR017"
 			(at 173.99 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -7367,7 +7367,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/18dde409-6af5-4dc2-8e7a-03cef80bd424"
-					(reference "#PWR018")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -7384,7 +7384,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6108531c-42f4-4742-974c-e36138ee66ed")
-		(property "Reference" "C20"
+		(property "Reference" "C18"
 			(at 250.952 123.698 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7490,7 +7490,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/18dde409-6af5-4dc2-8e7a-03cef80bd424"
-					(reference "C20")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -7507,7 +7507,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "71069070-847e-4492-af94-9a7149eb81f9")
-		(property "Reference" "C21"
+		(property "Reference" "C19"
 			(at 250.952 140.716 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7613,7 +7613,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/18dde409-6af5-4dc2-8e7a-03cef80bd424"
-					(reference "C21")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -7742,7 +7742,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7fc6ee52-78db-4c0f-b0b1-ca141e900bf5")
-		(property "Reference" "C4"
+		(property "Reference" "C2"
 			(at 91.694 136.906 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7839,7 +7839,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/18dde409-6af5-4dc2-8e7a-03cef80bd424"
-					(reference "C4")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -7856,7 +7856,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "820c4f99-685f-4f6c-b590-eae0a90581f2")
-		(property "Reference" "C10"
+		(property "Reference" "C8"
 			(at 147.574 40.386 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7920,7 +7920,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/18dde409-6af5-4dc2-8e7a-03cef80bd424"
-					(reference "C10")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -8168,7 +8168,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "916352b9-9518-4b77-8084-f5f96a4a8a56")
-		(property "Reference" "C13"
+		(property "Reference" "C11"
 			(at 174.244 136.906 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8232,7 +8232,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/18dde409-6af5-4dc2-8e7a-03cef80bd424"
-					(reference "C13")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -8249,7 +8249,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "98a8d6e7-a595-4cfa-a531-edceb1c63bd6")
-		(property "Reference" "C15"
+		(property "Reference" "C13"
 			(at 182.88 101.854 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8344,7 +8344,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/18dde409-6af5-4dc2-8e7a-03cef80bd424"
-					(reference "C15")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -8438,7 +8438,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a2c31c90-de88-4ba6-932a-596b8c6ae3e0")
-		(property "Reference" "C18"
+		(property "Reference" "C16"
 			(at 240.284 129.032 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8535,7 +8535,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/18dde409-6af5-4dc2-8e7a-03cef80bd424"
-					(reference "C18")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -8629,7 +8629,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b6191b13-05f0-46f9-a14a-625578c48215")
-		(property "Reference" "C7"
+		(property "Reference" "C5"
 			(at 139.954 40.132 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8693,7 +8693,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/18dde409-6af5-4dc2-8e7a-03cef80bd424"
-					(reference "C7")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -8710,7 +8710,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bfef3b56-eec4-47cc-bf56-6c68a2ecd3f6")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR019"
 			(at 191.77 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -8804,7 +8804,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/18dde409-6af5-4dc2-8e7a-03cef80bd424"
-					(reference "#PWR017")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -8822,7 +8822,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c3c9e0f9-574b-41c1-8d95-24ec1f7e213e")
-		(property "Reference" "#FLG05"
+		(property "Reference" "#FLG02"
 			(at 140.97 51.435 0)
 			(hide yes)
 			(show_name no)
@@ -8916,7 +8916,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/18dde409-6af5-4dc2-8e7a-03cef80bd424"
-					(reference "#FLG05")
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -8933,7 +8933,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c41aaef8-802d-415d-9c19-fce453354b7d")
-		(property "Reference" "C23"
+		(property "Reference" "C21"
 			(at 259.334 140.716 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9030,7 +9030,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/18dde409-6af5-4dc2-8e7a-03cef80bd424"
-					(reference "C23")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -9047,7 +9047,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ccdc5a9e-5600-4601-89ca-841261072480")
-		(property "Reference" "C14"
+		(property "Reference" "C12"
 			(at 180.34 116.8908 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9142,7 +9142,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/18dde409-6af5-4dc2-8e7a-03cef80bd424"
-					(reference "C14")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -9159,7 +9159,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dafb7dc8-bb36-44c1-87f3-ca419bede73e")
-		(property "Reference" "C22"
+		(property "Reference" "C20"
 			(at 259.334 128.016 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9256,7 +9256,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/18dde409-6af5-4dc2-8e7a-03cef80bd424"
-					(reference "C22")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -9385,7 +9385,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e85a94da-53d7-4e50-b5d0-39cfab3c096b")
-		(property "Reference" "C19"
+		(property "Reference" "C17"
 			(at 240.284 139.192 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9482,7 +9482,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/18dde409-6af5-4dc2-8e7a-03cef80bd424"
-					(reference "C19")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -9691,7 +9691,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e9726097-9b0a-44bf-9dfb-b5cf036b9a8b")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR018"
 			(at 190.5 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -9752,7 +9752,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/18dde409-6af5-4dc2-8e7a-03cef80bd424"
-					(reference "#PWR019")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -9769,7 +9769,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ea3da38a-6814-43dc-81d7-4780418d9166")
-		(property "Reference" "C16"
+		(property "Reference" "C14"
 			(at 232.41 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9866,7 +9866,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/18dde409-6af5-4dc2-8e7a-03cef80bd424"
-					(reference "C16")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -9960,7 +9960,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f6559eae-5bc6-463b-a1a5-efecd6cf5e53")
-		(property "Reference" "C17"
+		(property "Reference" "C15"
 			(at 232.41 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10057,7 +10057,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/18dde409-6af5-4dc2-8e7a-03cef80bd424"
-					(reference "C17")
+					(reference "C15")
 					(unit 1)
 				)
 			)

@@ -144,7 +144,7 @@
 				)
 			)
 		)
-		(property "Value" "22R"
+		(property "Value" "120R"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -309,7 +309,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "+3.3V_S3")
+			(net "+5V")
 			(pintype "passive")
 			(uuid "0f5620ab-32b9-46e1-9563-9bf889eaa2a1")
 		)
@@ -3152,7 +3152,7 @@
 			(size 1 5.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "+3.3V_S3")
+			(net "+5V")
 			(pinfunction "Pin_1_1")
 			(pintype "passive")
 			(uuid "0dbbe407-9cfb-4234-8536-db736af09be0")
@@ -3241,7 +3241,7 @@
 				)
 			)
 		)
-		(property "Value" "22R"
+		(property "Value" "120R"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3406,7 +3406,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "+3.3V_S3")
+			(net "+5V")
 			(pintype "passive")
 			(uuid "f559c04d-c26f-4235-828a-c0e70fa83895")
 		)
@@ -3863,7 +3863,7 @@
 				)
 			)
 		)
-		(property "Value" "33R"
+		(property "Value" "180R"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4019,7 +4019,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "+3.3V_S3")
+			(net "+5V")
 			(pintype "passive")
 			(uuid "09eb4961-038b-4728-9d73-ea32d15c2fcc")
 		)
@@ -4435,7 +4435,7 @@
 				)
 			)
 		)
-		(property "Value" "22R"
+		(property "Value" "120R"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4591,7 +4591,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "+3.3V_S3")
+			(net "+5V")
 			(pintype "passive")
 			(uuid "355eef52-b418-4de5-9a80-f3be0eb2974f")
 		)
@@ -4634,7 +4634,7 @@
 				)
 			)
 		)
-		(property "Value" "22R"
+		(property "Value" "120R"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4799,7 +4799,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "+3.3V_S3")
+			(net "+5V")
 			(pintype "passive")
 			(uuid "7b84ecab-bb49-409e-9e18-21aa95457d63")
 		)
@@ -5527,7 +5527,7 @@
 				)
 			)
 		)
-		(property "Value" "22R"
+		(property "Value" "120R"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5692,7 +5692,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "+3.3V_S3")
+			(net "+5V")
 			(pintype "passive")
 			(uuid "0cfba372-4479-4c2f-a914-1473218888b7")
 		)
@@ -5726,7 +5726,7 @@
 				)
 			)
 		)
-		(property "Value" "22R"
+		(property "Value" "120R"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5891,7 +5891,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "+3.3V_S3")
+			(net "+5V")
 			(pintype "passive")
 			(uuid "b3d4588b-bb68-4771-b992-04b13d283b30")
 		)
@@ -6032,7 +6032,7 @@
 				)
 			)
 		)
-		(property "Value" "75R"
+		(property "Value" "270R"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6188,7 +6188,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "+3.3V_S3")
+			(net "+5V")
 			(pintype "passive")
 			(uuid "1d42b090-6f6f-4843-b780-9423ff6a08f5")
 		)
@@ -10412,7 +10412,7 @@
 				)
 			)
 		)
-		(property "Value" "22R"
+		(property "Value" "120R"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -10577,7 +10577,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "+3.3V_S3")
+			(net "+5V")
 			(pintype "passive")
 			(uuid "be0a9392-cfbd-4daa-ad38-e37f8b0f60b2")
 		)
@@ -10611,7 +10611,7 @@
 				)
 			)
 		)
-		(property "Value" "22R"
+		(property "Value" "120R"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -10776,7 +10776,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "+3.3V_S3")
+			(net "+5V")
 			(pintype "passive")
 			(uuid "e08e7384-badf-4262-8615-b357ac2f2e32")
 		)
@@ -12146,7 +12146,7 @@
 		(end 214.85 113.6)
 		(width 0.8)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "037813c2-ea81-4b8e-bc7a-033175aea31e")
 	)
 	(segment
@@ -12154,7 +12154,7 @@
 		(end 107.815 125.5025)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "0f470431-2add-4843-be37-531990148e91")
 	)
 	(segment
@@ -12162,7 +12162,7 @@
 		(end 204.25 99.4)
 		(width 0.8)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "1631cbbd-12bb-4b4c-9df8-1b5f54175ff7")
 	)
 	(segment
@@ -12170,7 +12170,7 @@
 		(end 215.45 113)
 		(width 0.8)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "1dab516c-486a-49ce-b5c9-c7e53837cac9")
 	)
 	(segment
@@ -12178,7 +12178,7 @@
 		(end 204.25 72.6)
 		(width 0.8)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "280040e5-e7bb-4d0a-96c6-98fd9b2ab832")
 	)
 	(segment
@@ -12186,7 +12186,7 @@
 		(end 109.1375 117.425)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "2e28967e-1ebf-4bb0-80cb-b21f48e1c185")
 	)
 	(segment
@@ -12194,7 +12194,7 @@
 		(end 214.85 108.8)
 		(width 0.8)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "3090c573-5a04-4b39-a708-8827d4acabab")
 	)
 	(segment
@@ -12202,7 +12202,7 @@
 		(end 204.225 108.975)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "3284c4e1-4090-4243-b1d0-e31d4d9dd693")
 	)
 	(segment
@@ -12210,7 +12210,7 @@
 		(end 105.3375 72.8)
 		(width 0.8)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "48acebb1-5743-48e1-a1cb-b1375a90089b")
 	)
 	(segment
@@ -12218,7 +12218,7 @@
 		(end 205.35 113.6)
 		(width 0.8)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "4950f9f5-52c2-4ae5-a6a3-046f589af886")
 	)
 	(segment
@@ -12226,7 +12226,7 @@
 		(end 99.5375 125.9675)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "5345d66b-6f14-4c90-bf72-648c825dab49")
 	)
 	(segment
@@ -12234,7 +12234,7 @@
 		(end 215.45 109.4)
 		(width 0.8)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "628860bc-f8c5-486c-835f-ef47770b5ea4")
 	)
 	(segment
@@ -12242,7 +12242,7 @@
 		(end 204.25 79.4)
 		(width 0.8)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "628ce820-d87f-439d-a84a-2818c96d2e93")
 	)
 	(segment
@@ -12250,7 +12250,7 @@
 		(end 107.79 73)
 		(width 0.8)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "651c226f-0df4-448f-9987-158c3a69606d")
 	)
 	(segment
@@ -12258,7 +12258,7 @@
 		(end 202.85 79.6)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "66c821da-7ef9-415a-b546-b28993cc766e")
 	)
 	(segment
@@ -12266,7 +12266,7 @@
 		(end 204.25 112.5)
 		(width 0.8)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "6956f709-7995-4e76-9dd6-8ff725f6de31")
 	)
 	(segment
@@ -12274,7 +12274,7 @@
 		(end 107.79 108.065)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "6a3ce78d-9b6d-4d5d-a7a1-63cf6ec72d9b")
 	)
 	(segment
@@ -12282,7 +12282,7 @@
 		(end 107.99 72.8)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "71fc7f69-5603-4c0a-b323-4af9611b5d3c")
 	)
 	(segment
@@ -12290,7 +12290,7 @@
 		(end 204.25 99.4)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "7808fa9d-2815-4961-887f-c4e635cea7ad")
 	)
 	(segment
@@ -12298,7 +12298,7 @@
 		(end 204.075 90.175)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "7b19fc33-787a-4b71-a8b7-fd924b551aac")
 	)
 	(segment
@@ -12306,7 +12306,7 @@
 		(end 107.1175 126.2)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "8080ce4b-8be9-4d76-a04a-6832079cb809")
 	)
 	(segment
@@ -12314,7 +12314,7 @@
 		(end 204.25 90)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "81d7ee20-234f-4767-99c0-45927aa57d3b")
 	)
 	(segment
@@ -12322,7 +12322,7 @@
 		(end 204.25 89.6)
 		(width 0.8)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "8c051d6d-40f0-4a5a-9785-f0ba18ef0522")
 	)
 	(segment
@@ -12330,7 +12330,7 @@
 		(end 99.5125 125)
 		(width 0.8)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "91951948-efbf-4596-ad5a-0e3bcc082fa8")
 	)
 	(segment
@@ -12338,7 +12338,7 @@
 		(end 204.25 89.6)
 		(width 0.8)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "9339de38-c1e9-4a36-8325-b743ef6d30e4")
 	)
 	(segment
@@ -12346,7 +12346,7 @@
 		(end 204.25 79.4)
 		(width 0.8)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "989daa18-5206-427d-8ff0-191e48696ea8")
 	)
 	(segment
@@ -12354,7 +12354,7 @@
 		(end 109.115 99.0475)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "a31c4aeb-429d-4604-9a49-f4a1cb4212a6")
 	)
 	(segment
@@ -12362,7 +12362,7 @@
 		(end 204.25 109)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "a6f244b9-75da-49a3-8100-ab4d1118f548")
 	)
 	(segment
@@ -12370,7 +12370,7 @@
 		(end 109.1375 89.625)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "ada6f423-f509-44f8-bea8-3d64827315ae")
 	)
 	(segment
@@ -12378,7 +12378,7 @@
 		(end 204.25 79.4)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "b02a3b61-1859-4e50-9ca8-769a4cd74e5d")
 	)
 	(segment
@@ -12386,7 +12386,7 @@
 		(end 107.79 108.065)
 		(width 0.8)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "b551297c-60cb-49f6-8438-ef6a0f2c049b")
 	)
 	(segment
@@ -12394,7 +12394,7 @@
 		(end 107.79 108.065)
 		(width 0.8)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "b9306160-d93c-4801-8711-b1c35559f9a1")
 	)
 	(segment
@@ -12402,7 +12402,7 @@
 		(end 99.77 126.2)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "c18d797e-9725-488a-8599-319bc0199355")
 	)
 	(segment
@@ -12410,7 +12410,7 @@
 		(end 105.3375 72.8)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "c1e1ff57-b4fb-44c9-9540-6735252d23d1")
 	)
 	(segment
@@ -12418,7 +12418,7 @@
 		(end 107.98 99.0475)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "ca58b3ec-fd42-4046-9c1b-67961fa73a48")
 	)
 	(segment
@@ -12426,7 +12426,7 @@
 		(end 204.05 79.6)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "d31b3c0c-c487-4e80-98e0-41a8e57de40a")
 	)
 	(segment
@@ -12434,7 +12434,7 @@
 		(end 107.79 117.4)
 		(width 0.8)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "d390246e-2b88-4242-89d8-e1612dc345d1")
 	)
 	(segment
@@ -12442,7 +12442,7 @@
 		(end 204.25 90)
 		(width 0.8)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "dfae978d-ed1c-426c-a053-a5790ce96117")
 	)
 	(segment
@@ -12450,7 +12450,7 @@
 		(end 107.815 117.425)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "ebf34593-d2aa-4ae8-9367-23417947a2aa")
 	)
 	(segment
@@ -12458,7 +12458,7 @@
 		(end 109.1325 108.255)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "f09712d8-253d-4302-a001-abfad51e3e57")
 	)
 	(segment
@@ -12466,7 +12466,7 @@
 		(end 212.5 108.8)
 		(width 0.8)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "f8169bab-c6af-43df-947f-f3b4145ab6d3")
 	)
 	(segment
@@ -12474,7 +12474,7 @@
 		(end 107.98 108.255)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "+3.3V_S3")
+		(net "+5V")
 		(uuid "fa15cfb7-89dd-4cf5-a2dd-90c3b72569f0")
 	)
 	(segment

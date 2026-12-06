@@ -4608,7 +4608,7 @@
 				)
 			)
 		)
-		(property "Value" "22R"
+		(property "Value" "120R"
 			(at 134.62 195.58 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5208,7 +5208,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V_S3"
+		(property "Value" "+5V"
 			(at 182.88 205.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5579,7 +5579,7 @@
 				)
 			)
 		)
-		(property "Value" "22R"
+		(property "Value" "120R"
 			(at 134.62 162.56 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6599,7 +6599,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "75R"
+		(property "Value" "270R"
 			(at 207.01 146.0499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6991,7 +6991,7 @@
 				)
 			)
 		)
-		(property "Value" "22R"
+		(property "Value" "120R"
 			(at 97.79 179.07 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7239,7 +7239,7 @@
 				)
 			)
 		)
-		(property "Value" "22R"
+		(property "Value" "120R"
 			(at 134.62 179.07 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7828,7 +7828,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V_S3"
+		(property "Value" "+5V"
 			(at 204.47 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8082,7 +8082,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V_S3"
+		(property "Value" "+5V"
 			(at 104.14 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8464,7 +8464,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V_S3"
+		(property "Value" "+5V"
 			(at 383.54 23.622 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8542,7 +8542,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V_S3"
+		(property "Value" "+5V"
 			(at 289.56 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8664,7 +8664,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V_S3"
+		(property "Value" "+5V"
 			(at 140.97 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9053,7 +9053,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "33R"
+		(property "Value" "180R"
 			(at 292.1 146.0499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9558,7 +9558,7 @@
 				)
 			)
 		)
-		(property "Value" "22R"
+		(property "Value" "120R"
 			(at 97.79 162.56 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10015,7 +10015,7 @@
 				)
 			)
 		)
-		(property "Value" "22R"
+		(property "Value" "120R"
 			(at 97.79 195.58 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10407,7 +10407,7 @@
 				)
 			)
 		)
-		(property "Value" "22R"
+		(property "Value" "120R"
 			(at 97.79 212.09 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10788,7 +10788,7 @@
 				)
 			)
 		)
-		(property "Value" "22R"
+		(property "Value" "120R"
 			(at 134.62 212.09 90)
 			(show_name no)
 			(do_not_autoplace no)

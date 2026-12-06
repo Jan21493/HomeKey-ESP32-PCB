@@ -89,7 +89,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -444,6 +443,12 @@
 		(path "/a7801b57-8668-4278-ada7-341ae551c816")
 		(sheetname "/")
 		(sheetfile "NFC-Front.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1386,6 +1391,12 @@
 		(path "/4a329427-4b9a-4c4a-b552-a5731784ffab")
 		(sheetname "/")
 		(sheetfile "NFC-Front.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1833,6 +1844,12 @@
 		(path "/d8966e7d-802e-47b3-875d-ac04b535ae3c")
 		(sheetname "/")
 		(sheetfile "NFC-Front.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6332,6 +6349,12 @@
 		(path "/e9d7c86a-c33f-4f1a-a70f-6f3ada0368e7")
 		(sheetname "/")
 		(sheetfile "NFC-Front.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7177,6 +7200,12 @@
 		(path "/91f7733b-70f0-4514-ac5b-eb5b02585323")
 		(sheetname "/")
 		(sheetfile "NFC-Front.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10066,6 +10095,12 @@
 		(path "/55c18402-4bc4-4960-bf90-78f07c223fd2")
 		(sheetname "/")
 		(sheetfile "NFC-Front.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10911,6 +10946,12 @@
 		(path "/ecc43e06-1ea3-4574-a827-a7b589e46fbd")
 		(sheetname "/")
 		(sheetfile "NFC-Front.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11358,6 +11399,12 @@
 		(path "/5aee5108-a3c3-469d-889f-6383916ecc43")
 		(sheetname "/")
 		(sheetfile "NFC-Front.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11688,7 +11735,7 @@
 		)
 	)
 	(gr_line
-		(start 110.1 73)
+		(start 110.15 73)
 		(end 201.9 73)
 		(stroke
 			(width 0.15)
@@ -11698,8 +11745,8 @@
 		(uuid "4ffbb238-5c3f-4483-b8b4-ed2e5011559a")
 	)
 	(gr_line
-		(start 110.1 125)
-		(end 110.1 73)
+		(start 110.15 125)
+		(end 110.15 73)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -11809,7 +11856,7 @@
 	)
 	(gr_line
 		(start 201.9 125)
-		(end 110.1 125)
+		(end 110.15 125)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -11977,6 +12024,17 @@
 			(justify left)
 		)
 	)
+	(gr_text "+3.3V"
+		(at 102.6 108 0)
+		(layer "F.SilkS")
+		(uuid "72741df9-ce5d-43a6-855b-0354eb3ea7f7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
 	(gr_text "Clear 1mm PMMA-sheet for backlight distribution"
 		(at 129.4 72.05 0)
 		(layer "F.SilkS")
@@ -11992,6 +12050,17 @@
 		(at 155.5 126.25 0)
 		(layer "F.SilkS")
 		(uuid "a8e23383-1767-4f12-91f2-223bfe2ab67b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "+5V"
+		(at 214.8 111.4 0)
+		(layer "F.SilkS")
+		(uuid "68526d4c-8060-48af-9c28-af0b664c9659")
 		(effects
 			(font
 				(size 1 1)

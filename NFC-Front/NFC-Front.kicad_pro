@@ -752,7 +752,7 @@
         "uuid": "08d50a8d-5302-47d2-ac41-35d34302a84e"
       }
     ],
-    "used_designators": "#FLG2,#PWR1-16,C3,J3-5,NT1,Q2-3,R21-26",
+    "used_designators": "#FLG2,#FLG10,#PWR1-17,ANT_COIL1,C3,J3-5,NT1,Q2-3,R21-26",
     "variants": []
   },
   "sheets": [

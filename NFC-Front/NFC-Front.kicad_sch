@@ -2481,6 +2481,16 @@
 		)
 		(uuid "a582df4a-a697-401f-8d87-075a8b9e26f4")
 	)
+	(text "Note: +5V for LEDs via J2 to ESP32-S3 board,\n    +3.3V for microphone via J4 to ESP32-P4 board"
+		(exclude_from_sim no)
+		(at 253.492 212.852 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+		)
+		(uuid "ca2679c6-7bea-4afa-a7eb-773c2b64cbfa")
+	)
 	(text "I2S-Microphone PUI DMM-4026-B-I2S-R\nwill be connected to ESS32-P4-NANO PCB\n\n\nNote: microphone is located on bottom of chip, \nopening on bottom of pcb required and front panel cutout"
 		(exclude_from_sim no)
 		(at 255.016 63.5 0)
@@ -2533,12 +2543,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "176409bc-0bc8-4f8b-b209-b8d59ef03c04")
-	)
-	(junction
-		(at 105.41 241.3)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "255a2a24-d3ae-4783-ad9d-9a14a2842d3e")
 	)
 	(junction
 		(at 73.66 189.23)
@@ -2605,6 +2609,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "823b81fc-0c2e-4558-ac06-7fed5faed3a0")
+	)
+	(junction
+		(at 105.41 241.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "84237ae7-a384-4198-a116-7cf2e884d2ed")
 	)
 	(junction
 		(at 100.33 228.6)
@@ -2812,7 +2822,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 76.2) (xy 67.31 73.66)
+			(xy 52.07 74.93) (xy 52.07 72.39)
 		)
 		(stroke
 			(width 0)
@@ -3029,16 +3039,6 @@
 			(type default)
 		)
 		(uuid "3ad9f895-4192-436c-b4ec-ca5a65a10381")
-	)
-	(wire
-		(pts
-			(xy 105.41 241.3) (xy 110.49 241.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3b77e235-fa0f-454d-bcaf-2a1c614ab383")
 	)
 	(wire
 		(pts
@@ -3562,7 +3562,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 76.2) (xy 69.85 73.66)
+			(xy 54.61 74.93) (xy 54.61 72.39)
 		)
 		(stroke
 			(width 0)
@@ -3792,7 +3792,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 241.3) (xy 105.41 241.3)
+			(xy 100.33 241.3) (xy 110.49 241.3)
 		)
 		(stroke
 			(width 0)
@@ -3962,6 +3962,16 @@
 	)
 	(wire
 		(pts
+			(xy 388.62 40.64) (xy 388.62 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee8fbb23-dcd9-46be-a9d4-fd33c95e822f")
+	)
+	(wire
+		(pts
 			(xy 109.22 63.5) (xy 109.22 66.04)
 		)
 		(stroke
@@ -4111,7 +4121,7 @@
 		(uuid "0c4621f3-0989-4db1-9fb2-8b418f18edf4")
 	)
 	(label "ANTENNA"
-		(at 67.31 76.2 180)
+		(at 52.07 74.93 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4161,7 +4171,7 @@
 		(uuid "88889650-bf7b-4f70-af7e-4480204a9012")
 	)
 	(label "ANTENNA"
-		(at 69.85 76.2 0)
+		(at 54.61 74.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6577,6 +6587,82 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 388.62 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "600e0368-8b67-4ffc-b10a-8d1aafdbd60c")
+		(property "Reference" "#FLG010"
+			(at 391.62 36.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 391.62 42.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 388.62 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 388.62 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 388.62 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d8a8b5f2-af29-4e19-9013-4a745e0f792c")
+		)
+		(instances
+			(project "NFC-Front"
+				(path "/08d50a8d-5302-47d2-ac41-35d34302a84e"
+					(reference "#FLG010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 204.47 144.78 0)
 		(unit 1)
@@ -6822,6 +6908,128 @@
 			(project "NFC-Front"
 				(path "/08d50a8d-5302-47d2-ac41-35d34302a84e"
 					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 388.62 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "765bc5af-8c5d-410e-b83d-1b27375a8f86")
+		(property "Reference" "#PWR017"
+			(at 388.62 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_S3"
+			(at 388.62 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 388.62 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 388.62 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 388.62 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 388.62 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" ""
+			(at 388.62 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Class" ""
+			(at 388.62 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFR Part No" ""
+			(at 388.62 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5edfbb03-b083-4145-8d94-6e44f3006ea7")
+		)
+		(instances
+			(project "NFC-Front"
+				(path "/08d50a8d-5302-47d2-ac41-35d34302a84e"
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -7353,7 +7561,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "90524c9a-e2f1-4321-83fb-5e99b5bdaa36")
-		(property "Reference" "NT1"
+		(property "Reference" "ANT1"
 			(at 132.08 68.5799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7461,7 +7669,7 @@
 		(instances
 			(project "NFC-Front"
 				(path "/08d50a8d-5302-47d2-ac41-35d34302a84e"
-					(reference "NT1")
+					(reference "ANT1")
 					(unit 1)
 				)
 			)
@@ -8765,7 +8973,7 @@
 	)
 	(symbol
 		(lib_id "Device:Antenna_Loop")
-		(at 67.31 68.58 0)
+		(at 52.07 67.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8773,9 +8981,10 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "b6bb9de5-9b67-4b91-9763-fe020770bbdc")
-		(property "Reference" "ANT1"
-			(at 66.294 68.58 0)
+		(property "Reference" "ANT_COIL1"
+			(at 58.42 66.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8786,7 +8995,7 @@
 			)
 		)
 		(property "Value" "PCB-coil approx. 1,4uH"
-			(at 58.166 62.23 0)
+			(at 58.42 68.5799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8797,7 +9006,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 67.31 68.58 0)
+			(at 52.07 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8808,7 +9017,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 68.58 0)
+			(at 52.07 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8818,7 +9027,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 67.31 68.58 0)
+			(at 52.07 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8828,7 +9037,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 67.31 68.58 0)
+			(at 52.07 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8839,7 +9048,7 @@
 			)
 		)
 		(property "JLCPCB" ""
-			(at 67.31 68.58 0)
+			(at 52.07 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8850,7 +9059,7 @@
 			)
 		)
 		(property "JLC Class" ""
-			(at 67.31 68.58 0)
+			(at 52.07 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8861,7 +9070,7 @@
 			)
 		)
 		(property "MFR Part No" ""
-			(at 67.31 68.58 0)
+			(at 52.07 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8880,7 +9089,7 @@
 		(instances
 			(project "NFC-Front"
 				(path "/08d50a8d-5302-47d2-ac41-35d34302a84e"
-					(reference "ANT1")
+					(reference "ANT_COIL1")
 					(unit 1)
 				)
 			)
@@ -9866,82 +10075,6 @@
 			(project "NFC-Front"
 				(path "/08d50a8d-5302-47d2-ac41-35d34302a84e"
 					(reference "#FLG01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 105.41 243.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fb8a4f2b-2836-44fd-94bd-6a863704f8b8")
-		(property "Reference" "#FLG09"
-			(at 108.41 240.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 108.41 246.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 105.41 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 105.41 243.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 105.41 243.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "78eb3d46-a8f1-4325-b26e-ba86af5dfd24")
-		)
-		(instances
-			(project "NFC-Front"
-				(path "/08d50a8d-5302-47d2-ac41-35d34302a84e"
-					(reference "#FLG09")
 					(unit 1)
 				)
 			)

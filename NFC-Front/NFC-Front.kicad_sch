@@ -4640,7 +4640,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 1MΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 100mW 75V 120Ω Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 134.62 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -4662,7 +4662,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C23345"
+		(property "JLCPCB" "C22787"
 			(at 134.62 189.23 90)
 			(hide yes)
 			(show_name no)
@@ -4673,7 +4673,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "0603WAF220JT5E"
+		(property "MFR Part No" "0603WAF1200T5E"
 			(at 134.62 189.23 90)
 			(hide yes)
 			(show_name no)
@@ -5611,7 +5611,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 1MΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 100mW 75V 120Ω Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 134.62 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -5633,7 +5633,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C23345"
+		(property "JLCPCB" "C22787"
 			(at 134.62 156.21 90)
 			(hide yes)
 			(show_name no)
@@ -5644,7 +5644,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "0603WAF220JT5E"
+		(property "MFR Part No" "0603WAF1200T5E"
 			(at 134.62 156.21 90)
 			(hide yes)
 			(show_name no)
@@ -6632,7 +6632,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 75V 75Ω Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 100mW 75V 270Ω Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 204.47 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -6654,7 +6654,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "0603WAF750JT5E"
+		(property "MFR Part No" "0603WAF2700T5E"
 			(at 204.47 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -6665,7 +6665,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C4275"
+		(property "JLCPCB" "C22966"
 			(at 204.47 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -7023,7 +7023,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 1MΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 100mW 75V 120Ω Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 97.79 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -7045,7 +7045,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C23345"
+		(property "JLCPCB" "C22787"
 			(at 97.79 172.72 90)
 			(hide yes)
 			(show_name no)
@@ -7056,7 +7056,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "0603WAF220JT5E"
+		(property "MFR Part No" "0603WAF1200T5E"
 			(at 97.79 172.72 90)
 			(hide yes)
 			(show_name no)
@@ -7271,7 +7271,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 1MΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 100mW 75V 120Ω Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 134.62 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -7293,7 +7293,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C23345"
+		(property "JLCPCB" "C22787"
 			(at 134.62 172.72 90)
 			(hide yes)
 			(show_name no)
@@ -7304,7 +7304,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "0603WAF220JT5E"
+		(property "MFR Part No" "0603WAF1200T5E"
 			(at 134.62 172.72 90)
 			(hide yes)
 			(show_name no)
@@ -9086,7 +9086,7 @@
 				)
 			)
 		)
-		(property "Description" "C23140"
+		(property "Description" "-55℃~+155℃ 100mW 75V 180Ω Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 289.56 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -9108,7 +9108,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "0603WAF330JT5E"
+		(property "MFR Part No" "0603WAF1800T5E"
 			(at 289.56 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -9119,7 +9119,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C23140"
+		(property "JLCPCB" "C22828"
 			(at 289.56 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -9590,7 +9590,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 1MΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 100mW 75V 120Ω Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 97.79 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -9612,7 +9612,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C23345"
+		(property "JLCPCB" "C22787"
 			(at 97.79 156.21 90)
 			(hide yes)
 			(show_name no)
@@ -9623,7 +9623,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "0603WAF220JT5E"
+		(property "MFR Part No" "0603WAF1200T5E"
 			(at 97.79 156.21 90)
 			(hide yes)
 			(show_name no)
@@ -9872,6 +9872,82 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 105.41 243.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fb8a4f2b-2836-44fd-94bd-6a863704f8b8")
+		(property "Reference" "#FLG09"
+			(at 108.41 240.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 108.41 246.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 105.41 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 243.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 105.41 243.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "78eb3d46-a8f1-4325-b26e-ba86af5dfd24")
+		)
+		(instances
+			(project "NFC-Front"
+				(path "/08d50a8d-5302-47d2-ac41-35d34302a84e"
+					(reference "#FLG09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 105.41 243.84 0)
 		(unit 1)
@@ -10047,7 +10123,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 1MΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 100mW 75V 120Ω Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 97.79 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -10069,7 +10145,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C23345"
+		(property "JLCPCB" "C22787"
 			(at 97.79 189.23 90)
 			(hide yes)
 			(show_name no)
@@ -10080,7 +10156,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "0603WAF220JT5E"
+		(property "MFR Part No" "0603WAF1200T5E"
 			(at 97.79 189.23 90)
 			(hide yes)
 			(show_name no)
@@ -10439,7 +10515,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 1MΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 100mW 75V 120Ω Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 97.79 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -10461,7 +10537,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C23345"
+		(property "JLCPCB" "C22787"
 			(at 97.79 205.74 90)
 			(hide yes)
 			(show_name no)
@@ -10472,7 +10548,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "0603WAF220JT5E"
+		(property "MFR Part No" "0603WAF1200T5E"
 			(at 97.79 205.74 90)
 			(hide yes)
 			(show_name no)
@@ -10820,7 +10896,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 1MΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 100mW 75V 120Ω Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 134.62 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -10842,7 +10918,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C23345"
+		(property "JLCPCB" "C22787"
 			(at 134.62 205.74 90)
 			(hide yes)
 			(show_name no)
@@ -10853,7 +10929,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "0603WAF220JT5E"
+		(property "MFR Part No" "0603WAF1200T5E"
 			(at 134.62 205.74 90)
 			(hide yes)
 			(show_name no)

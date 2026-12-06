@@ -66,6 +66,19 @@ Use the exact LED manufacturer's voltage range, pinout, logic thresholds, and ti
 
 Provide local decoupling at the external pixel (for example, 100 nF where required by its datasheet), consider a data-line series resistor, and budget the worst-case LED current together with ESP32, NFC, and optional Ethernet consumption. Do not power an arbitrary LED strip from this header. A 5 V-only pixel needs a separate suitable supply and, where required, a compatible level shifter; do not apply 5 V to an ESP32 GPIO.
 
+## Power supply (schematic update, PCB not yet synchronized)
+
+`Power.kicad_sch` now provides 24 V DC input, 3.3 V and 5 V (2 A). Run *Update PCB from Schematic* before routing the new parts.
+
+| Stage | Parts | Notes |
+|---|---|---|
+| Input protection | J2 -> F1 (PTC 1.5 A/24 V) -> D5 (SS54, reverse polarity) -> D7 (SMBJ24A TVS) + C63 (47 uF/63 V electrolytic) | The electrolytic damps hot-plug ringing; the TPS5430 absolute maximum is 40 V. Keep D7/C63 close to the input. |
+| 3.3 V | U5 TPS5430 (R16 10 k / R17 5k6 + R20 300 R) | unchanged |
+| 5 V / 2 A | U6 TPS5430, L5 15 uH, D6 SS54 (R37 10 k / R38 3 k + R39 300 R, about 4.92 V) | Output caps C59/C60 are 10 V tantalum. Supplies the NFC front (J6 pin 1) and the pixel header J7 pin 2. |
+| Pixel fuse | F2 (PTC 2 A/24 V) | Between +5V and the pixel supply node (C54). |
+
+Switching loops of U5 and U6 must stay compact; keep the 5 V feed to the front away from the inductors.
+
 ## First prototype and assembly
 
 The first build is planned as approximately **2–3 boards from JLCPCB**. The goal is to populate the base board except for the optional Ethernet module/header installation and intentionally unpopulated tuning parts, while favoring JLCPCB Basic parts and keeping Extended parts to a minimum. External NFC antenna, reed contact, magnet, and pixel are separate peripherals.

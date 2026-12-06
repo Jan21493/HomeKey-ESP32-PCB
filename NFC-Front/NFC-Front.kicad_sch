@@ -6599,7 +6599,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "270R"
+		(property "Value" "150R"
 			(at 207.01 146.0499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6632,7 +6632,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 75V 270Ω Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 100mW 75V 150Ω Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 204.47 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -6654,7 +6654,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "0603WAF2700T5E"
+		(property "MFR Part No" "0603WAF1500T5E"
 			(at 204.47 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -6665,7 +6665,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22966"
+		(property "JLCPCB" "C22808"
 			(at 204.47 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -9053,7 +9053,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "180R"
+		(property "Value" "100R"
 			(at 292.1 146.0499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9086,7 +9086,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 75V 180Ω Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 100mW 75V 100Ω Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 289.56 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -9108,7 +9108,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "0603WAF1800T5E"
+		(property "MFR Part No" "0603WAF1000T5E"
 			(at 289.56 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -9119,7 +9119,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22828"
+		(property "JLCPCB" "C22775"
 			(at 289.56 144.78 0)
 			(hide yes)
 			(show_name no)

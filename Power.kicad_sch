@@ -4941,7 +4941,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "SXN(Shun Xiang Nuo Elec)"
 			(at 199.39 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -4965,6 +4965,17 @@
 		)
 		(property "JLCPCB" "C128693"
 			(at 199.39 57.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Class" "Extended"
+			(at 199.39 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6526,9 +6537,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3d326609-e32d-4dce-a1ab-380f053740df")
@@ -6552,7 +6563,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MPT-0,5-2-2.54_1x02_P2.54mm_Horizontal"
+		(property "Footprint" "TerminalBlock_4Ucon:TerminalBlock_4Ucon_1x02_P3.50mm_Horizontal"
 			(at 66.04 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -6574,7 +6585,7 @@
 				)
 			)
 		)
-		(property "Description" "150V 1x2P 2.54mm 2P 6A Green M1.6 Through Hole, Screw Terminal Blocks ROHS"
+		(property "Description" "TERM BLK 2POS SIDE ENT 3.5MM PCB"
 			(at 66.04 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -6585,7 +6596,7 @@
 				)
 			)
 		)
-		(property "Note" ""
+		(property "Note" "supports 1.5mm2 input wire"
 			(at 66.04 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -6596,7 +6607,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Ningbo Xinlaiya Elec."
+		(property "Manufacturer" "Phoenix Contact"
 			(at 66.04 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -6607,7 +6618,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "XY308-2.54-2P"
+		(property "MFR Part No" "1984617"
 			(at 66.04 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -6618,7 +6629,18 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C557685"
+		(property "JLCPCB" ""
+			(at 66.04 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Class" ""
 			(at 66.04 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -9052,7 +9074,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "RUILON(Shenzhen Ruilongyuan Elec)"
 			(at 82.55 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -9907,6 +9929,17 @@
 			)
 		)
 		(property "JLCPCB" "C165948"
+			(at 173.99 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Class" ""
 			(at 173.99 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -12238,6 +12271,17 @@
 				)
 			)
 		)
+		(property "JLC Class" "Basic"
+			(at 223.52 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "7e113996-3bcf-4b9a-841d-9fa473cef531")
 		)
@@ -12322,7 +12366,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "--"
 			(at 212.09 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -12356,6 +12400,17 @@
 			)
 		)
 		(property "JLCPCB" "C16133"
+			(at 212.09 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
 			(at 212.09 63.5 0)
 			(hide yes)
 			(show_name no)

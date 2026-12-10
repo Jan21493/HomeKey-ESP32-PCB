@@ -5,10 +5,10 @@
 	(layer "F.Cu")
 	(descr "Solder pads for pigtail antenna cable")
 	(tags "solder pads pigtail")
-	(property "Reference" "REF**"
-		(at 0 -3.37932 0)
+	(property "Reference" "ANT1"
+		(at -7 -0.4 0)
 		(layer "F.SilkS")
-		(uuid "0546af2e-09ec-4317-8d46-a563c132c982")
+		(uuid "62e4b71e-121e-4054-a679-6b9079bdad35")
 		(effects
 			(font
 				(size 1 1)
@@ -16,10 +16,11 @@
 			)
 		)
 	)
-	(property "Value" "Solderpads_3x3mm_Coax_Pigtail"
+	(property "Value" "NetTie_2"
 		(at 1.27 3.81 0)
 		(layer "F.Fab")
-		(uuid "1e25d521-f3c0-4d0a-8ecd-c9982a3fe057")
+		(hide yes)
+		(uuid "3a7722f0-8cc7-4941-a364-53dc92eaaaab")
 		(effects
 			(font
 				(size 1 1)
@@ -31,29 +32,30 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "bc77ae79-9ef3-4457-a9dc-877b5f0e6e50")
+		(uuid "2c0c635b-b9a1-490e-8b82-1e72fad89663")
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
 	)
-	(property "Description" ""
+	(property "Description" "Net tie, 2 pins"
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "02d13fab-d076-4102-a6ce-64900b6c7741")
+		(uuid "71d8b2ff-5ad6-491a-acf5-c13c02bab198")
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
 	)
-	(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+	(property "Manufacturer" ""
 		(at 0 0 0)
-		(layer "F.SilkS")
+		(unlocked yes)
+		(layer "F.Fab")
 		(hide yes)
-		(uuid "9f18631d-2488-4996-bc5d-436af3157efe")
+		(uuid "c9838857-93bc-4134-90ac-d184938182e9")
 		(effects
 			(font
 				(size 1 1)
@@ -61,37 +63,79 @@
 			)
 		)
 	)
-	(attr smd)
+	(property "JLCPCB" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fda3e0f0-3b65-4b41-a7d6-6c6901db8349")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "JLC Class" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a20c509c-f815-4d8d-85c4-d27309f3fd30")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MFR Part No" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "081f6d6d-df3d-486e-b613-b9540236f5d8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "Net*Tie*")
+	(sheetname "/")
+	(sheetfile "NFC-Front.kicad_sch")
+	(attr smd exclude_from_pos_files exclude_from_bom)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start -4.6 -2.135)
-		(end -4.6 2.135)
+		(start -4.75 -2.135)
+		(end -4.75 2.135)
 		(stroke
 			(width 0.12)
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "52899dfc-6f8c-4eb1-9014-8483b111cbf5")
+		(uuid "bd81a617-f969-47d4-b3ea-0563c5b6f3a7")
 	)
 	(fp_line
-		(start -4.6 2.135)
-		(end 4.6 2.135)
+		(start -4.75 2.135)
+		(end 4.75 2.135)
 		(stroke
 			(width 0.12)
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "c68d7712-a248-42f2-91e5-3e3c2b0ff7c3")
+		(uuid "1155a491-f207-4139-a80a-0c266c1c78c5")
 	)
 	(fp_line
-		(start 4.6 -2.135)
-		(end -4.6 -2.135)
+		(start 4.75 -2.135)
+		(end -4.75 -2.135)
 		(stroke
 			(width 0.12)
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "cd84f99d-b2fa-4135-bc8b-34c7881cc059")
+		(uuid "1c875433-9755-4b28-b408-717f9125834f")
 	)
 	(fp_line
 		(start 7.62 2.135)
@@ -101,7 +145,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "7ca0c329-9705-49bb-864c-cdf4a8872731")
+		(uuid "d8eb58aa-c751-44c2-a826-39bf03576afd")
 	)
 	(fp_line
 		(start 17.78 -2.135)
@@ -111,18 +155,29 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "5e4b15a2-7882-4758-95f4-53f0fe892a55")
+		(uuid "38287109-e532-444d-9514-78f6146140d9")
 	)
 	(fp_rect
-		(start -3.45 -2.13)
-		(end 3.45 2.13)
+		(start -4.75 -2.13)
+		(end -1 2.13)
 		(stroke
 			(width 0.05)
 			(type solid)
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "be7463dd-a059-4cfc-804f-865329db8441")
+		(uuid "5032b87e-c476-4621-bf1e-018e6a762af2")
+	)
+	(fp_rect
+		(start 1 -2.13)
+		(end 4.75 2.13)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "01da4298-751a-469b-a821-ab87ba8b2dc4")
 	)
 	(fp_line
 		(start -2.6 -0.9)
@@ -132,7 +187,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "7197f546-470d-4d62-a769-061faa4dd6ea")
+		(uuid "d4c8d816-d3ed-4a1a-b553-2cb1797a5824")
 	)
 	(fp_line
 		(start -2.6 1.8)
@@ -142,7 +197,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "19f99162-5ca2-457e-b7ae-99f715426749")
+		(uuid "b5ad709e-417f-40f6-9682-bd52a124f377")
 	)
 	(fp_line
 		(start -1.7 -1.8)
@@ -152,7 +207,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "cea7e638-e29a-46fa-8ce7-bd069092e245")
+		(uuid "1d112aba-337c-455d-b64f-9fd0c7e448de")
 	)
 	(fp_line
 		(start 2.6 -1.8)
@@ -162,7 +217,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "c2fa0692-ca83-421f-9e39-8d9f5600a36c")
+		(uuid "334f837e-7b89-4487-a5be-91b3e5638662")
 	)
 	(fp_line
 		(start 2.6 1.8)
@@ -172,13 +227,13 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "3feb45f3-6748-4797-afe2-4a3fa3896b07")
+		(uuid "49f1566d-f9de-43dd-8038-c753c7c15749")
 	)
 	(fp_text user "Glue area for"
 		(at 7.62 -0.32385 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "0ae14456-245e-4450-8f80-691f03750b6c")
+		(uuid "76bec4bc-d631-4cfd-adb5-d0f006aeac7f")
 		(effects
 			(font
 				(size 1 1)
@@ -191,7 +246,7 @@
 		(at 7.62 0.353172 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "bb8270f6-92b6-40df-805c-7505ebc362b6")
+		(uuid "be2797a6-f452-4ee5-8c81-2b8083c46324")
 		(effects
 			(font
 				(size 1 1)
@@ -201,9 +256,9 @@
 		)
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
+		(at 0 -3.375 0)
 		(layer "F.Fab")
-		(uuid "26ce8322-84bc-41a1-a8ce-116190926fec")
+		(uuid "f0a9380a-db30-4bcf-8749-a5cb68977f1d")
 		(effects
 			(font
 				(size 1 1)
@@ -212,18 +267,18 @@
 		)
 	)
 	(pad "1" smd roundrect
-		(at -2.54 0)
+		(at -2.75 0)
 		(size 3 3)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.135135)
-		(uuid "d4740eea-796a-4d19-95ec-93a94ff52862")
+		(uuid "a6d811ba-1f2b-4d89-aa6e-81e5e9560603")
 	)
 	(pad "2" smd roundrect
-		(at 2.54 0)
+		(at 2.75 0)
 		(size 3 3)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.135135)
-		(uuid "c991e7b9-84dd-4b93-9cc8-1fd94dabec94")
+		(uuid "6d0b8173-b190-4df0-bb0c-373c1c162eb2")
 	)
 	(embedded_fonts no)
 	(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_2114_3652Metric.step"

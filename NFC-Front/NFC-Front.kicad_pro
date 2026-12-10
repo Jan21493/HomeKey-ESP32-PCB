@@ -267,7 +267,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "0.5"
+      "sch_revision": "1.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -680,6 +680,12 @@
           "group_by": false,
           "label": "Note",
           "name": "Note",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Alternative",
+          "name": "Alternative",
           "show": true
         }
       ],

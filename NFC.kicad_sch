@@ -4784,6 +4784,17 @@
 				)
 			)
 		)
+		(property "Digikey" "Aliexpress"
+			(at 99.06 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "27"
 			(uuid "41a93f90-ad0a-4081-a7f1-06b9635dd218")
 		)
@@ -5561,6 +5572,39 @@
 				)
 			)
 		)
+		(property "Digikey" "CRCW06031K00FKEA"
+			(at 132.08 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "0603WAF1001T5E"
+			(at 132.08 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 132.08 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8b9f8159-4e7a-4cad-9744-4765d36e791a")
 		)
@@ -5675,6 +5719,28 @@
 		)
 		(property "JLCPCB" "C1333056"
 			(at 182.88 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Class" "Extended"
+			(at 182.88 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "LQW2UASR56G00L"
+			(at 182.88 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6123,7 +6189,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "34226e3f-8973-4994-9866-1065bb0375d5")
@@ -6407,6 +6473,17 @@
 				)
 			)
 		)
+		(property "Digikey" "CS06346-27.12M"
+			(at 60.96 134.62 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bb0de790-e906-4de6-bd3d-2fa310bc4305")
 		)
@@ -6503,7 +6580,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Vishay Intertech"
 			(at 226.06 121.92 90)
 			(hide yes)
 			(show_name no)
@@ -6516,6 +6593,39 @@
 		)
 		(property "MFR Part No" "CRCW06031R50FKEA"
 			(at 226.06 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "CRCW06031R50FKEA"
+			(at 226.06 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C6888006"
+			(at 226.06 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Class" "Extended"
+			(at 226.06 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6802,6 +6912,28 @@
 				)
 			)
 		)
+		(property "JLC Class" "Extended"
+			(at 182.88 142.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "LQW2UASR56G00L"
+			(at 182.88 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dee02c68-0f25-4205-8fad-f47a3eae5534")
 		)
@@ -6988,7 +7120,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5537f23b-82c1-4e1d-8592-9f294c0332e8")
@@ -7728,7 +7860,7 @@
 				)
 			)
 		)
-		(property "Value" "220R@100Mhz"
+		(property "Value" "600R@100Mhz"
 			(at 115.316 50.8 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7738,7 +7870,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
 			(at 115.57 55.118 90)
 			(hide yes)
 			(show_name no)
@@ -7793,8 +7925,30 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C1017"
+		(property "JLCPCB" "C1002"
 			(at 115.57 53.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 115.57 53.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "GZ2012D601TF"
+			(at 115.57 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7896,7 +8050,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Samsung"
 			(at 52.07 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -7907,7 +8061,18 @@
 				)
 			)
 		)
-		(property "MFR Part No" "0603-22pF-50V"
+		(property "MFR Part No" "CL10C220JB8NNNC"
+			(at 52.07 138.43 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C1653"
 			(at 52.07 138.43 90)
 			(hide yes)
 			(show_name no)
@@ -9469,6 +9634,17 @@
 				)
 			)
 		)
+		(property "Digikey" "CRCW06031K50FKEA"
+			(at 158.75 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7d2d7182-b283-4cba-934e-fd9781b28a36")
 		)
@@ -9675,7 +9851,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 72.39 91.44 90)
 			(hide yes)
 			(show_name no)
@@ -9686,8 +9862,41 @@
 				)
 			)
 		)
-		(property "MFR Part No" "0603-10K"
+		(property "MFR Part No" "0603WAF1002T5E"
 			(at 72.39 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 72.39 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C25804"
+			(at 72.39 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "CRCW060310K0FKEA"
+			(at 72.39 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10250,7 +10459,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Samsung"
 			(at 52.07 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -10261,7 +10470,18 @@
 				)
 			)
 		)
-		(property "MFR Part No" "0603-22pF-50V"
+		(property "MFR Part No" "CL10C220JB8NNNC"
+			(at 52.07 130.81 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C1653"
 			(at 52.07 130.81 90)
 			(hide yes)
 			(show_name no)
@@ -10308,7 +10528,7 @@
 				)
 			)
 		)
-		(property "Value" "220R@100Mhz"
+		(property "Value" "600R@100Mhz"
 			(at 114.046 31.75 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10318,7 +10538,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
 			(at 114.3 36.068 90)
 			(hide yes)
 			(show_name no)
@@ -10373,7 +10593,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C1017"
+		(property "JLCPCB" "C1002"
 			(at 114.3 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -10385,6 +10605,17 @@
 			)
 		)
 		(property "JLC Class" "Basic"
+			(at 114.3 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "GZ2012D601TF"
 			(at 114.3 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -10485,7 +10716,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Vishay Intertech"
 			(at 226.06 142.24 90)
 			(hide yes)
 			(show_name no)
@@ -10497,6 +10728,39 @@
 			)
 		)
 		(property "MFR Part No" "CRCW06031R50FKEA"
+			(at 226.06 142.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "CRCW06031R50FKEA"
+			(at 226.06 142.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Class" "Extended"
+			(at 226.06 142.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C6888006"
 			(at 226.06 142.24 90)
 			(hide yes)
 			(show_name no)

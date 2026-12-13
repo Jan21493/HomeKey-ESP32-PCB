@@ -4884,7 +4884,7 @@
 				)
 			)
 		)
-		(property "Footprint" "EasyEDA:LED-SMD_L2.1-W1.0-FD_WHITE"
+		(property "Footprint" "Footprints:LED-SMD_L2.8-W1.2-FD_WHITE"
 			(at 124.46 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -9945,7 +9945,7 @@
 				)
 			)
 		)
-		(property "Footprint" "EasyEDA:LED-SMD_L2.1-W1.0-FD_WHITE"
+		(property "Footprint" "Footprints:LED-SMD_L2.8-W1.2-FD_WHITE"
 			(at 87.63 205.74 0)
 			(hide yes)
 			(show_name no)

@@ -1,0 +1,201 @@
+(footprint "Fuse_2016_5041Metric"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Fuse SMD 2920 (7451 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size from: http://www.megastar.com/products/fusetronic/polyswitch/PDF/smd2920.pdf)")
+	(tags "fuse")
+	(property "Reference" "F2"
+		(at 0 3.8 180)
+		(layer "F.SilkS")
+		(uuid "34d539b6-5371-4cda-b67f-1ceb7db0524e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "1.5A"
+		(at 0 2.65 0)
+		(layer "F.Fab")
+		(uuid "15cfa1cc-bed8-48d8-b501-f5e64378b9bf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5b553720-21f0-4ecb-b9cf-c56730da9b5b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "PTC resettable fuse 1.5A hold 24V 1812"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b527039c-fa59-42fe-99fc-e412fdd2ad2d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "KiLib_Generator" "Extended"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0e04673e-1b94-4ea3-8799-2335fec92db2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "RUILON(Shenzhen Ruilongyuan Elec)"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2e746c7f-f8d1-49e4-93a4-c3edc08c1cbe")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Tolerance" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d5670971-3742-4877-870b-7760566b3b2b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MFR Part No" "SMD1812P150TF/24"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7cab9dd1-a37a-499f-bcaf-12cc0b067a4f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "JLCPCB" "C32404"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "45da0f79-4317-42de-b652-819267bfbe5e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "*polyfuse* *PTC*")
+	(sheetname "/Power/")
+	(sheetfile "Power.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.55 -2.25)
+		(end 1.55 -2.25)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "167f7096-e224-4f1e-8e34-a35748b6c945")
+	)
+	(fp_line
+		(start -1.55 2.25)
+		(end 1.55 2.25)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fd69da2a-f484-4597-bfe7-d6f4eaca8001")
+	)
+	(fp_rect
+		(start -3.4 -2.5)
+		(end 3.4 2.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "36fbfe4a-ca6b-4d9e-a38c-b75f3ffaf7c9")
+	)
+	(fp_rect
+		(start -2.45 -2.1)
+		(end 2.75 2.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "30358569-4d9a-4da2-ac05-48f6ab4abb5e")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "2e016f3c-395d-4196-8cff-0f0963f11747")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -2.45 0)
+		(size 1.5 4.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.12987)
+		(uuid "4e79d472-37d2-43df-b72a-5c6b5fdeb238")
+	)
+	(pad "2" smd roundrect
+		(at 2.45 0)
+		(size 1.5 4.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.12987)
+		(uuid "f2147a68-1380-48dd-8b46-9941fef48c4f")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_2920_7451Metric.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

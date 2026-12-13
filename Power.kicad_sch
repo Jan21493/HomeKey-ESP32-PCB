@@ -4626,6 +4626,16 @@
 		)
 		(uuid "fe0163cb-8d2e-49e9-8c5a-3c3e6bbcb190")
 	)
+	(label "unconnected-(J8-SHIELD-PadSH)_1"
+		(at 166.37 242.57 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7cbac5a2-57ef-4f78-bed6-85b32a4201bd")
+	)
 	(global_label "USB_D+"
 		(shape input)
 		(at 194.31 222.25 0)
@@ -4985,6 +4995,17 @@
 				)
 			)
 		)
+		(property "Digikey" "118-SRP6030WA-150MCT-ND"
+			(at 199.39 57.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1721bf89-f143-4237-addb-17d42dab8599")
 		)
@@ -5097,6 +5118,17 @@
 				)
 			)
 		)
+		(property "JLC Class" "Basic"
+			(at 92.71 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "48a62e05-4214-45ec-abf7-efa00fe6f880")
 		)
@@ -5123,7 +5155,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0e8029b3-9794-454d-a2db-22844c60bb8a")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR046"
 			(at 74.93 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -5183,7 +5215,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/e280ed20-7e15-4ef2-ac9d-516095406e26"
-					(reference "#PWR047")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -5353,6 +5385,17 @@
 			)
 		)
 		(property "JLCPCB" "C22452"
+			(at 186.69 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
 			(at 186.69 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -5593,7 +5636,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "259b6d9e-cd5b-4215-828f-bd4935a31c0b")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR048"
 			(at 133.35 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -5653,7 +5696,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/e280ed20-7e15-4ef2-ac9d-516095406e26"
-					(reference "#PWR046")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -5671,7 +5714,7 @@
 		(dnp no)
 		(uuid "25a8e862-7f95-4ca9-993d-9c182e2efe5c")
 		(property "Reference" "R13"
-			(at 192.786 208.534 90)
+			(at 192.024 208.534 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5757,6 +5800,28 @@
 			)
 		)
 		(property "JLCPCB" "C23186"
+			(at 196.85 209.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "CRCW06035K10FKEAC"
+			(at 196.85 209.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
 			(at 196.85 209.55 90)
 			(hide yes)
 			(show_name no)
@@ -6314,6 +6379,17 @@
 				)
 			)
 		)
+		(property "Digikey" "CRCW0603300RFKEA"
+			(at 205.74 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2ba8b1c1-4e57-4310-a60c-a55bcd84ec17")
 		)
@@ -6629,7 +6705,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" ""
+		(property "JLCPCB" "C3819527"
 			(at 66.04 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -6640,7 +6716,7 @@
 				)
 			)
 		)
-		(property "JLC Class" ""
+		(property "JLC Class" "Extended"
 			(at 66.04 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -6778,6 +6854,17 @@
 		)
 		(property "JLC Class" "Basic"
 			(at -158.75 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "CRCW060310K0FKEA"
+			(at 205.74 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7035,6 +7122,28 @@
 				)
 			)
 		)
+		(property "Digikey" "CRCW06035K60FKEAC"
+			(at 205.74 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 205.74 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1f3f9080-e4c7-48f0-8e53-c6b445b2df15")
 		)
@@ -7265,6 +7374,28 @@
 			)
 		)
 		(property "JLCPCB" "C9864"
+			(at 162.56 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "Aliexpress"
+			(at 162.56 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
 			(at 162.56 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -9041,7 +9172,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_1812_4532Metric"
+		(property "Footprint" "Homekey Footprints:Fuse_2016_5041Metric"
 			(at 82.55 58.928 90)
 			(hide yes)
 			(show_name no)
@@ -9063,7 +9194,7 @@
 				)
 			)
 		)
-		(property "Description" "PTC resettable fuse 1.5A hold 24V 1812"
+		(property "Description" "PTC resettable fuse 1.5A hold 33V 2016"
 			(at 82.55 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -9074,7 +9205,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "RUILON(Shenzhen Ruilongyuan Elec)"
+		(property "Manufacturer" "Littelfuse Inc."
 			(at 82.55 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -9096,7 +9227,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "SMD1812P150TF/24"
+		(property "MFR Part No" "2016L150/33DR"
 			(at 82.55 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -9107,7 +9238,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C32404"
+		(property "JLCPCB" "C2154106"
 			(at 82.55 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -9331,7 +9462,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "SXN(Shun Xiang Nuo Elec)"
 			(at 199.39 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -9366,6 +9497,17 @@
 		)
 		(property "JLC Class" "Extended"
 			(at -158.75 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "118-SRP6030WA-150MCT-ND"
+			(at 199.39 129.54 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9826,6 +9968,17 @@
 				)
 			)
 		)
+		(property "Digikey" "CRCW06033K00FKEA"
+			(at 205.74 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2b8cb6d9-b3c3-4656-b0d6-a925b16e2397")
 		)
@@ -9906,7 +10059,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Korean Hroparts Elec"
 			(at 173.99 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -9917,7 +10070,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" ""
+		(property "MFR Part No" "TYPE-C-31-M-12"
 			(at 173.99 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -9939,7 +10092,7 @@
 				)
 			)
 		)
-		(property "JLC Class" ""
+		(property "JLC Class" "Extended"
 			(at 173.99 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -10158,7 +10311,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a081aef9-18b8-4164-920a-812efc5567ad")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR047"
 			(at 125.73 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -10218,7 +10371,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/e280ed20-7e15-4ef2-ac9d-516095406e26"
-					(reference "#PWR048")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -10326,6 +10479,17 @@
 		)
 		(property "JLC Class" "Basic"
 			(at -158.75 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "Aliexpress"
+			(at 162.56 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10558,6 +10722,28 @@
 				)
 			)
 		)
+		(property "Digikey" "CRCW0603300RFKEA"
+			(at 205.74 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 205.74 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "29814e77-ae2a-44c5-b6b2-389b44a3875e")
 		)
@@ -10756,7 +10942,7 @@
 		(dnp no)
 		(uuid "c85ee712-0058-41c4-b3cf-7ae089c93b82")
 		(property "Reference" "R14"
-			(at 192.786 211.074 90)
+			(at 192.024 211.074 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10842,6 +11028,28 @@
 			)
 		)
 		(property "JLCPCB" "C23186"
+			(at 196.85 212.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "CRCW06035K10FKEAC"
+			(at 196.85 212.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
 			(at 196.85 212.09 90)
 			(hide yes)
 			(show_name no)
@@ -11295,6 +11503,17 @@
 			)
 		)
 		(property "JLCPCB" "C191023"
+			(at 196.85 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
 			(at 196.85 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -12156,6 +12375,28 @@
 				)
 			)
 		)
+		(property "JLC Class" "Basic"
+			(at 205.74 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "CRCW060310K0FKEA"
+			(at 205.74 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8377d943-0708-4adc-9c79-d954732f1af9")
 		)
@@ -12272,6 +12513,17 @@
 			)
 		)
 		(property "JLC Class" "Basic"
+			(at 223.52 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "Aliexpress"
 			(at 223.52 204.47 0)
 			(hide yes)
 			(show_name no)

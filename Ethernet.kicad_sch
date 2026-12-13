@@ -12337,7 +12337,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e5545109-b339-4099-af85-c69a421f347f")
-		(property "Reference" "J9"
+		(property "Reference" "J10"
 			(at 50.8 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12434,6 +12434,17 @@
 				)
 			)
 		)
+		(property "Digikey" ""
+			(at 52.07 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "8"
 			(uuid "82c04c04-cb7d-447c-8d72-197d58d65176")
 		)
@@ -12476,7 +12487,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/f2224717-5a5a-458b-8809-3eafe98a3433"
-					(reference "J9")
+					(reference "J10")
 					(unit 1)
 				)
 			)

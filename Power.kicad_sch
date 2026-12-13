@@ -6619,7 +6619,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3d326609-e32d-4dce-a1ab-380f053740df")
-		(property "Reference" "J7"
+		(property "Reference" "J9"
 			(at 66.04 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6727,6 +6727,17 @@
 				)
 			)
 		)
+		(property "Digikey" ""
+			(at 66.04 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ca210b23-3883-46fe-b94a-5ce92830b879")
 		)
@@ -6736,7 +6747,7 @@
 		(instances
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/e280ed20-7e15-4ef2-ac9d-516095406e26"
-					(reference "J7")
+					(reference "J9")
 					(unit 1)
 				)
 			)

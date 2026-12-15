@@ -2581,7 +2581,7 @@
 		(uuid "56511778-ab8f-4f3a-8365-af1784b1a80f")
 	)
 	(junction
-		(at 271.78 173.99)
+		(at 271.78 176.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5b41a960-b69c-4b68-a61b-badaebf43a13")
@@ -2599,7 +2599,7 @@
 		(uuid "7f85c2b7-1226-4730-adf9-25ff27285a98")
 	)
 	(junction
-		(at 266.7 161.29)
+		(at 266.7 163.83)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7fd12589-8c7f-46a0-9ba9-186f5043c702")
@@ -2647,7 +2647,7 @@
 		(uuid "bfdf06d9-f17f-49a3-b2ad-63371b03a8e0")
 	)
 	(junction
-		(at 186.69 173.99)
+		(at 186.69 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c93e9df7-3f94-4cef-a457-14e2886ffa15")
@@ -2671,7 +2671,7 @@
 		(uuid "d1a33006-65aa-4ab4-a915-bb0d2bd2e5e0")
 	)
 	(junction
-		(at 181.61 161.29)
+		(at 181.61 162.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d1f0d31e-4ee6-481e-b4a9-4889ae84fb25")
@@ -2732,7 +2732,7 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 173.99) (xy 271.78 173.99)
+			(xy 266.7 176.53) (xy 271.78 176.53)
 		)
 		(stroke
 			(width 0)
@@ -2752,7 +2752,7 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 161.29) (xy 266.7 163.83)
+			(xy 266.7 163.83) (xy 266.7 166.37)
 		)
 		(stroke
 			(width 0)
@@ -2872,7 +2872,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 173.99) (xy 186.69 173.99)
+			(xy 181.61 175.26) (xy 186.69 175.26)
 		)
 		(stroke
 			(width 0)
@@ -2892,7 +2892,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 161.29) (xy 184.15 161.29)
+			(xy 181.61 162.56) (xy 184.15 162.56)
 		)
 		(stroke
 			(width 0)
@@ -3012,7 +3012,7 @@
 	)
 	(wire
 		(pts
-			(xy 271.78 173.99) (xy 271.78 176.53)
+			(xy 271.78 176.53) (xy 271.78 179.07)
 		)
 		(stroke
 			(width 0)
@@ -3052,7 +3052,7 @@
 	)
 	(wire
 		(pts
-			(xy 276.86 173.99) (xy 276.86 166.37)
+			(xy 276.86 176.53) (xy 276.86 168.91)
 		)
 		(stroke
 			(width 0)
@@ -3072,7 +3072,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 173.99) (xy 186.69 176.53)
+			(xy 186.69 175.26) (xy 186.69 177.8)
 		)
 		(stroke
 			(width 0)
@@ -3082,7 +3082,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 161.29) (xy 161.29 161.29)
+			(xy 171.45 162.56) (xy 161.29 162.56)
 		)
 		(stroke
 			(width 0)
@@ -3142,7 +3142,7 @@
 	)
 	(wire
 		(pts
-			(xy 276.86 154.94) (xy 276.86 156.21)
+			(xy 276.86 154.94) (xy 276.86 158.75)
 		)
 		(stroke
 			(width 0)
@@ -3172,7 +3172,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 161.29) (xy 266.7 161.29)
+			(xy 264.16 163.83) (xy 266.7 163.83)
 		)
 		(stroke
 			(width 0)
@@ -3182,7 +3182,7 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 161.29) (xy 245.11 161.29)
+			(xy 256.54 163.83) (xy 245.11 163.83)
 		)
 		(stroke
 			(width 0)
@@ -3392,7 +3392,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 161.29) (xy 181.61 161.29)
+			(xy 179.07 162.56) (xy 181.61 162.56)
 		)
 		(stroke
 			(width 0)
@@ -3512,7 +3512,7 @@
 	)
 	(wire
 		(pts
-			(xy 271.78 173.99) (xy 276.86 173.99)
+			(xy 271.78 176.53) (xy 276.86 176.53)
 		)
 		(stroke
 			(width 0)
@@ -3542,7 +3542,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 173.99) (xy 191.77 173.99)
+			(xy 186.69 175.26) (xy 191.77 175.26)
 		)
 		(stroke
 			(width 0)
@@ -3642,7 +3642,7 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 161.29) (xy 269.24 161.29)
+			(xy 266.7 163.83) (xy 269.24 163.83)
 		)
 		(stroke
 			(width 0)
@@ -3672,7 +3672,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 173.99) (xy 191.77 166.37)
+			(xy 191.77 175.26) (xy 191.77 167.64)
 		)
 		(stroke
 			(width 0)
@@ -3692,7 +3692,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 173.99) (xy 181.61 171.45)
+			(xy 181.61 175.26) (xy 181.61 172.72)
 		)
 		(stroke
 			(width 0)
@@ -3722,7 +3722,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 161.29) (xy 181.61 163.83)
+			(xy 181.61 162.56) (xy 181.61 165.1)
 		)
 		(stroke
 			(width 0)
@@ -3772,7 +3772,7 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 173.99) (xy 266.7 171.45)
+			(xy 266.7 176.53) (xy 266.7 173.99)
 		)
 		(stroke
 			(width 0)
@@ -3902,7 +3902,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 153.67) (xy 191.77 156.21)
+			(xy 191.77 153.67) (xy 191.77 157.48)
 		)
 		(stroke
 			(width 0)
@@ -4131,7 +4131,7 @@
 		(uuid "0d83c396-1ba3-43dd-ae68-c3ed8c24d2ae")
 	)
 	(label "LED_BLUE"
-		(at 245.11 161.29 0)
+		(at 245.11 163.83 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4141,7 +4141,7 @@
 		(uuid "0fc2b0d3-9dbc-4126-8959-a152e9f2351b")
 	)
 	(label "LED_RED"
-		(at 161.29 161.29 0)
+		(at 161.29 162.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5076,7 +5076,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:AO3400A")
-		(at 274.32 161.29 0)
+		(at 274.32 163.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5087,17 +5087,6 @@
 		(fields_autoplaced yes)
 		(uuid "4c8d92a6-ef2b-467c-aec1-fc6fbe89c82d")
 		(property "Reference" "Q2"
-			(at 280.67 160.0199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "AO3400A"
 			(at 280.67 162.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5108,8 +5097,19 @@
 				(justify left)
 			)
 		)
+		(property "Value" "AO3400A"
+			(at 280.67 165.0999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 279.4 163.195 0)
+			(at 279.4 165.735 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5122,7 +5122,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
-			(at 279.4 165.1 0)
+			(at 279.4 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5134,7 +5134,7 @@
 			)
 		)
 		(property "Description" "-55℃~+150℃ 1 N-channel 1.45V 1.4W 30V 48mΩ@2.5V 5.7A 50pF 630pF 75pF 7nC@10V N-Channel SOT-23 MOSFETs ROHS"
-			(at 274.32 161.29 0)
+			(at 274.32 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5145,7 +5145,7 @@
 			)
 		)
 		(property "Manufacturer" "Alpha & Omega Semicon"
-			(at 274.32 161.29 0)
+			(at 274.32 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5156,7 +5156,7 @@
 			)
 		)
 		(property "MFR Part No" "AO3400A"
-			(at 274.32 161.29 0)
+			(at 274.32 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5167,7 +5167,7 @@
 			)
 		)
 		(property "JLCPCB" "C20917"
-			(at 274.32 161.29 0)
+			(at 274.32 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5178,7 +5178,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at 274.32 161.29 0)
+			(at 274.32 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5454,7 +5454,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 181.61 167.64 0)
+		(at 181.61 168.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5465,7 +5465,7 @@
 		(fields_autoplaced yes)
 		(uuid "50a74a76-efc6-41b6-9045-a2f096d61f2d")
 		(property "Reference" "R24"
-			(at 179.07 166.3699 0)
+			(at 179.07 167.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5476,7 +5476,7 @@
 			)
 		)
 		(property "Value" "10K"
-			(at 179.07 168.9099 0)
+			(at 179.07 170.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5487,7 +5487,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 181.61 167.64 0)
+			(at 181.61 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5498,7 +5498,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 181.61 167.64 0)
+			(at 181.61 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5509,7 +5509,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 181.61 167.64 0)
+			(at 181.61 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5520,7 +5520,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 181.61 167.64 0)
+			(at 181.61 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5531,7 +5531,7 @@
 			)
 		)
 		(property "JLCPCB" "C25804"
-			(at 181.61 167.64 0)
+			(at 181.61 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5542,7 +5542,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at 181.61 167.64 0)
+			(at 181.61 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5553,7 +5553,7 @@
 			)
 		)
 		(property "MFR Part No" ""
-			(at 181.61 167.64 0)
+			(at 181.61 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6240,7 +6240,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 271.78 176.53 0)
+		(at 271.78 179.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6251,7 +6251,7 @@
 		(fields_autoplaced yes)
 		(uuid "5af585f1-211c-4fc8-a30b-bb7dcd2d092b")
 		(property "Reference" "#PWR012"
-			(at 271.78 182.88 0)
+			(at 271.78 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6262,7 +6262,7 @@
 			)
 		)
 		(property "Value" "GND_S3"
-			(at 271.78 181.61 0)
+			(at 271.78 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6272,7 +6272,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 271.78 176.53 0)
+			(at 271.78 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6283,7 +6283,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 271.78 176.53 0)
+			(at 271.78 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6294,7 +6294,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 271.78 176.53 0)
+			(at 271.78 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6305,7 +6305,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 271.78 176.53 0)
+			(at 271.78 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6316,7 +6316,7 @@
 			)
 		)
 		(property "JLCPCB" ""
-			(at 271.78 176.53 0)
+			(at 271.78 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6327,7 +6327,7 @@
 			)
 		)
 		(property "JLC Class" ""
-			(at 271.78 176.53 0)
+			(at 271.78 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6338,7 +6338,7 @@
 			)
 		)
 		(property "MFR Part No" ""
-			(at 271.78 176.53 0)
+			(at 271.78 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6362,7 +6362,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 260.35 161.29 270)
+		(at 260.35 163.83 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6373,16 +6373,6 @@
 		(fields_autoplaced yes)
 		(uuid "5bc53563-2ffe-4e7c-b3f7-1200f2144c7e")
 		(property "Reference" "R20"
-			(at 260.35 154.94 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100R"
 			(at 260.35 157.48 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6392,8 +6382,18 @@
 				)
 			)
 		)
+		(property "Value" "100R"
+			(at 260.35 160.02 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 260.35 161.29 0)
+			(at 260.35 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6404,7 +6404,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 260.35 161.29 0)
+			(at 260.35 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6415,7 +6415,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 260.35 161.29 0)
+			(at 260.35 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6426,7 +6426,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 260.35 161.29 0)
+			(at 260.35 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6437,7 +6437,7 @@
 			)
 		)
 		(property "JLCPCB" "C22775"
-			(at 260.35 161.29 0)
+			(at 260.35 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6448,7 +6448,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at 260.35 161.29 0)
+			(at 260.35 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6459,7 +6459,7 @@
 			)
 		)
 		(property "MFR Part No" ""
-			(at 260.35 161.29 0)
+			(at 260.35 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6486,7 +6486,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 175.26 161.29 270)
+		(at 175.26 162.56 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6497,7 +6497,7 @@
 		(fields_autoplaced yes)
 		(uuid "5edbc9b8-4ce3-472c-b0d9-f74344d156da")
 		(property "Reference" "R19"
-			(at 175.26 154.94 90)
+			(at 175.26 156.21 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6507,7 +6507,7 @@
 			)
 		)
 		(property "Value" "100R"
-			(at 175.26 157.48 90)
+			(at 175.26 158.75 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6517,7 +6517,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 175.26 161.29 0)
+			(at 175.26 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6528,7 +6528,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 175.26 161.29 0)
+			(at 175.26 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6539,7 +6539,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 175.26 161.29 0)
+			(at 175.26 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6550,7 +6550,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 175.26 161.29 0)
+			(at 175.26 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6561,7 +6561,7 @@
 			)
 		)
 		(property "JLCPCB" "C22775"
-			(at 175.26 161.29 0)
+			(at 175.26 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6572,7 +6572,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at 175.26 161.29 0)
+			(at 175.26 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6583,7 +6583,7 @@
 			)
 		)
 		(property "MFR Part No" ""
-			(at 175.26 161.29 0)
+			(at 175.26 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7699,7 +7699,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 266.7 167.64 0)
+		(at 266.7 170.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7710,17 +7710,6 @@
 		(fields_autoplaced yes)
 		(uuid "9188784c-b750-4c54-90bb-553c1b9f156a")
 		(property "Reference" "R23"
-			(at 264.16 166.3699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10K"
 			(at 264.16 168.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7731,8 +7720,19 @@
 				(justify right)
 			)
 		)
+		(property "Value" "10K"
+			(at 264.16 171.4499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 266.7 167.64 0)
+			(at 266.7 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7743,7 +7743,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 266.7 167.64 0)
+			(at 266.7 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7754,7 +7754,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 266.7 167.64 0)
+			(at 266.7 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7765,7 +7765,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 266.7 167.64 0)
+			(at 266.7 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7776,7 +7776,7 @@
 			)
 		)
 		(property "JLCPCB" "C25804"
-			(at 266.7 167.64 0)
+			(at 266.7 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7787,7 +7787,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at 266.7 167.64 0)
+			(at 266.7 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7798,7 +7798,7 @@
 			)
 		)
 		(property "MFR Part No" ""
-			(at 266.7 167.64 0)
+			(at 266.7 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8170,7 +8170,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:AO3400A")
-		(at 189.23 161.29 0)
+		(at 189.23 162.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8181,7 +8181,7 @@
 		(fields_autoplaced yes)
 		(uuid "974edd7d-fa31-4ead-9ecf-55e64aad4cbd")
 		(property "Reference" "Q3"
-			(at 195.58 160.0199 0)
+			(at 195.58 161.2899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8192,7 +8192,7 @@
 			)
 		)
 		(property "Value" "AO3400A"
-			(at 195.58 162.5599 0)
+			(at 195.58 163.8299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8203,7 +8203,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 194.31 163.195 0)
+			(at 194.31 164.465 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8216,7 +8216,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
-			(at 194.31 165.1 0)
+			(at 194.31 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8228,7 +8228,7 @@
 			)
 		)
 		(property "Description" "-55℃~+150℃ 1 N-channel 1.45V 1.4W 30V 48mΩ@2.5V 5.7A 50pF 630pF 75pF 7nC@10V N-Channel SOT-23 MOSFETs ROHS"
-			(at 189.23 161.29 0)
+			(at 189.23 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8239,7 +8239,7 @@
 			)
 		)
 		(property "Manufacturer" "Alpha & Omega Semicon"
-			(at 189.23 161.29 0)
+			(at 189.23 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8250,7 +8250,7 @@
 			)
 		)
 		(property "MFR Part No" "AO3400A"
-			(at 189.23 161.29 0)
+			(at 189.23 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8261,7 +8261,7 @@
 			)
 		)
 		(property "JLCPCB" "C20917"
-			(at 189.23 161.29 0)
+			(at 189.23 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8272,7 +8272,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at 189.23 161.29 0)
+			(at 189.23 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10932,7 +10932,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 186.69 176.53 0)
+		(at 186.69 177.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10943,7 +10943,7 @@
 		(fields_autoplaced yes)
 		(uuid "ecd6e41b-ef3a-4103-9ae3-1e370b275f13")
 		(property "Reference" "#PWR015"
-			(at 186.69 182.88 0)
+			(at 186.69 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10954,7 +10954,7 @@
 			)
 		)
 		(property "Value" "GND_S3"
-			(at 186.69 181.61 0)
+			(at 186.69 182.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10964,7 +10964,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 186.69 176.53 0)
+			(at 186.69 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10975,7 +10975,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.69 176.53 0)
+			(at 186.69 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10986,7 +10986,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 186.69 176.53 0)
+			(at 186.69 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10997,7 +10997,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 186.69 176.53 0)
+			(at 186.69 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11008,7 +11008,7 @@
 			)
 		)
 		(property "JLCPCB" ""
-			(at 186.69 176.53 0)
+			(at 186.69 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11019,7 +11019,7 @@
 			)
 		)
 		(property "JLC Class" ""
-			(at 186.69 176.53 0)
+			(at 186.69 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11030,7 +11030,7 @@
 			)
 		)
 		(property "MFR Part No" ""
-			(at 186.69 176.53 0)
+			(at 186.69 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

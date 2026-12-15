@@ -9439,9 +9439,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4640f5ed-c08c-43a8-8015-781b3e184dba")
@@ -9500,7 +9500,7 @@
 				)
 			)
 		)
-		(property "Digikey" ""
+		(property "Digikey" "PESD5V0S1UA"
 			(at 123.19 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -9511,7 +9511,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Nexperia USA Inc."
 			(at 123.19 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -9522,7 +9522,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" ""
+		(property "MFR Part No" "PESD5V0S1UA"
 			(at 123.19 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -9533,7 +9533,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" ""
+		(property "JLCPCB" "C179414"
 			(at 123.19 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -9544,7 +9544,7 @@
 				)
 			)
 		)
-		(property "JLC Class" ""
+		(property "JLC Class" "Extended"
 			(at 123.19 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -12419,9 +12419,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "98bcd938-9307-4f58-a81f-7e8ece996189")
@@ -12480,7 +12480,7 @@
 				)
 			)
 		)
-		(property "Digikey" ""
+		(property "Digikey" "PESD5V0S1UA"
 			(at 54.61 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -12491,7 +12491,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Nexperia USA Inc."
 			(at 54.61 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -12502,7 +12502,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" ""
+		(property "MFR Part No" "PESD5V0S1UA"
 			(at 54.61 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -12513,7 +12513,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" ""
+		(property "JLCPCB" "C179414"
 			(at 54.61 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -12524,7 +12524,7 @@
 				)
 			)
 		)
-		(property "JLC Class" ""
+		(property "JLC Class" "Extended"
 			(at 54.61 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -13616,9 +13616,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "bd7d3126-f45e-4a55-8861-28772d31a19b")
 		(property "Reference" "U7"

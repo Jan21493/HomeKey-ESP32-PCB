@@ -7314,7 +7314,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 100mW 330Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 118.11 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -7347,7 +7347,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" ""
+		(property "MFR Part No" "0603WAF4701T5E"
 			(at 118.11 54.61 90)
 			(hide yes)
 			(show_name no)
@@ -7391,7 +7391,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" ""
+		(property "JLCPCB" "C23162"
 			(at 118.11 54.61 90)
 			(hide yes)
 			(show_name no)
@@ -7751,7 +7751,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF 50V X7R ±10%"
 			(at 98.298 121.666 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7783,8 +7783,74 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 93.98 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603KRX7R9BB104"
+			(at 93.98 123.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 93.98 123.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C14663"
+			(at 93.98 123.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFR Part No" "CC0603KRX7R9BB104"
+			(at 93.98 123.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 93.98 123.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "CAP CER 0.1UF 50V X7R 0603"
+			(at 93.98 123.19 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7832,7 +7898,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF 50V X7R ±10%"
 			(at 44.196 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7865,7 +7931,73 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 40.64 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603KRX7R9BB104"
+			(at 40.64 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 40.64 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C14663"
+			(at 40.64 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFR Part No" "CC0603KRX7R9BB104"
+			(at 40.64 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 40.64 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "CAP CER 0.1UF 50V X7R 0603"
 			(at 40.64 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -8170,7 +8302,7 @@
 				)
 			)
 		)
-		(property "Digikey" "CRCW060310K0FKEA"
+		(property "Digikey" "Vishay Dale, CRCW060310K0FKEA"
 			(at 62.23 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -8667,7 +8799,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 100mW 330Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 118.11 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -8700,7 +8832,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" ""
+		(property "MFR Part No" "0603WAF4701T5E"
 			(at 118.11 52.07 90)
 			(hide yes)
 			(show_name no)
@@ -8744,7 +8876,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" ""
+		(property "JLCPCB" "C23162"
 			(at 118.11 52.07 90)
 			(hide yes)
 			(show_name no)
@@ -9139,7 +9271,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 25V X5R ±10%"
 			(at 208.534 30.734 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9172,7 +9304,73 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "10uF 25V X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 208.28 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 208.28 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C15850"
+			(at 208.28 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFR Part No" "CL21A106KAYNNNE"
+			(at 208.28 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 208.28 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "CAP CER 10UF 50V X5R 0805"
+			(at 208.28 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "Murata GRM21BZ71C106KE15L (10 µF, X7R, 16 V, 0805)"
 			(at 208.28 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -9555,6 +9753,17 @@
 				)
 			)
 		)
+		(property "JLCPCB Rotation Offset" "180"
+			(at 123.19 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "706a4c1c-d9b3-4246-ac07-52319ed9b1ab")
 		)
@@ -9904,7 +10113,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1uF"
+		(property "Value" "1uF 25V X7R ±10%"
 			(at 65.024 185.166 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9937,7 +10146,73 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "1uF 25V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 62.23 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603KPX7R8BB105"
+			(at 62.23 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Class" "Extended"
+			(at 62.23 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C106858"
+			(at 62.23 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFR Part No" "CC0603KRX7R8BB105"
+			(at 62.23 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 62.23 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "1uF 25V X7R ±10% 0603 "
 			(at 62.23 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -10017,7 +10292,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 100mW 1kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 48.26 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -10050,7 +10325,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" ""
+		(property "MFR Part No" "0603WAF1001T5E"
 			(at 48.26 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -10072,7 +10347,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" ""
+		(property "JLCPCB" "C21190"
 			(at 48.26 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -10083,7 +10358,7 @@
 				)
 			)
 		)
-		(property "Digikey" ""
+		(property "Digikey" "Vishay Dale, CRCW06031K00FKEA"
 			(at 48.26 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -10308,7 +10583,7 @@
 				)
 			)
 		)
-		(property "Digikey" "CRCW060310K0FKEA"
+		(property "Digikey" "Vishay Dale, CRCW060310K0FKEA"
 			(at 95.25 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -10388,7 +10663,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 100mW 22Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 252.73 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -10432,7 +10707,7 @@
 				)
 			)
 		)
-		(property "Digikey" "CRCW060322R0FKEA"
+		(property "Digikey" "Vishay Dale, CRCW060322R0FKEA"
 			(at 252.73 50.8 90)
 			(hide yes)
 			(show_name no)
@@ -10582,6 +10857,17 @@
 		)
 		(property "JLC Class" ""
 			(at 156.21 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "PinHeader 2.54mm 3P optional"
+			(at 156.21 180.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10862,7 +11148,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF 50V X7R ±10%"
 			(at 119.888 121.666 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10894,8 +11180,74 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 115.57 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603KRX7R9BB104"
+			(at 115.57 123.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 115.57 123.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C14663"
+			(at 115.57 123.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFR Part No" "CC0603KRX7R9BB104"
+			(at 115.57 123.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 115.57 123.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "CAP CER 0.1UF 50V X7R 0603"
+			(at 115.57 123.19 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11043,7 +11395,7 @@
 				)
 			)
 		)
-		(property "Digikey" "CRCW060310K0FKEA"
+		(property "Digikey" "Vishay Dale, CRCW060310K0FKEA"
 			(at 81.28 147.32 90)
 			(hide yes)
 			(show_name no)
@@ -11345,7 +11697,7 @@
 				)
 			)
 		)
-		(property "Digikey" "CRCW060310K0FKEA"
+		(property "Digikey" "Vishay Dale, CRCW060310K0FKEA"
 			(at 109.22 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -11565,7 +11917,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 100mW 1kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 116.84 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -11598,7 +11950,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" ""
+		(property "MFR Part No" "0603WAF1001T5E"
 			(at 116.84 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -11620,7 +11972,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" ""
+		(property "JLCPCB" "C21190"
 			(at 116.84 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -11631,7 +11983,7 @@
 				)
 			)
 		)
-		(property "Digikey" ""
+		(property "Digikey" "Vishay Dale, CRCW06031K00FKEA"
 			(at 116.84 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -11857,7 +12209,7 @@
 				)
 			)
 		)
-		(property "Digikey" "CRCW060310K0FKEA"
+		(property "Digikey" "Vishay Dale, CRCW060310K0FKEA"
 			(at 40.64 77.47 90)
 			(hide yes)
 			(show_name no)
@@ -12061,7 +12413,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF 50V X7R ±10%"
 			(at 216.154 30.734 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12094,7 +12446,73 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 215.9 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603KRX7R9BB104"
+			(at 215.9 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 215.9 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C14663"
+			(at 215.9 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFR Part No" "CC0603KRX7R9BB104"
+			(at 215.9 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 215.9 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "CAP CER 0.1UF 50V X7R 0603"
 			(at 215.9 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -12174,7 +12592,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 100mW 330Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 124.46 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -12229,7 +12647,7 @@
 				)
 			)
 		)
-		(property "Digikey" "CRCW0603330RFKEA"
+		(property "Digikey" "Vishay Dale, CRCW0603330RFKEA"
 			(at 124.46 135.89 90)
 			(hide yes)
 			(show_name no)
@@ -12343,7 +12761,7 @@
 				)
 			)
 		)
-		(property "Note" "Use same part as F2 (1.5A) C32404 to save extended fee"
+		(property "Note" ""
 			(at 49.53 135.89 90)
 			(hide yes)
 			(show_name no)
@@ -12389,6 +12807,17 @@
 		)
 		(property "JLC Class" "Extended"
 			(at 0 5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, SMD1812B200TF/30"
+			(at 49.53 135.89 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12526,6 +12955,17 @@
 		)
 		(property "JLC Class" "Extended"
 			(at 54.61 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Rotation Offset" "180"
+			(at 54.61 91.44 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12970,7 +13410,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 100mW 22Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 252.73 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -13014,7 +13454,7 @@
 				)
 			)
 		)
-		(property "Digikey" "CRCW060322R0FKEA"
+		(property "Digikey" "Vishay Dale, CRCW060322R0FKEA"
 			(at 252.73 53.34 90)
 			(hide yes)
 			(show_name no)
@@ -13385,7 +13825,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF 50V X7R ±10%"
 			(at 112.014 92.456 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13418,7 +13858,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 109.22 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -13430,6 +13870,61 @@
 			)
 		)
 		(property "JLCPCB" "C14663"
+			(at 109.22 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603KRX7R9BB104"
+			(at 109.22 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 109.22 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFR Part No" "CC0603KRX7R9BB104"
+			(at 109.22 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 109.22 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "CAP CER 0.1UF 50V X7R 0603"
 			(at 109.22 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -13779,7 +14274,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF 50V X7R ±10%"
 			(at 59.182 149.606 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13812,7 +14307,73 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 59.69 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603KRX7R9BB104"
+			(at 59.69 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 59.69 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C14663"
+			(at 59.69 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFR Part No" "CC0603KRX7R9BB104"
+			(at 59.69 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 59.69 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "CAP CER 0.1UF 50V X7R 0603"
 			(at 59.69 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -14441,6 +15002,17 @@
 			)
 		)
 		(property "LCSC" ""
+			(at 241.3 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "Aliexpress"
 			(at 241.3 148.59 0)
 			(hide yes)
 			(show_name no)

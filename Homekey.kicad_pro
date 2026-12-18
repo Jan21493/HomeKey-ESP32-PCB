@@ -722,6 +722,12 @@
           "label": "Exclude from Position Files",
           "name": "${EXCLUDE_FROM_POS_FILES}",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "JLCPCB Rotation Offset",
+          "name": "JLCPCB Rotation Offset",
+          "show": true
         }
       ],
       "filter_string": "",
@@ -741,6 +747,11 @@
       "field_names": [
         {
           "name": "Digikey",
+          "url": false,
+          "visible": false
+        },
+        {
+          "name": "JLCPCB Rotation Offset",
           "url": false,
           "visible": false
         }

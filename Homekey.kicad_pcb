@@ -172,7 +172,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 100mW 22Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -222,7 +222,7 @@
 				)
 			)
 		)
-		(property "Digikey" "CRCW060322R0FKEA"
+		(property "Digikey" "Vishay Dale, CRCW060322R0FKEA"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -374,7 +374,7 @@
 				)
 			)
 		)
-		(property "Value" "100pF"
+		(property "Value" "100pF 50V NP0 ±1%"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "1928d204-1f79-44e1-8af9-cbfb8dc87281")
@@ -398,7 +398,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "100pF 50V NP0 ±1% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -411,7 +411,7 @@
 				)
 			)
 		)
-		(property "Note" "0603-100pF-50V"
+		(property "Note" "Type NP0 / C0G, size 0603, ±1% or ±2%"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -424,7 +424,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -437,12 +437,51 @@
 				)
 			)
 		)
-		(property "MFR Part No" "VJ0603A102GXAPW1BC"
+		(property "MFR Part No" "CC0603FRNPO9BN101"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9f0b0241-086e-4976-b90d-12c289de7d98")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603FRNPO9BN101"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "31e60777-aa33-4c65-89a7-ce647d6ef3de")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Extened"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dadda812-e651-46ab-85f1-2014141b63a1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C513648"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3543db20-307e-42ad-9716-84f717495683")
 			(effects
 				(font
 					(size 1 1)
@@ -622,7 +661,7 @@
 		(descr "Tantalum Capacitor SMD Kemet-B (3528-21 Metric), IPC-7352 nominal, (Body size from: http://www.kemet.com/Lists/ProductCatalog/Attachments/253/KEM_TC101_STD.pdf)")
 		(tags "capacitor tantalum")
 		(property "Reference" "C37"
-			(at 3.04 0.11 270)
+			(at 3.04 0.11 90)
 			(layer "F.SilkS")
 			(uuid "2bfcf049-c846-4cee-a0e0-8defd6c8f34b")
 			(effects
@@ -632,7 +671,7 @@
 				)
 			)
 		)
-		(property "Value" "100uF"
+		(property "Value" "100uF 10V ±10%"
 			(at 0 2.35 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -655,7 +694,7 @@
 				)
 			)
 		)
-		(property "Description" "100uF 6.3V 1.7Ω@100kHz ±10% CASE-B-3528-21(mm) Tantalum Capacitors ROHS"
+		(property "Description" "-55℃~+125℃ 1.4Ω@100kHz 100uF 10V ±10% CASE-B-3528-19(mm) Tantalum Capacitors ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -666,7 +705,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "--"
+		(property "Manufacturer" "Hunan Xiangyee in S&T"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -692,7 +731,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "TAJB107K006RNJ"
+		(property "MFR Part No" "TAJB107K006RNJ/CA45-B010K107T"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -705,7 +744,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C16133"
+		(property "JLCPCB" "C16133/C122644"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -718,12 +757,51 @@
 				)
 			)
 		)
-		(property "JLC Class" "Basic"
+		(property "JLC Class" "Basic/Extended"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c5eba017-329c-4423-b9a0-b40c4bcf242a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Rotation Offset" "180"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0d3d9724-71f4-4972-a852-9fe2d90c0745")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Kyocera, TAJB107K010RNJ"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a3650a23-92fa-4ecd-b1c8-1ab7cad081fc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" " 100 µF, 6,3 V or 10V, Tantal, Case B / 3528 (6,3V is cheaper)"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "01abe821-5914-4711-8307-7835c158a367")
 			(effects
 				(font
 					(size 1 1)
@@ -772,6 +850,17 @@
 			)
 			(layer "F.SilkS")
 			(uuid "68701f2d-cbc8-4423-89e8-edc81ecdb9e4")
+		)
+		(fp_rect
+			(start -2.76 -1.51)
+			(end -2.47 1.51)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "96300cf7-b7f5-43b3-9526-2bd5a733d110")
 		)
 		(fp_rect
 			(start -2.46 -1.65)
@@ -978,7 +1067,7 @@
 				)
 			)
 		)
-		(property "Digikey" "CRCW06035K10FKEAC"
+		(property "Digikey" "Vishay Dale, CRCW06035K10FKEAC"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1117,7 +1206,7 @@
 				)
 			)
 		)
-		(property "Value" "10nF"
+		(property "Value" "10nF 50V X7R ±5%"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1140,7 +1229,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "10nF 50V X7R ±5% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1151,7 +1240,7 @@
 				)
 			)
 		)
-		(property "Note" "0603"
+		(property "Note" "10nF 50V X7R ±5%"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1164,7 +1253,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
+		(property "Manufacturer" "Yageo"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1177,7 +1266,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "0603B103K500NT"
+		(property "MFR Part No" "CC0603JRX7R9BB103"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1190,12 +1279,38 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C57112"
+		(property "JLCPCB" "C115056"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "19c36860-9a7f-4241-86ff-aa5132a2df89")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603KRX7R9BB103"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "44e76d15-8822-4abe-8dab-c9c59af95aa3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Extended"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3a0ee5a5-e5b6-45b8-8437-42116dd163d4")
 			(effects
 				(font
 					(size 1 1)
@@ -1316,7 +1431,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 25V X5R ±10%"
 			(at 0 1.68 90)
 			(layer "F.Fab")
 			(uuid "4afed172-a923-4e19-a169-079365ab24d9")
@@ -1368,6 +1483,58 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9e936aab-5c6a-44cf-9454-1fe59a302eea")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFR Part No" "CL21A106KAYNNNE"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4e7bb335-1304-4f35-ac6e-d291a98c0f96")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "122c6d3f-ee31-4850-bf35-c33cdf4abd32")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "CAP CER 10UF 50V X5R 0805"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "544d7334-17f7-441e-bec9-8020aabf89c8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Murata GRM21BZ71C106KE15L (10 µF, X7R, 16 V, 0805)"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ec7f498b-5217-472a-9b32-66092f84d7e1")
 			(effects
 				(font
 					(size 1 1)
@@ -1488,7 +1655,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 25V X5R ±10%"
 			(at 0 1.68 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1528,6 +1695,71 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "63e38e18-e760-4986-a854-211d9064dec1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "96de0806-cfb4-4f2c-aeb1-d069f6795f4a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFR Part No" "CL21A106KAYNNNE"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0164614a-7dda-485c-9ab1-7972ec98b9ae")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1c2229df-cdcc-4229-947f-bb2f0faf1a80")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "CAP CER 10UF 50V X5R 0805"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fbf61b00-66f6-4500-90df-f411a16a74a5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Murata GRM21BZ71C106KE15L (10 µF, X7R, 16 V, 0805)"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f8ce10f2-065f-441e-9135-70a6ff5371fc")
 			(effects
 				(font
 					(size 1 1)
@@ -1648,7 +1880,7 @@
 				)
 			)
 		)
-		(property "Value" "1nF"
+		(property "Value" "1nF 50V NP0 ±1%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "af522900-7b70-4782-8001-a2e28d8241be")
@@ -1670,7 +1902,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "1nF 50V NP0 ±1% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1681,7 +1913,7 @@
 				)
 			)
 		)
-		(property "Note" "0603"
+		(property "Note" "Type NP0 / C0G, size 0603, ±1% or ±2%"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1694,7 +1926,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Vishay / Vitramon"
+		(property "Manufacturer" "Yageo"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1707,12 +1939,51 @@
 				)
 			)
 		)
-		(property "MFR Part No" "VJ0603A102GXAPW1BC"
+		(property "MFR Part No" "CC0603FRNPO9BN102"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8043a01e-7ad4-459a-92dc-7da4871d181c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603FPNPO9BN102"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d8ec3a8f-2271-40b0-86ec-503c1110da1b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Extended"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e8a08a10-0f86-4faa-8000-110b90d08d6e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C309468"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f4a7e3e9-06b5-4f7b-ae28-b17a649fd736")
 			(effects
 				(font
 					(size 1 1)
@@ -1833,7 +2104,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 50V X5R ±10%"
 			(at 0 1.85 90)
 			(layer "F.Fab")
 			(uuid "a8553420-4b46-44db-9192-5e839dc468ff")
@@ -1924,6 +2195,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7c215d00-cf2c-497e-9bb9-ae84b0bb2b8d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Murata, GRT31CR61H106KE01K"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0a4eabc9-f832-49ca-9eea-84fe2000ebc9")
 			(effects
 				(font
 					(size 1 1)
@@ -2142,7 +2426,7 @@
 				)
 			)
 		)
-		(property "Digikey" "CRCW060310K0FKEA"
+		(property "Digikey" "Vishay Dale, CRCW060310K0FKEA"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2375,7 +2659,7 @@
 				)
 			)
 		)
-		(property "Value" "22pF"
+		(property "Value" "22pF 50V C0G ±5%"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "5b958545-c37e-4ac4-9829-fbe300c543a0")
@@ -2397,7 +2681,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "22pF 50V C0G ±5% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2408,7 +2692,7 @@
 				)
 			)
 		)
-		(property "Note" ""
+		(property "Note" "Type NP0 / C0G, size 0603, ±1% or ±2%"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2453,6 +2737,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "16e8fba3-ab73-40cb-b06d-1a6b0c3fc8f9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603FRNPO9BN220"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "60882138-695e-4e78-bd1c-338863412b8a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "40cb830c-28ae-4afe-b9eb-9a571f6bec38")
 			(effects
 				(font
 					(size 1 1)
@@ -2563,7 +2873,7 @@
 		(descr "Diode SMA (DO-214AC)")
 		(tags "Diode SMA (DO-214AC)")
 		(property "Reference" "D3"
-			(at -4.496217 0.107312 0)
+			(at -4.791532 0.107312 0)
 			(layer "F.SilkS")
 			(uuid "7add9d5b-40c7-48b4-905e-54fe9389e1a1")
 			(effects
@@ -2663,6 +2973,32 @@
 				)
 			)
 		)
+		(property "JLCPCB Rotation Offset" "180"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7429aa32-f7bd-4289-b8d1-7ad9a65a71e6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Shenzhen Slkormicro Semicon Co., Ltd., SS54"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4e5956df-8431-4780-8ace-07cc8ab2d2a6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/e280ed20-7e15-4ef2-ac9d-516095406e26/126176c2-8b69-48d3-a301-7b8a4128f8e9")
 		(sheetname "/Power/")
@@ -2704,6 +3040,17 @@
 			)
 			(layer "F.SilkS")
 			(uuid "dadf0b95-781f-47db-b75f-9b74871bab0b")
+		)
+		(fp_rect
+			(start -3.8 -1.65)
+			(end -3.51 1.64)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "4b7e177e-7bc7-4649-9c18-45304b741190")
 		)
 		(fp_line
 			(start 3.5 1.75)
@@ -2906,7 +3253,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 50V X5R ±10%"
 			(at 0 1.85 90)
 			(layer "F.Fab")
 			(uuid "04a4e565-f259-44fd-bc58-811e9770818a")
@@ -2997,6 +3344,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a45d0405-065d-41cf-a6bb-7ad1dcc11f42")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Murata, GRT31CR61H106KE01K"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "15c34772-e18c-4d2b-82cd-66c5d0b03999")
 			(effects
 				(font
 					(size 1 1)
@@ -3117,7 +3477,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 25V X5R ±10%"
 			(at 0 1.68 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3142,7 +3502,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "10uF 25V X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3151,6 +3511,84 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ddba7615-77f0-4d63-85bf-198230c8c423")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C15850"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c1f0b1e-fbc8-4f73-9ad5-f00057a2c8cc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFR Part No" "CL21A106KAYNNNE"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9b53affb-9c07-43aa-8cbd-bccf54e28b0f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b4c1e9fa-9763-40dd-b10f-99dd5bed900d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "CAP CER 10UF 50V X5R 0805"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "76518e25-9eb6-4498-893e-494e5bb93e0c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Murata GRM21BZ71C106KE15L (10 µF, X7R, 16 V, 0805)"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "46ab9803-ccbe-4495-ad00-d71c7edd9396")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -3326,7 +3764,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF 50V X7R ±10%"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "279466e3-90ae-424b-9d76-54c67a14e2a4")
@@ -3350,7 +3788,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3359,6 +3797,84 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "43c369ba-48f7-4c64-bbbf-e3a8b89c4158")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7797430b-1c91-478b-bf03-ef0ec9f80d66")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C14663"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4839f153-1bb0-461f-aba2-13b922217bfb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFR Part No" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c58bbf8d-d2c2-4107-aa5e-4540337280a0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0fd4d68b-f6a8-499e-a3ae-e77402163a34")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "CAP CER 0.1UF 50V X7R 0603"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fa16a2a5-0e7d-436d-a586-cff0cf4ff149")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -3632,10 +4148,29 @@
 				)
 			)
 		)
+		(property "Digikey" "Littlefuse Inc., 2016L150/33DR"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "57448a4c-54c2-4784-b537-4be109d93da2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "*polyfuse* *PTC*")
 		(path "/e280ed20-7e15-4ef2-ac9d-516095406e26/7cafd7ad-aa28-40e9-8bef-3c0b720c9c42")
 		(sheetname "/Power/")
 		(sheetfile "Power.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4143,7 +4678,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(roundrect_rratio 0.208333)
-			(net "Net-(D6-A1)")
+			(net "Net-(D6-K)")
 			(pinfunction "Pin_1_1")
 			(pintype "passive")
 			(uuid "af3ec316-b828-4d1b-92b0-bf6171b6e391")
@@ -4522,7 +5057,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd)
+		(attr smd exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.261252 -1.11)
@@ -4627,7 +5162,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF 50V X7R ±10%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4693,6 +5228,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ee6cce78-61b6-483b-820f-14a5ecc40f0e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603KRX7R9BB104"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "82e6d893-571e-4646-823b-a09caafcb4f9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "76a35e87-87ed-4c75-a3cf-308a63f8c2c3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "CAP CER 0.1UF 50V X7R 0603"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "330c7c35-945f-4b1c-93a4-d3db30673b13")
 			(effects
 				(font
 					(size 1 1)
@@ -4899,7 +5473,7 @@
 				)
 			)
 		)
-		(property "Digikey" "CRCW0603300RFKEA"
+		(property "Digikey" "Vishay Dale, CRCW0603300RFKEA"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5115,7 +5689,7 @@
 				)
 			)
 		)
-		(property "Digikey" "Aliexpress"
+		(property "Digikey" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5503,7 +6077,7 @@
 				)
 			)
 		)
-		(property "Value" "22pF"
+		(property "Value" "22pF 50V C0G ±5%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "f5612a7d-3cc9-4126-9c3d-b97e5ddfdb83")
@@ -5525,7 +6099,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "22pF 50V C0G ±5% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5536,7 +6110,7 @@
 				)
 			)
 		)
-		(property "Note" ""
+		(property "Note" "Type NP0 / C0G, size 0603, ±1% or ±2%"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5581,6 +6155,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3d4575f9-79ed-4b54-a809-1ef3036c21cd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603FRNPO9BN220"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e96b69e6-ae93-462b-b962-7572490bf775")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b7e7e96d-5a45-43f3-9861-34c72ccddc3e")
 			(effects
 				(font
 					(size 1 1)
@@ -5701,7 +6301,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 50V X5R ±10%"
 			(at 0 1.85 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5780,6 +6380,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3eaff5af-a8cd-4c9f-985b-62471bd6676d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Murata, GRT31CR61H106KE01K"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e5620739-0886-40db-a87e-11365887357f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aaba8ecb-1bc0-4b8f-b26e-642a1b19cea8")
 			(effects
 				(font
 					(size 1 1)
@@ -5998,7 +6624,7 @@
 				)
 			)
 		)
-		(property "Digikey" "CRCW0603300RFKEA"
+		(property "Digikey" "Vishay Dale, CRCW0603300RFKEA"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6114,7 +6740,7 @@
 		(descr "Diode SMA (DO-214AC)")
 		(tags "Diode SMA (DO-214AC)")
 		(property "Reference" "D1"
-			(at 4.39 -1.61 180)
+			(at 4.39 -1.61 0)
 			(layer "F.SilkS")
 			(uuid "37c239bb-5394-46f9-a1d9-3c8b125ca860")
 			(effects
@@ -6214,6 +6840,32 @@
 				)
 			)
 		)
+		(property "JLCPCB Rotation Offset" "180"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c06bdd87-8900-4b90-9fc3-1bab308fdcfe")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Shenzhen Slkormicro Semicon Co., Ltd., SS54"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ec49dd80-52ed-4c29-8deb-f319185b1b59")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/e280ed20-7e15-4ef2-ac9d-516095406e26/07d0c496-68e8-4aa5-a932-f88abdd1184a")
 		(sheetname "/Power/")
@@ -6255,6 +6907,17 @@
 			)
 			(layer "F.SilkS")
 			(uuid "7f837a9f-7e05-453d-ba6c-fc35fa47bc1c")
+		)
+		(fp_rect
+			(start -3.8 -1.65)
+			(end -3.51 1.64)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "64102ceb-1bc8-4da6-a4d6-74638aa43fca")
 		)
 		(fp_line
 			(start -3.5 -1.75)
@@ -6447,7 +7110,7 @@
 		(descr "Tantalum Capacitor SMD Kemet-B (3528-21 Metric), IPC-7352 nominal, (Body size from: http://www.kemet.com/Lists/ProductCatalog/Attachments/253/KEM_TC101_STD.pdf)")
 		(tags "capacitor tantalum")
 		(property "Reference" "C40"
-			(at 3.014851 -0.099149 270)
+			(at 3.014851 -0.099149 90)
 			(layer "F.SilkS")
 			(uuid "ee31f763-f2d9-4e53-b9de-6631101173f5")
 			(effects
@@ -6457,7 +7120,7 @@
 				)
 			)
 		)
-		(property "Value" "100uF"
+		(property "Value" "100uF 10V ±10%"
 			(at 0 2.35 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6480,7 +7143,7 @@
 				)
 			)
 		)
-		(property "Description" "100uF 6.3V 1.7Ω@100kHz ±10% CASE-B-3528-21(mm) Tantalum Capacitors ROHS"
+		(property "Description" "-55℃~+125℃ 1.4Ω@100kHz 100uF 10V ±10% CASE-B-3528-19(mm) Tantalum Capacitors ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6491,7 +7154,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Hunan Xiangyee in S&T"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6517,7 +7180,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "TAJB107K006RNJ"
+		(property "MFR Part No" "TAJB107K006RNJ/CA45-B010K107T"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6530,12 +7193,64 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C16133"
+		(property "JLCPCB" "C16133/C122644"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8bf5a790-45ff-47c1-aead-d23bc40b716b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Basic/Extended"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5becbea6-a6cf-40db-a6ed-a0bb7218affa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Rotation Offset" "180"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1e41a96f-7350-40f7-938b-7b0b1538366d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Kyocera, TAJB107K010RNJ"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a6928033-b187-4203-8348-ebf0331790b4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" " 100 µF, 6,3 V or 10V, Tantal, Case B / 3528 (6,3V is cheaper)"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bd396790-1fb7-4a2b-9b54-92eeae7458bc")
 			(effects
 				(font
 					(size 1 1)
@@ -6584,6 +7299,17 @@
 			)
 			(layer "F.SilkS")
 			(uuid "be4aae47-5f99-4d0b-aa64-1e2dde77e578")
+		)
+		(fp_rect
+			(start -2.76 -1.51)
+			(end -2.47 1.51)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "c740b201-87b2-4f1c-8406-0a9198ab9706")
 		)
 		(fp_rect
 			(start -2.46 -1.65)
@@ -6705,7 +7431,7 @@
 				)
 			)
 		)
-		(property "Value" "22pF"
+		(property "Value" "22pF 50V C0G ±5%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "a35405c0-3df5-4062-9b37-b3e9ae9e6532")
@@ -6727,7 +7453,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "22pF 50V C0G ±5% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6738,7 +7464,7 @@
 				)
 			)
 		)
-		(property "Note" "0603"
+		(property "Note" "Type NP0 / C0G, size 0603, ±1% or ±2%"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6783,6 +7509,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4140f16c-d053-4210-9329-8761d7d313bf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603FRNPO9BN220"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "77b0889c-ff9f-4f80-88ab-155d7aec674e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "46f6527b-1e44-433a-a2a7-e920718af5ae")
 			(effects
 				(font
 					(size 1 1)
@@ -6903,7 +7655,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF 50V X7R ±10%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "33986bf2-c81f-479a-bf8d-b94ad0ca556d")
@@ -6925,7 +7677,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6933,6 +7685,84 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603KRX7R9BB104"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b1e2656d-7ec9-45e2-82af-e0d63ff48219")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4fcb5574-17d0-490a-8228-e264d5cf9376")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C14663"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ad323960-64f0-4f30-b6e1-f696fb93e1db")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFR Part No" "CC0603KRX7R9BB104"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9a4ec02a-48f2-4653-b532-75d6055e83a3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d2dfdb7b-c85d-4dcd-9b54-88ea6d6e2970")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "CAP CER 0.1UF 50V X7R 0603"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "245de21e-6ad6-443a-9f4a-060012ee895d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -7049,7 +7879,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 25V X5R ±10%"
 			(at 0 1.68 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -7074,7 +7904,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "10uF 25V X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7083,6 +7913,84 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a80adc58-ffa4-405b-9df8-4716376c0c46")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C15850"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e10b06b0-3e14-421c-b132-62c0494261b1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFR Part No" "CL21A106KAYNNNE"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d0c02ade-1848-4b2c-86e3-3121e572c2b5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8a328358-c2ad-4df7-93a1-fd3d5504a20c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "CAP CER 10UF 50V X5R 0805"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e8dc8aac-7bdd-451f-bbc4-a1517e8ac538")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Murata GRM21BZ71C106KE15L (10 µF, X7R, 16 V, 0805)"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "58f26e0f-47d3-4384-8f56-01e6531619a4")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -7379,7 +8287,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd)
+		(attr smd exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.261252 1.11)
@@ -7484,7 +8392,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF 50V X7R ±10%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "86365ed7-001d-48c4-806c-ba1a724a4ca5")
@@ -7506,7 +8414,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -7514,6 +8422,84 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603KRX7R9BB104"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b8154a15-edb9-4ae7-9223-a08a58189942")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "361ce850-babd-4147-b8ce-a1d8d4bfa231")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C14663"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fda81c42-536e-4611-8f7a-73523b57f6c3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFR Part No" "CC0603KRX7R9BB104"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8433c682-ad1e-4475-9664-dea7d9383713")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3b2df173-b11e-4d06-8f0e-95231c74f231")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "CAP CER 0.1UF 50V X7R 0603"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "604641e2-7c4d-41ac-8219-a079283aa1fd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -7729,9 +8715,28 @@
 				)
 			)
 		)
+		(property "Digikey" "Aliexpress"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1b7a7380-2e26-4215-bbec-b446524af56b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/41d98d3b-40e8-42b4-9eac-bd82a45a039c/e0ea9654-78f0-4af7-8a56-9c04f9c2d641")
 		(sheetname "/ESP32/")
 		(sheetfile "ESP32.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "A1" "A2" "A3" "A4" "A5" "A6" "B1" "B2" "B3" "B4" "B5" "B6")
+			)
+		)
 		(attr through_hole exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8027,7 +9032,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF 50V X7R ±10%"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8093,6 +9098,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7a1f4fb5-a4ff-48eb-ae9c-29cffd9f8f59")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7466e40c-9bf5-4218-bd2c-cc203e983386")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "46e73090-c5ce-405e-8b85-4fc687ba18bb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "CAP CER 0.1UF 50V X7R 0603"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aab22dc4-9e9a-4ad9-bc0c-7709ba55ad23")
 			(effects
 				(font
 					(size 1 1)
@@ -8321,7 +9365,7 @@
 				(pins "3" "5" "1" "2" "6" "4")
 			)
 		)
-		(attr smd)
+		(attr smd exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.91 -1.56)
@@ -8727,7 +9771,7 @@
 				)
 			)
 		)
-		(property "Digikey" "CRCW060310K0FKEA"
+		(property "Digikey" "Vishay Dale, CRCW060310K0FKEA"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8877,7 +9921,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 100mW 1kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8901,7 +9945,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Vishay / Dale"
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8914,7 +9958,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "CRCW06031K00FKEAC"
+		(property "MFR Part No" "0603WAF1001T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8927,7 +9971,7 @@
 				)
 			)
 		)
-		(property "Digikey" "CRCW06031K00FKEA"
+		(property "Digikey" "Vishay Dale, CRCW06031K00FKEA"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8940,7 +9984,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "0603WAF1001T5E"
+		(property "JLCPCB" "C21190"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9412,7 +10456,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 50V X5R ±10%"
 			(at 0 1.85 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9491,6 +10535,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a59a623b-b5d9-4a07-acb0-61d5e25b553c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Murata, GRT31CR61H106KE01K"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cfdcd674-336e-482d-9810-84bf194fb655")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9d351361-93de-4a33-8d88-9ec1b2cc4968")
 			(effects
 				(font
 					(size 1 1)
@@ -9709,7 +10779,7 @@
 				)
 			)
 		)
-		(property "Digikey" "CRCW060310K0FKEA"
+		(property "Digikey" "Vishay Dale, CRCW060310K0FKEA"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9835,7 +10905,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 50V X5R ±10%"
 			(at 0 1.85 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9914,6 +10984,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "62e4e166-aaae-4dd6-8bba-f189487fa0ca")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Murata, GRT31CR61H106KE01K"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4e2ccaf9-f4f3-4b37-ac97-0df67cf03a3a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7a5dd663-4218-4ac4-9d88-6f3cbfa4f6e3")
 			(effects
 				(font
 					(size 1 1)
@@ -11072,7 +12168,7 @@
 				)
 			)
 		)
-		(property "Description" "TVS 24V standoff unidirectional 600W SMB(DO-214AA)"
+		(property "Description" "-65℃~+150℃ 15.5A@10/1000us 1uA 24V 29.5V 38.9V 600W@10/1000us TVS Unidirectional DO-214AA(SMB) ESD and Surge Protection (TVS/ESD) ROHS"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11085,7 +12181,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "MDD(Microdiode Semiconductor)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11137,6 +12233,32 @@
 				)
 			)
 		)
+		(property "JLCPCB Rotation Offset" "180"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "38e6d110-719a-4736-8374-a9507fad0d8b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Bourns, SMBJ24A"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0776088e-aff4-4299-88b1-25657fe65e91")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/e280ed20-7e15-4ef2-ac9d-516095406e26/23c49908-79be-40eb-9d4c-2c7de65330f9")
 		(sheetname "/Power/")
@@ -11147,7 +12269,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd)
+		(attr smd exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -3.66 -2.15)
@@ -11178,6 +12300,17 @@
 			)
 			(layer "F.SilkS")
 			(uuid "dd3bc1ab-2765-488a-82b3-2e958461a109")
+		)
+		(fp_rect
+			(start -3.95 -2.15)
+			(end -3.66 2.15)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "b806256a-96fe-420f-bfe4-9ba668e92b03")
 		)
 		(fp_line
 			(start -3.65 -2.25)
@@ -11380,7 +12513,7 @@
 				)
 			)
 		)
-		(property "Value" "220pF"
+		(property "Value" "220pF 50V NP0"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "77a70584-c28d-45d2-9811-5d7eb6cec13f")
@@ -11402,7 +12535,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "220pF 50V NP0 ±1% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11413,7 +12546,7 @@
 				)
 			)
 		)
-		(property "Note" ""
+		(property "Note" "Type NP0 / C0G, size 0603, ±1% or ±2%"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11426,7 +12559,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11439,12 +12572,51 @@
 				)
 			)
 		)
-		(property "MFR Part No" "0603-220pF-50V"
+		(property "MFR Part No" "CC0603FRNPO9BN221"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "70d6123f-c676-460a-a812-e77b844f78f1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603FRNPO9BN221"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2fa03f1b-ba95-4a5a-92f3-f29bd736c4d9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Extended"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "086f18c2-3fe6-42bb-b855-c39d579f7256")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C519500"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d2790c2d-ca02-4531-9f2c-10fb7b5984c9")
 			(effects
 				(font
 					(size 1 1)
@@ -12239,7 +13411,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" ""
+		(property "MFR Part No" "-"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12265,12 +13437,38 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "-"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c5dcbb94-1920-4d93-952a-670128f61878")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "-"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b44b0f65-c857-48a3-a37c-27f17849f904")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "-"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "755ab340-cda8-491e-a542-2de1bbbbbee7")
 			(effects
 				(font
 					(size 1 1)
@@ -12391,7 +13589,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF 50V X7R ±10%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "63c7fdf6-6dda-4899-ba7d-dd58ccf8e864")
@@ -12469,6 +13667,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "da31c312-dc43-4175-ab9e-390002f8b342")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603KRX7R9BB104"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c26f280e-895c-4362-8951-a566819ea828")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "CAP CER 0.1UF 50V X7R 0603"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9cc00d0a-41a0-483c-8651-a2a3237f6f1d")
 			(effects
 				(font
 					(size 1 1)
@@ -12613,7 +13837,7 @@
 				)
 			)
 		)
-		(property "Description" "small coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+		(property "Description" "-40℃~+90℃ 1 1.25mm 2mm 50Ω 6GHz Board Side IPEX Male Pin SMD Coaxial Connectors (RF) ROHS"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12678,6 +13902,32 @@
 				)
 			)
 		)
+		(property "Digikey" "Hirose, U.FL-R-SMT-1(80)"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ac5be631-e531-4242-a0f7-9e7a2796fad2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "günstig auf Aliexpress"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "696cada6-274f-4d55-a4da-eb77c7a4dd17")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*")
 		(path "/18dde409-6af5-4dc2-8e7a-03cef80bd424/0702d3fd-6931-468b-bf38-8525416d1302")
 		(sheetname "/NFC/")
@@ -12688,7 +13938,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd)
+		(attr smd exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -0.515 -0.94)
@@ -13870,7 +15120,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd)
+		(attr smd exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 3.345 -3.345)
@@ -14124,7 +15374,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF 50V X7R ±10%"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "bb1cc302-89ef-4045-adb3-766e39004e41")
@@ -14146,7 +15396,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14157,7 +15407,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14170,12 +15420,64 @@
 				)
 			)
 		)
-		(property "MFR Part No" ""
+		(property "MFR Part No" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ae639b7a-f373-4c9d-8300-5934ce985390")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a717e46c-d5d6-4ee5-bfdd-f04825f80112")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ea77b4e0-c939-4b85-87f0-39a9eac229a8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C14663"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "795ce163-5710-4a26-a649-e7650962420b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "CAP CER 0.1UF 50V X7R 0603"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0377aae6-4c0c-4667-93d8-27092e52b849")
 			(effects
 				(font
 					(size 1 1)
@@ -15561,7 +16863,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF 50V X7R ±10%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "0f8c1c61-3923-4aa4-abac-9b9dff5aff62")
@@ -15583,7 +16885,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -15594,7 +16896,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15607,12 +16909,64 @@
 				)
 			)
 		)
-		(property "MFR Part No" ""
+		(property "MFR Part No" "CC0603KRX7R9BB104"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1324c5fd-bc75-4d4a-a205-6db5650aeb64")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603KRX7R9BB104"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bf878b3f-6b8e-403a-aebe-aaf32ce93614")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "97c21eaa-c4f7-4d30-b335-62b3283c9a65")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C14663"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "afcf83b6-8c3d-4a2b-9d54-0a9e79e53ac2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "CAP CER 0.1UF 50V X7R 0603"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "be9a980c-db1a-4c08-af95-91e5411d3198")
 			(effects
 				(font
 					(size 1 1)
@@ -15831,7 +17185,7 @@
 				)
 			)
 		)
-		(property "Digikey" "CRCW060310K0FKEA"
+		(property "Digikey" "Vishay Dale, CRCW060310K0FKEA"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15957,7 +17311,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF 50V X7R ±10%"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "9ac8a5de-ecb5-4903-8f39-121a18c33707")
@@ -15979,7 +17333,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15987,6 +17341,84 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5b8216b5-8851-4d8b-b151-e11fb1dddc31")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "31bbbc25-8ccf-43a6-8e57-3de9fa38b39c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C14663"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "29ab0f2c-8729-4a41-990b-8ccbbd3b9005")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFR Part No" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "adebdc93-650d-4db6-b47b-704a53743176")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cec1c98f-e1ee-4c81-a1de-a3dd361a322f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "CAP CER 0.1UF 50V X7R 0603"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "59c1799e-b53d-4ed3-871a-ed0fe1e49410")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -16103,7 +17535,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 25V X5R ±10%"
 			(at 0 1.68 90)
 			(layer "F.Fab")
 			(uuid "9cccb0d8-3e92-49b7-92e3-5d56bfb19eff")
@@ -16127,7 +17559,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "10uF 25V X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16136,6 +17568,84 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "064e5363-b0d2-4ce7-950f-947fa78af41d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C15850"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "064dcd04-3f0a-474d-8ce3-31ac40350485")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFR Part No" "CL21A106KAYNNNE"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7ce53e80-b86d-413a-819f-aa9f4f942331")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20efda86-0c05-470f-aa9e-f4cc7c39d76b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "CAP CER 10UF 50V X5R 0805"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f414e1ea-f9eb-4073-b596-48660122ef03")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Murata GRM21BZ71C106KE15L (10 µF, X7R, 16 V, 0805)"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a9bc9485-4036-42b9-a1b8-4e6a0997a6fb")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -16311,7 +17821,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 25V X5R ±10%"
 			(at 0 1.68 90)
 			(layer "F.Fab")
 			(uuid "e64aa0aa-523c-441d-aa47-6b829846faa4")
@@ -16335,7 +17845,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "10uF 25V X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16344,6 +17854,84 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4db16bec-b320-4b2f-bd1e-9ae237dd3c66")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C15850"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "53391c9f-11f5-4a38-b738-69b819184bb1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFR Part No" "CL21A106KAYNNNE"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0467d5c7-ff58-4a0f-a7e0-a403d4c5b7e8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d0c226dc-c4f2-4cf8-b614-45f25536e408")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "CAP CER 10UF 50V X5R 0805"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6759d0d9-ddba-414d-8b12-fe3768492e08")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Murata GRM21BZ71C106KE15L (10 µF, X7R, 16 V, 0805)"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "be2b066a-b88d-4478-8876-c61c0cc6c7b5")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -16617,7 +18205,7 @@
 				)
 			)
 		)
-		(property "Digikey" "CRCW060310K0FKEA"
+		(property "Digikey" "Vishay Dale, CRCW060310K0FKEA"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16765,7 +18353,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 1.5Ω 100mW Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -16815,7 +18403,7 @@
 				)
 			)
 		)
-		(property "Digikey" "CRCW06031R50FKEA"
+		(property "Digikey" "Vishay Dale, CRCW06031R50FKEA"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16967,7 +18555,7 @@
 				)
 			)
 		)
-		(property "Value" "47uF"
+		(property "Value" "47uF 63V ±20%"
 			(at 0 5.2 0)
 			(layer "F.Fab")
 			(uuid "33a87c41-380e-4cfe-a692-d3fed28afc03")
@@ -17058,6 +18646,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e3ad8234-59fb-4d4c-8ead-dc73db5324ea")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Nichicon, UCD1J470MNL1GS"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "73953630-73c2-4899-8fd4-29fb6421ad75")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "Electrolytic Capacitor"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "643700c6-88d2-4fe8-9b77-ac1f263ab078")
 			(effects
 				(font
 					(size 1 1)
@@ -17489,7 +19103,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 100mW 330Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -17552,7 +19166,7 @@
 				)
 			)
 		)
-		(property "Digikey" "CRCW0603330RFKEA"
+		(property "Digikey" "Vishay Dale, CRCW0603330RFKEA"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18225,7 +19839,7 @@
 				)
 			)
 		)
-		(property "Note" "Use same part as F2 (1.5A) C32404 to save extended fee"
+		(property "Note" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18283,6 +19897,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6ad7195d-5fa0-4bc3-8237-c4230088a666")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, SMD1812B200TF/30"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7187bbb7-ea2e-47ae-b371-b9662a9a9e3c")
 			(effects
 				(font
 					(size 1 1)
@@ -18425,7 +20052,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 100mW 330Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -18462,7 +20089,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" ""
+		(property "MFR Part No" "0603WAF4701T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18514,7 +20141,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" ""
+		(property "JLCPCB" "C23162"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18738,7 +20365,7 @@
 				)
 			)
 		)
-		(property "Digikey" "CRCW06033K00FKEA"
+		(property "Digikey" "Vishay Dale, CRCW06033K00FKEA"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18864,7 +20491,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF 50V X7R ±10%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "b6454ba7-1824-4888-9167-4680e74e30e9")
@@ -18942,6 +20569,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a26ac268-e84d-41ca-8248-ef81c50a36e6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603KRX7R9BB104"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bc31b147-8d13-4a0e-a3df-89f2547f60ab")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "CAP CER 0.1UF 50V X7R 0603"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "82f6a9a4-0a86-45b8-92c1-e6f7a02a2421")
 			(effects
 				(font
 					(size 1 1)
@@ -19138,6 +20791,32 @@
 				)
 			)
 		)
+		(property "JLCPCB Rotation Offset" "180"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7dd76dc5-a800-498a-8cf1-16a574311bfc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Guangdong Hottech"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "05839a5d-378c-4497-a4bc-752b4c7a49cb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Nexperia*CFP3*SOD?123W*")
 		(path "/e280ed20-7e15-4ef2-ac9d-516095406e26/d3569f93-f9c3-4ef2-8bdb-5028d270070e")
 		(sheetname "/Power/")
@@ -19179,6 +20858,17 @@
 			)
 			(layer "F.SilkS")
 			(uuid "ae4b5b2b-0657-4052-85ff-0bf7219acfe2")
+		)
+		(fp_rect
+			(start -1.9 -0.85)
+			(end -1.61 0.85)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "95fcd468-3fd7-4a8a-8e32-17da4eb501ab")
 		)
 		(fp_line
 			(start 1.6 -0.95)
@@ -19403,7 +21093,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 100mW 22Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -19453,7 +21143,7 @@
 				)
 			)
 		)
-		(property "Digikey" "CRCW060322R0FKEA"
+		(property "Digikey" "Vishay Dale, CRCW060322R0FKEA"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20049,7 +21739,7 @@
 				)
 			)
 		)
-		(property "Value" "100pF"
+		(property "Value" "100pF 50V NP0 ±1%"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "13f6c06d-d865-4677-bb85-a31586eb1d54")
@@ -20071,7 +21761,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "100pF 50V NP0 ±1% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -20082,7 +21772,7 @@
 				)
 			)
 		)
-		(property "Note" "0603-100pF-50V"
+		(property "Note" "Type NP0 / C0G, size 0603, ±1% or ±2%"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20095,7 +21785,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20108,12 +21798,51 @@
 				)
 			)
 		)
-		(property "MFR Part No" "VJ0603A102GXAPW1BC"
+		(property "MFR Part No" "CC0603FRNPO9BN101"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f460506d-eb48-4253-878c-d53dfba29c24")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603FRNPO9BN101"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "060630f6-cfad-4b7f-9d7b-9c4b07679fa7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Extened"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4e48ae83-661f-47f3-8396-133d41c57f7c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C513648"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "038303bc-1d5b-4792-88c1-ea72ac20b873")
 			(effects
 				(font
 					(size 1 1)
@@ -21031,7 +22760,7 @@
 				)
 			)
 		)
-		(property "Value" "220pF"
+		(property "Value" "220pF 50V NP0"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "b6eeec64-928a-4be0-a8e3-32dec08c2f7e")
@@ -21053,7 +22782,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "220pF 50V NP0 ±1% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21064,7 +22793,7 @@
 				)
 			)
 		)
-		(property "Note" ""
+		(property "Note" "Type NP0 / C0G, size 0603, ±1% or ±2%"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21077,7 +22806,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21090,12 +22819,64 @@
 				)
 			)
 		)
-		(property "MFR Part No" "0603-220pF-50V"
+		(property "MFR Part No" "CC0603FRNPO9BN221"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "11fc669d-fc14-4bf2-9db8-bc0a5c291252")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603FRNPO9BN221"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7455b6f2-659d-42f8-8890-ad46c2063778")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Rotation Offset" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4b346a22-cf7f-4025-afec-6f516d45f3f4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C519500"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4017ca63-f149-4d89-9d81-0ac802405002")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Extended"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4639f010-a452-4dd5-9cdc-01c4a2ace204")
 			(effects
 				(font
 					(size 1 1)
@@ -21607,7 +23388,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(roundrect_rratio 0.208333)
-			(net "Net-(D7-A1)")
+			(net "Net-(D7-K)")
 			(pinfunction "Pin_1_1")
 			(pintype "passive")
 			(uuid "85931849-024b-449b-83b3-238507f6565e")
@@ -22049,7 +23830,7 @@
 				)
 			)
 		)
-		(property "Value" "22pF"
+		(property "Value" "22pF 50V C0G ±5%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "b577b298-0ced-4328-b267-159476d01701")
@@ -22071,7 +23852,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "22pF 50V C0G ±5% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -22082,7 +23863,7 @@
 				)
 			)
 		)
-		(property "Note" "0603"
+		(property "Note" "Type NP0 / C0G, size 0603, ±1% or ±2%"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22127,6 +23908,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "dec09b78-2e43-4666-8540-53881e7a8b51")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603FRNPO9BN220"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b67f85c8-ba3c-4401-8c1e-919e85efb472")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "95e3deed-6f19-4876-adbc-30a920d84ad1")
 			(effects
 				(font
 					(size 1 1)
@@ -22355,7 +24162,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd)
+		(attr smd exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 3.345 3.345)
@@ -22609,7 +24416,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF 50V X7R ±10%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "efd87e8d-dfe9-4b0d-ae69-1f26a4e0cfe3")
@@ -22631,7 +24438,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -22648,6 +24455,71 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "aebec152-3c7e-4be6-acd2-5917075f9a11")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603KRX7R9BB104"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8f460ff7-f84d-434d-a447-360c13dd00f4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8ecd24b6-ad51-40aa-ad06-193cafa9fe58")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFR Part No" "CC0603KRX7R9BB104"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6957e0e2-f2f0-472b-b588-fc46df5ee11c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20225454-cc30-4ab5-a4e2-ea52bc08b2e3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "CAP CER 0.1UF 50V X7R 0603"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20bf0401-9548-4ccd-8ed6-e5f455d7515f")
 			(effects
 				(font
 					(size 1 1)
@@ -22866,7 +24738,7 @@
 				)
 			)
 		)
-		(property "Digikey" "CRCW060310K0FKEA"
+		(property "Digikey" "Vishay Dale, CRCW060310K0FKEA"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23014,7 +24886,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 100mW 1kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -23051,7 +24923,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" ""
+		(property "MFR Part No" "0603WAF1001T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23077,7 +24949,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" ""
+		(property "JLCPCB" "C21190"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23090,7 +24962,7 @@
 				)
 			)
 		)
-		(property "Digikey" ""
+		(property "Digikey" "Vishay Dale, CRCW06031K00FKEA"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23173,7 +25045,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D7-A1)")
+			(net "Net-(D7-K)")
 			(pintype "passive")
 			(uuid "8254d707-f4a3-4211-a41f-26ac34086de3")
 		)
@@ -23238,7 +25110,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 100mW 330Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -23275,7 +25147,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" ""
+		(property "MFR Part No" "0603WAF4701T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23327,7 +25199,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" ""
+		(property "JLCPCB" "C23162"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23475,7 +25347,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 1.5Ω 100mW Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -23525,7 +25397,7 @@
 				)
 			)
 		)
-		(property "Digikey" "CRCW06031R50FKEA"
+		(property "Digikey" "Vishay Dale, CRCW06031R50FKEA"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23667,7 +25539,7 @@
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D6"
-			(at -2.75 0.45 0)
+			(at -2.95 0.45 0)
 			(layer "F.SilkS")
 			(uuid "e13797a6-c3fc-4a9f-a85b-ee5579c82f28")
 			(effects
@@ -23677,7 +25549,7 @@
 				)
 			)
 		)
-		(property "Value" "D_TVS"
+		(property "Value" "PESD5V0S1UA"
 			(at 0.1 1.9 0)
 			(layer "F.Fab")
 			(uuid "02c7932d-5bc7-4b60-bf74-705851b0c0ef")
@@ -23701,7 +25573,7 @@
 				)
 			)
 		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
+		(property "Description" "Zener diode"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23714,33 +25586,7 @@
 				)
 			)
 		)
-		(property "Digikey" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "782eecd5-3a92-4f65-9be3-354ffc788e8e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e72d7e08-e3b2-47c9-8ffa-82bcbf42381e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MFR Part No" ""
+		(property "MFR Part No" "PESD5V0S1UA"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23753,7 +25599,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" ""
+		(property "JLCPCB" "C179414"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23766,12 +25612,51 @@
 				)
 			)
 		)
-		(property "JLC Class" ""
+		(property "JLC Class" "Extended"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d37138e5-0d89-471d-a1c8-6b60e14cc2d1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "PESD5V0S1UA"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "782eecd5-3a92-4f65-9be3-354ffc788e8e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Nexperia USA Inc."
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e72d7e08-e3b2-47c9-8ffa-82bcbf42381e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Rotation Offset" "180"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ffa1212a-26d6-48f8-90bf-7b8c6b485f21")
 			(effects
 				(font
 					(size 1 1)
@@ -23789,7 +25674,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd)
+		(attr smd exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.61 -0.85)
@@ -23820,6 +25705,17 @@
 			)
 			(layer "F.SilkS")
 			(uuid "ab2de66c-f31e-4775-8968-5ee92668a24e")
+		)
+		(fp_rect
+			(start -1.9 -0.85)
+			(end -1.61 0.85)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "f84c4485-d81b-49e1-9183-66a98f2275e4")
 		)
 		(fp_line
 			(start -1.6 -0.95)
@@ -23977,8 +25873,8 @@
 			(size 0.6 0.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D6-A1)")
-			(pinfunction "A1_1")
+			(net "Net-(D6-K)")
+			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "8658097a-c7d7-465f-a1b2-0f1a70b16baf")
 		)
@@ -23988,7 +25884,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "A2_2")
+			(pinfunction "A_2")
 			(pintype "passive")
 			(uuid "b55667fa-a54c-4a9c-88be-3604633862ab")
 		)
@@ -24120,7 +26016,7 @@
 				)
 			)
 		)
-		(property "Digikey" "CRCW060310K0FKEA"
+		(property "Digikey" "Vishay Dale, CRCW060310K0FKEA"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -25252,7 +27148,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF 50V X7R ±10%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "475b736d-a1f1-494b-8c2c-a66b8d9b8c6d")
@@ -25274,7 +27170,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -25282,6 +27178,84 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603KRX7R9BB104"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a7a3b6de-05cd-4478-9db6-d28622ef6716")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b970d3df-8b1e-4927-a0ec-c839f7faa144")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C14663"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7a7be671-fcb1-4a8d-b7e8-2c6c0727320a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFR Part No" "CC0603KRX7R9BB104"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "05454b0f-d9bb-43ab-a0a5-2ded42b2d7a0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c4afc531-22b7-4ed5-83ce-3a7b7f1cdb44")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "CAP CER 0.1UF 50V X7R 0603"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a928c751-6e0a-488f-b663-0e6c7de626b9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -25398,7 +27372,7 @@
 				)
 			)
 		)
-		(property "Value" "100uF"
+		(property "Value" "100uF 10V ±10%"
 			(at 0 2.35 90)
 			(layer "F.Fab")
 			(uuid "86b9ce3e-fd48-43ca-9fd9-587c2398ca10")
@@ -25420,7 +27394,7 @@
 				)
 			)
 		)
-		(property "Description" "100uF 10V ±10% CASE-B-3528-21(mm) Tantalum Capacitors ROHS"
+		(property "Description" "-55℃~+125℃ 1.4Ω@100kHz 100uF 10V ±10% CASE-B-3528-19(mm) Tantalum Capacitors ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -25431,7 +27405,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Kyocera AVX"
+		(property "Manufacturer" "Hunan Xiangyee in S&T"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -25457,7 +27431,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "TAJB107K010RNJ"
+		(property "MFR Part No" "CA45-B010K107T"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -25470,7 +27444,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C454804"
+		(property "JLCPCB" "C122644"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -25489,6 +27463,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "17851f18-f655-4042-ad3c-a25e7cef99b0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Rotation Offset" "180"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "13ffa1c7-ae6c-42a7-b3fd-44861aa46ea9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Kyocera, TAJB107K010RNJ"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2a3ec9c5-2869-4805-a991-ee1f2ce5618c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" " 100 µF, 10 V, Tantal, Case B / 3528"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f6d65622-75c8-4814-89c4-93ac3fde898d")
 			(effects
 				(font
 					(size 1 1)
@@ -25537,6 +27550,17 @@
 			)
 			(layer "F.SilkS")
 			(uuid "02acd0f5-e6d5-4601-a106-50497a2cc567")
+		)
+		(fp_rect
+			(start -2.76 -1.51)
+			(end -2.47 1.51)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "657578a3-1a17-4c16-ac01-ca03c2a18f61")
 		)
 		(fp_rect
 			(start -2.46 -1.65)
@@ -25658,7 +27682,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF 50V X7R ±10%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "00499eac-1598-404c-a544-eb0ebaf28061")
@@ -25680,7 +27704,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -25688,6 +27712,84 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603KRX7R9BB104"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "262e77fa-4d91-4313-9312-6d91b9030b5b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bde59bc9-df58-4bdf-a6df-820e31f69d86")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C14663"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2ebb9622-2850-4286-abbc-40c03db28b18")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFR Part No" "CC0603KRX7R9BB104"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7f205f55-2f32-4700-96de-ff0395ea2783")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "72958e7e-958e-446e-a4ba-fada185256d6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "CAP CER 0.1UF 50V X7R 0603"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aa03989c-967b-40e8-b57d-9fff23b7c1be")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -26000,6 +28102,32 @@
 				)
 			)
 		)
+		(property "JLCPCB Rotation Offset" "180"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5975520d-fcdf-4d23-aa31-7261cd51d415")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Shenzhen Slkormicro Semicon Co., Ltd., SS54"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "297f7b2c-f7f4-43f6-b9e3-cc16683d6e16")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/e280ed20-7e15-4ef2-ac9d-516095406e26/8b032f82-cd74-4b51-a9e1-8c5b1c095773")
 		(sheetname "/Power/")
@@ -26041,6 +28169,17 @@
 			)
 			(layer "F.SilkS")
 			(uuid "89741611-dce5-4bcf-8156-79c969bfb57a")
+		)
+		(fp_rect
+			(start -3.8 -1.65)
+			(end -3.51 1.64)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "020ffbf9-3485-4d4d-a3ce-1fa6df1afd50")
 		)
 		(fp_line
 			(start 3.5 -1.75)
@@ -26328,6 +28467,19 @@
 				)
 			)
 		)
+		(property "Note" "PinHeader 2.54mm 3P optional"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "673fee58-91f1-48b0-bfa7-2a4d85d789aa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/41d98d3b-40e8-42b4-9eac-bd82a45a039c/616d2a6e-0b3a-4f22-b6a1-9666b0ee212a")
 		(sheetname "/ESP32/")
@@ -26535,7 +28687,7 @@
 				)
 			)
 		)
-		(property "Value" "10nF"
+		(property "Value" "10nF 50V X7R ±5%"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "b8a3a6b3-7ccc-4403-a95b-62e85157d7af")
@@ -26557,7 +28709,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "10nF 50V X7R ±5% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -26568,7 +28720,7 @@
 				)
 			)
 		)
-		(property "Note" "0603"
+		(property "Note" "10nF 50V X7R ±5%"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26581,7 +28733,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
+		(property "Manufacturer" "Yageo"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26594,7 +28746,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "0603B103K500NT"
+		(property "MFR Part No" "CC0603JRX7R9BB103"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26607,7 +28759,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C57112"
+		(property "JLCPCB" "C115056"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26620,12 +28772,25 @@
 				)
 			)
 		)
-		(property "JLC Class" "Basic"
+		(property "JLC Class" "Extended"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "03539c6a-df45-4909-8a40-7e4b65777f4a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603KRX7R9BB103"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6c84af35-5777-4669-a9bf-220ddbe6140d")
 			(effects
 				(font
 					(size 1 1)
@@ -26746,7 +28911,7 @@
 				)
 			)
 		)
-		(property "Value" "D_TVS"
+		(property "Value" "PESD5V0S1UA"
 			(at 0.1 1.9 0)
 			(layer "F.Fab")
 			(uuid "c4590591-0810-4876-9bba-1762d9f29d93")
@@ -26770,7 +28935,7 @@
 				)
 			)
 		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
+		(property "Description" "Zener diode"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26783,33 +28948,7 @@
 				)
 			)
 		)
-		(property "Digikey" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4bd5d34d-0d62-4faa-8f98-77dcc0468b22")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b8d400da-f501-49f8-a76b-f8504a67855d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MFR Part No" ""
+		(property "MFR Part No" "PESD5V0S1UA"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26822,7 +28961,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" ""
+		(property "JLCPCB" "C179414"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26835,12 +28974,51 @@
 				)
 			)
 		)
-		(property "JLC Class" ""
+		(property "JLC Class" "Extended"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "eb708f4a-be6b-48ae-86ff-892ef9868889")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "PESD5V0S1UA"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4bd5d34d-0d62-4faa-8f98-77dcc0468b22")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Nexperia USA Inc."
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b8d400da-f501-49f8-a76b-f8504a67855d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Rotation Offset" "180"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d449cd2a-8e5c-46e9-8cdc-4e5e9e4c85e0")
 			(effects
 				(font
 					(size 1 1)
@@ -26858,7 +29036,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd)
+		(attr smd exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.61 -0.85)
@@ -26889,6 +29067,17 @@
 			)
 			(layer "F.SilkS")
 			(uuid "f2c0a814-eb69-4737-b8d7-16ba7d83d37b")
+		)
+		(fp_rect
+			(start -1.9 -0.85)
+			(end -1.61 0.85)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "93ff961b-c870-4f50-bf4a-1679eee923eb")
 		)
 		(fp_line
 			(start -1.6 -0.95)
@@ -27046,8 +29235,8 @@
 			(size 0.6 0.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D7-A1)")
-			(pinfunction "A1_1")
+			(net "Net-(D7-K)")
+			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "a8bd6e74-9ae9-4f3e-a9aa-0ecd04ec7644")
 		)
@@ -27057,7 +29246,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "A2_2")
+			(pinfunction "A_2")
 			(pintype "passive")
 			(uuid "db9e98e0-5744-4366-b305-61fb7b3316b3")
 		)
@@ -27091,7 +29280,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 25V X5R ±10%"
 			(at 0 1.68 0)
 			(layer "F.Fab")
 			(uuid "66877bf5-ab3f-4387-b3bf-a61d44f60631")
@@ -27130,6 +29319,71 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "666d073d-319c-4f9e-a958-59ff23cfbc47")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "88e674d5-cd89-4598-861c-8e28c378d5c2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFR Part No" "CL21A106KAYNNNE"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "50ed019e-f205-4d2f-bdd9-a0b8510592d4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1d5dba81-b39b-45c5-9559-2bae87bde270")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "CAP CER 10UF 50V X5R 0805"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eba1d4fa-5b34-41f1-9ba9-27af5876f15a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Murata GRM21BZ71C106KE15L (10 µF, X7R, 16 V, 0805)"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "262348ff-510d-4dde-8b5b-18f87982393b")
 			(effects
 				(font
 					(size 1 1)
@@ -27283,7 +29537,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" ""
+		(property "MFR Part No" "-"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27309,12 +29563,38 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "-"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2a53af4c-0ac8-4b90-be88-4f238d847264")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "-"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c87fcdbf-9a85-45a9-b48b-9bc462a838ec")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "-"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3ecf2d19-8645-4776-971a-633c64d4257b")
 			(effects
 				(font
 					(size 1 1)
@@ -27435,7 +29715,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 25V X5R ±10%"
 			(at 0 1.68 0)
 			(layer "F.Fab")
 			(uuid "338b1080-a33f-455f-bc66-ee7f54a90524")
@@ -27459,7 +29739,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "10uF 25V X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27468,6 +29748,84 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8a6797f3-73f6-4056-9214-318b6128f757")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C15850"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a1be2387-11ea-4dc7-8d08-3d97a3521a1d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFR Part No" "CL21A106KAYNNNE"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "30d99cea-7de4-49a0-b33d-49dada8a2c10")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b8f59a3-fea4-473d-a245-124972802fd9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "CAP CER 10UF 50V X5R 0805"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fd65cf0b-9503-4895-97df-4e7bb685f511")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Murata GRM21BZ71C106KE15L (10 µF, X7R, 16 V, 0805)"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "137fcf15-a3c2-4753-8e10-99aa61fea813")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -27643,7 +30001,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 25V X5R ±10%"
 			(at 0 1.68 0)
 			(layer "F.Fab")
 			(uuid "4cd95234-e7a1-46fe-8947-7f969f6b6e6c")
@@ -27682,6 +30040,71 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3f6e7c31-caa7-4793-9eae-b4c0ea86a5b4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2c3a117e-9198-4798-b9e3-6f2ae0c37110")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFR Part No" "CL21A106KAYNNNE"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e7249af9-9888-435e-a3ce-cb103b477a10")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "51d89208-4b1e-4323-b861-90c26222e626")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "CAP CER 10UF 50V X5R 0805"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "794ef54d-f633-4e68-ba66-4e432ecdd44f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Murata GRM21BZ71C106KE15L (10 µF, X7R, 16 V, 0805)"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0fce4d18-b730-440c-9ce4-abd13994df53")
 			(effects
 				(font
 					(size 1 1)
@@ -28396,7 +30819,7 @@
 				)
 			)
 		)
-		(property "Digikey" "CRCW06031K50FKEA"
+		(property "Digikey" "Vishay Dale, CRCW06031K50FKEA"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28544,7 +30967,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 100mW 1kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -28581,7 +31004,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" ""
+		(property "MFR Part No" "0603WAF1001T5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28607,7 +31030,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" ""
+		(property "JLCPCB" "C21190"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28620,7 +31043,7 @@
 				)
 			)
 		)
-		(property "Digikey" ""
+		(property "Digikey" "Vishay Dale, CRCW06031K00FKEA"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28703,7 +31126,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D6-A1)")
+			(net "Net-(D6-K)")
 			(pintype "passive")
 			(uuid "903aaf52-ec41-4f55-802d-9439cfd662fb")
 		)
@@ -28746,7 +31169,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF 50V X7R ±10%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "0ff23ff2-7ba6-43c5-b138-60a2dcf13c09")
@@ -28768,7 +31191,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -28779,7 +31202,7 @@
 				)
 			)
 		)
-		(property "Note" ""
+		(property "Note" "CAP CER 0.1UF 50V X7R 0603"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28792,7 +31215,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28805,12 +31228,51 @@
 				)
 			)
 		)
-		(property "MFR Part No" "0603-100nF-25V"
+		(property "MFR Part No" "CC0603KRX7R9BB104"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "fb2f0feb-58c1-4580-a494-fc91f929ecd6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603KRX7R9BB104"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "300a2bca-2b1f-4040-a270-ac36116c17ff")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "59173bdc-b79c-4db8-b4da-8991053e4159")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C14663"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8cbd0ac5-6770-4794-8902-ba59d8456d9a")
 			(effects
 				(font
 					(size 1 1)
@@ -28931,7 +31393,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF 50V X7R ±10%"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "4bd8b7ad-f9a8-45cd-8f81-8c841e4a8900")
@@ -28953,7 +31415,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -28961,6 +31423,84 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3f2d8986-6021-4164-bcb4-15aa39d28279")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0cfda17a-83d4-4a64-bfc8-6b5f4b059649")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C14663"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2497f2ec-1adc-4a45-8f7e-32d3dcc7cd03")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFR Part No" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d111da4e-8de7-4875-a435-de009815801a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "398baf7e-6e82-4263-9376-130c51b57d5e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "CAP CER 0.1UF 50V X7R 0603"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2be8d343-5b74-48ec-838e-563f55eb682e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -29067,7 +31607,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R39"
-			(at 0 1.5 90)
+			(at 2.9 -0.1 90)
 			(layer "F.SilkS")
 			(uuid "d1e7692f-a896-4d28-8619-444f83cc0a12")
 			(effects
@@ -29175,7 +31715,7 @@
 				)
 			)
 		)
-		(property "Digikey" "CRCW060310K0FKEA"
+		(property "Digikey" "Vishay Dale, CRCW060310K0FKEA"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29625,7 +32165,7 @@
 				(pins "1" "2" "4" "3")
 			)
 		)
-		(attr smd)
+		(attr smd exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2 -1.65)
@@ -29900,7 +32440,7 @@
 				)
 			)
 		)
-		(property "Digikey" "CRCW06035K10FKEAC"
+		(property "Digikey" "Vishay Dale, CRCW06035K10FKEAC"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30039,7 +32579,7 @@
 				)
 			)
 		)
-		(property "Value" "100uF"
+		(property "Value" "100uF 10V ±10%"
 			(at 0 2.35 90)
 			(layer "F.Fab")
 			(uuid "ecca9fef-44c3-42ba-a74c-7d79c31e6a5e")
@@ -30061,7 +32601,7 @@
 				)
 			)
 		)
-		(property "Description" "100uF 10V ±10% CASE-B-3528-21(mm) Tantalum Capacitors ROHS"
+		(property "Description" "-55℃~+125℃ 1.4Ω@100kHz 100uF 10V ±10% CASE-B-3528-19(mm) Tantalum Capacitors ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -30072,7 +32612,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Kyocera AVX"
+		(property "Manufacturer" "Hunan Xiangyee in S&T"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30098,7 +32638,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "TAJB107K010RNJ"
+		(property "MFR Part No" "CA45-B010K107T"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30111,7 +32651,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C454804"
+		(property "JLCPCB" "C122644"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30130,6 +32670,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f957eef8-5226-45c9-97a1-a43912ffca8a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Rotation Offset" "180"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "89198406-64ab-455e-b4dc-d1a7e449f6dd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Kyocera, TAJB107K010RNJ"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "497817f4-fedc-4c6a-b200-d59c8114c801")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" " 100 µF, 10 V, Tantal, Case B / 3528"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f2dba8b5-7b7f-462c-bed2-693048ad67f1")
 			(effects
 				(font
 					(size 1 1)
@@ -30178,6 +32757,17 @@
 			)
 			(layer "F.SilkS")
 			(uuid "9c918919-0355-4c92-8666-249984cbd0f0")
+		)
+		(fp_rect
+			(start -2.76 -1.51)
+			(end -2.47 1.51)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "c05eb03b-7285-4410-a0fe-f5ecdffc86f7")
 		)
 		(fp_rect
 			(start -2.46 -1.65)
@@ -30940,7 +33530,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF"
+		(property "Value" "1uF 25V X7R ±10%"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "115f40f5-898d-4e9b-b9ac-74cd3b8486ed")
@@ -30964,7 +33554,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "1uF 25V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30973,6 +33563,84 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603KPX7R8BB105"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4ec81f51-5b1a-4cc1-a94b-efeb234decbe")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Extended"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "28fb327d-7ec7-42cb-ac08-4d8e1788dbd6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C106858"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "00b07792-e966-4715-9537-d947d99bb1fe")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFR Part No" "CC0603KRX7R8BB105"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a35d409a-a5aa-41e3-ae83-821112209639")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0c5f9e2f-02e3-47a9-b11f-92514d3e4715")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "1uF 25V X7R ±10% 0603 "
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "739f72b3-a97d-4f1b-b407-16eeb1ad1b17")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -31255,7 +33923,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF 50V X7R ±10%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "3bb5f00e-0526-4acd-9493-ed4460360254")
@@ -31279,7 +33947,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31288,6 +33956,84 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey" "Yageo, CC0603KRX7R9BB104"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4b0a5a32-26c9-4140-bab6-2121c98e3b0e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cf8fe6af-6395-4146-b30a-4eee91e144de")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C14663"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a4ccde1b-3c02-48c4-92ca-948f4139c5c3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFR Part No" "CC0603KRX7R9BB104"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "81a7bc5e-af45-459a-826a-5196e74c45dd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e883155b-4503-4fb8-9284-af72f41bd24b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "CAP CER 0.1UF 50V X7R 0603"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "36bd1fc2-eedf-488d-bd36-faee574ea16e")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -31549,7 +34295,7 @@
 				)
 			)
 		)
-		(property "Digikey" "CRCW06035K60FKEAC"
+		(property "Digikey" "Vishay Dale, CRCW06035K60FKEAC"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31702,8 +34448,8 @@
 		(uuid "62ed58a4-5d23-41f8-972a-629a18bda09e")
 	)
 	(gr_line
-		(start 177.9 101.6)
-		(end 178.3 101.6)
+		(start 177.8 101.65)
+		(end 178 101.65)
 		(stroke
 			(width 0.15)
 			(type default)
@@ -31712,8 +34458,8 @@
 		(uuid "6caab6b8-b1fd-4158-87fe-c3645df1d6f3")
 	)
 	(gr_line
-		(start 178.3 97.5)
-		(end 178.3 101.6)
+		(start 178 97.55)
+		(end 178 101.65)
 		(stroke
 			(width 0.15)
 			(type default)
@@ -31722,8 +34468,8 @@
 		(uuid "76c17e9a-a735-4b2b-aa87-d6d43b8ffcfb")
 	)
 	(gr_line
-		(start 178.3 97.5)
-		(end 178.7 97.5)
+		(start 178 97.55)
+		(end 178.4 97.55)
 		(stroke
 			(width 0.15)
 			(type default)
@@ -37651,7 +40397,7 @@
 		(end 137.65 107.55)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "Net-(D6-A1)")
+		(net "Net-(D6-K)")
 		(uuid "099d1434-e2b4-41a1-8185-29b0fcc0f62d")
 	)
 	(segment
@@ -37659,7 +40405,7 @@
 		(end 139.6 109.75)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(D6-A1)")
+		(net "Net-(D6-K)")
 		(uuid "0fd80822-18eb-4738-ba57-25416e522ef2")
 	)
 	(segment
@@ -37667,7 +40413,7 @@
 		(end 139.6 107.55)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(D6-A1)")
+		(net "Net-(D6-K)")
 		(uuid "20d1cda0-8e54-4f65-9daf-1fca661ff21b")
 	)
 	(segment
@@ -37675,7 +40421,7 @@
 		(end 132.65 107.9)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "Net-(D6-A1)")
+		(net "Net-(D6-K)")
 		(uuid "2fed8952-a600-4efa-8beb-55184c53efda")
 	)
 	(segment
@@ -37683,7 +40429,7 @@
 		(end 131.65 106.9)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "Net-(D6-A1)")
+		(net "Net-(D6-K)")
 		(uuid "342004c8-e8a8-49d4-9e06-15d159647359")
 	)
 	(segment
@@ -37691,7 +40437,7 @@
 		(end 138.8 112)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "Net-(D6-A1)")
+		(net "Net-(D6-K)")
 		(uuid "484d6541-256f-4fba-8c9c-a63f26c256bc")
 	)
 	(segment
@@ -37699,7 +40445,7 @@
 		(end 131.65 106.475)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "Net-(D6-A1)")
+		(net "Net-(D6-K)")
 		(uuid "5245b549-b856-4a62-81c6-8e4a1885bd43")
 	)
 	(segment
@@ -37707,7 +40453,7 @@
 		(end 138.8 110.55)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(D6-A1)")
+		(net "Net-(D6-K)")
 		(uuid "5a209314-c5c8-4981-9850-f1fcdaa2ea65")
 	)
 	(segment
@@ -37715,7 +40461,7 @@
 		(end 136.65 108)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "Net-(D6-A1)")
+		(net "Net-(D6-K)")
 		(uuid "615d57d7-c07b-4fa5-a28a-b4d2062136a1")
 	)
 	(segment
@@ -37723,7 +40469,7 @@
 		(end 137.2 108)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "Net-(D6-A1)")
+		(net "Net-(D6-K)")
 		(uuid "bf0d4285-2c9a-414d-98b8-062c7b6bd64d")
 	)
 	(via
@@ -37732,7 +40478,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "Net-(D6-A1)")
+		(net "Net-(D6-K)")
 		(uuid "85016bc9-a32f-4c2c-b9a4-76bf7ee1d4da")
 	)
 	(via
@@ -37741,7 +40487,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "Net-(D6-A1)")
+		(net "Net-(D6-K)")
 		(uuid "da7efc7d-1eb3-4f74-862c-260ea313eab0")
 	)
 	(segment
@@ -37749,7 +40495,7 @@
 		(end 136.65 108)
 		(width 0.25)
 		(layer "B.Cu")
-		(net "Net-(D6-A1)")
+		(net "Net-(D6-K)")
 		(uuid "33e0db97-c1f6-4fdf-995c-66d3609f3ab3")
 	)
 	(segment
@@ -37757,7 +40503,7 @@
 		(end 133.6 108)
 		(width 0.25)
 		(layer "B.Cu")
-		(net "Net-(D6-A1)")
+		(net "Net-(D6-K)")
 		(uuid "abe4b89d-2b27-4e3a-a019-afcd0bbab506")
 	)
 	(segment
@@ -41531,7 +44277,7 @@
 		(end 142.15 75.675)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "Net-(D7-A1)")
+		(net "Net-(D7-K)")
 		(uuid "4a9a7f44-b558-438a-8c6b-b0a17d2a9c2a")
 	)
 	(segment
@@ -41539,7 +44285,7 @@
 		(end 147.7 72.1)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(D7-A1)")
+		(net "Net-(D7-K)")
 		(uuid "645d2c53-8446-4209-bcaf-7e1d79a8c137")
 	)
 	(segment
@@ -41547,7 +44293,7 @@
 		(end 143.475 75.675)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "Net-(D7-A1)")
+		(net "Net-(D7-K)")
 		(uuid "8337c1b5-b996-4c94-ad4f-45fd8ccc8e43")
 	)
 	(segment
@@ -41555,7 +44301,7 @@
 		(end 147.8 70.25)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(D7-A1)")
+		(net "Net-(D7-K)")
 		(uuid "887e4db7-2388-4163-a961-a92d398dfc46")
 	)
 	(segment
@@ -41563,7 +44309,7 @@
 		(end 144.55 74.6)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "Net-(D7-A1)")
+		(net "Net-(D7-K)")
 		(uuid "e5461df0-d793-4877-80fd-08bf8b9d0459")
 	)
 	(segment
@@ -41571,7 +44317,7 @@
 		(end 147.8 72)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(D7-A1)")
+		(net "Net-(D7-K)")
 		(uuid "f6a482e9-2c80-41b5-9b1c-5402c7cadaa1")
 	)
 	(segment

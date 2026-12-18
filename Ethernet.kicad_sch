@@ -7320,6 +7320,17 @@
 				)
 			)
 		)
+		(property "Note" "WIZ850io"
+			(at 181.61 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0de52e8e-2b68-4ef0-a04f-60e78ce66ea6")
 		)
@@ -7394,7 +7405,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 100mW 330Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 38.1 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -7439,6 +7450,17 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 38.1 119.38 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "WIZ850io"
 			(at 38.1 119.38 90)
 			(hide yes)
 			(show_name no)
@@ -7690,6 +7712,17 @@
 				)
 			)
 		)
+		(property "Note" "WIZ850io"
+			(at 104.14 87.63 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dc908dcd-4037-4310-a94b-7c389deb0c4a")
 		)
@@ -7768,6 +7801,17 @@
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 87.63 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "WIZ850io"
+			(at 87.63 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7864,6 +7908,17 @@
 				)
 			)
 		)
+		(property "Note" "WIZ850io"
+			(at 111.76 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "1a8cc7ed-7634-464b-a26d-2f4ec82d3f39")
 		)
@@ -7940,6 +7995,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 129.54 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "WIZ850io"
+			(at 129.54 77.47 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8037,6 +8103,17 @@
 				)
 			)
 		)
+		(property "Note" "WIZ850io"
+			(at 226.06 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "751d4a46-69c0-4e57-95e1-a97cd28dc4fc")
 		)
@@ -8108,6 +8185,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 120.65 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "WIZ850io"
 			(at 120.65 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -8273,6 +8361,17 @@
 			)
 		)
 		(property "Description" "Ceramic CAP 0402(1005)"
+			(at 250.19 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "WIZ850io"
 			(at 250.19 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -8449,6 +8548,28 @@
 				)
 			)
 		)
+		(property "JLCPCB Rotation Offset" "180"
+			(at 133.35 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "WIZ850io"
+			(at 133.35 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f66b48c0-8526-444c-b1c1-edf9ce2dcbee")
 		)
@@ -8602,6 +8723,17 @@
 			)
 		)
 		(property "Description" "X-tal 25MHz,3.2x2.5 SMD, CL=18pF"
+			(at 255.27 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "WIZ850io"
 			(at 255.27 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -8805,6 +8937,17 @@
 				)
 			)
 		)
+		(property "Note" "WIZ850io"
+			(at 83.82 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "af8b7216-cfc1-404b-81da-0efb165f40bf")
 		)
@@ -8971,6 +9114,17 @@
 				)
 			)
 		)
+		(property "Note" "WIZ850io"
+			(at 209.55 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "b7d47540-af28-471a-9b0d-2d3756c64542")
 		)
@@ -9075,6 +9229,17 @@
 			)
 		)
 		(property "JLCPCB" "C32843"
+			(at 152.4 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "not available at JLCPCB"
 			(at 152.4 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -9354,6 +9519,17 @@
 				)
 			)
 		)
+		(property "Note" "WIZ850io"
+			(at 83.82 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "0f6fdd42-75e5-4ef4-8a33-f4baf8306046")
 		)
@@ -9430,6 +9606,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 129.54 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "WIZ850io"
+			(at 129.54 82.55 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9624,6 +9811,17 @@
 				)
 			)
 		)
+		(property "Note" "WIZ850io"
+			(at 44.45 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c8e294cf-6fcb-4380-b1e3-5a1ad916a93f")
 		)
@@ -9700,6 +9898,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 255.27 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "WIZ850io"
+			(at 255.27 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9796,6 +10005,17 @@
 				)
 			)
 		)
+		(property "Note" "WIZ850io"
+			(at 262.89 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2baeedb4-987d-4106-aa0c-0849f4b93c46")
 		)
@@ -9873,6 +10093,17 @@
 			)
 		)
 		(property "Description" "Ceramic CAP 0402(1005)"
+			(at 168.91 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "WIZ850io"
 			(at 168.91 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -10049,6 +10280,17 @@
 				)
 			)
 		)
+		(property "Note" "WIZ850io"
+			(at 111.76 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6485573d-f65e-4c9c-a753-e1949f363af5")
 		)
@@ -10127,6 +10369,17 @@
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 111.76 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "WIZ850io"
+			(at 111.76 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10457,7 +10710,7 @@
 				)
 			)
 		)
-		(property "Note" "Needs to be precise!"
+		(property "Note" "WIZ850io, Needs to be precise!"
 			(at 135.89 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -10577,6 +10830,17 @@
 				)
 			)
 		)
+		(property "Note" "WIZ850io"
+			(at 116.84 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0bc16e3a-0ac7-4d6c-9c32-02526035ae49")
 		)
@@ -10653,6 +10917,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 129.54 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "WIZ850io"
+			(at 129.54 87.63 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10817,6 +11092,17 @@
 			)
 		)
 		(property "Description" "Ceramic CAP 0805(2012)"
+			(at 195.58 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "WIZ850io"
 			(at 195.58 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -10993,6 +11279,17 @@
 				)
 			)
 		)
+		(property "Note" "WIZ850io"
+			(at 194.31 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a75103f1-839f-40c1-812b-6a5111e70bf3")
 		)
@@ -11064,6 +11361,28 @@
 			)
 		)
 		(property "Description" "Tantla CAP A Size EIA/IECQ 3216"
+			(at 234.95 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Rotation Offset" "180"
+			(at 234.95 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "WIZ850io"
 			(at 234.95 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -11161,6 +11480,17 @@
 				)
 			)
 		)
+		(property "Note" "WIZ850io"
+			(at 247.65 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6385b9a9-c309-4841-b4c4-6b79431efc41")
 		)
@@ -11239,6 +11569,17 @@
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 107.95 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "WIZ850io"
+			(at 107.95 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11745,6 +12086,17 @@
 				)
 			)
 		)
+		(property "Note" "WIZ850io"
+			(at 104.14 82.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "3a54a2de-a846-483d-91ea-94128e13af12")
 		)
@@ -11897,7 +12249,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 100mW 330Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 38.1 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -11942,6 +12294,17 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 38.1 124.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "WIZ850io"
 			(at 38.1 124.46 90)
 			(hide yes)
 			(show_name no)
@@ -12140,6 +12503,17 @@
 				)
 			)
 		)
+		(property "Note" "WIZ850io"
+			(at 100.33 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "999a133c-8a90-434a-b111-2832f02a9ff3")
 		)
@@ -12295,6 +12669,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 129.54 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "WIZ850io"
+			(at 129.54 74.93 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12549,6 +12934,17 @@
 			)
 		)
 		(property "Description" "Ceramic CAP 0402(1005)"
+			(at 121.92 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "WIZ850io"
 			(at 121.92 43.18 0)
 			(hide yes)
 			(show_name no)

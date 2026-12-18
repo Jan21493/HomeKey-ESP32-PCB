@@ -3171,7 +3171,7 @@
 	)
 	(text "24V DC input\nwith protection"
 		(exclude_from_sim no)
-		(at 64.516 42.672 0)
+		(at 23.876 42.672 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3182,7 +3182,7 @@
 	)
 	(text "+3.3V for PN532, ESP32-S3"
 		(exclude_from_sim no)
-		(at 261.366 56.642 0)
+		(at 281.94 57.404 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3193,7 +3193,7 @@
 	)
 	(text "Fuse track"
 		(exclude_from_sim no)
-		(at 86.868 62.738 0)
+		(at 48.768 61.214 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3203,7 +3203,7 @@
 	)
 	(text "+5V / 2A for LEDs, Pixel"
 		(exclude_from_sim no)
-		(at 258.318 129.032 0)
+		(at 279.4 129.032 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3213,40 +3213,46 @@
 		(uuid "ac5c5d95-ce1b-4b76-9664-f945f8c0fd84")
 	)
 	(junction
-		(at 234.95 57.15)
+		(at 267.97 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0ab46136-8cb9-4717-9076-6c39ff01a85a")
 	)
 	(junction
-		(at 133.35 57.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0c6158fd-fe09-4b19-9bfd-a5890b6a6927")
-	)
-	(junction
-		(at 125.73 57.15)
+		(at 99.06 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0d06aa6a-1673-41b1-a486-74395d554300")
 	)
 	(junction
-		(at 227.33 129.54)
+		(at 114.3 146.05)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1889259c-a581-4772-a547-f3bb9d0c1b6f")
+	)
+	(junction
+		(at 250.19 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2d47d6df-37bf-4839-a027-4938f621855a")
 	)
 	(junction
-		(at 125.73 76.2)
+		(at 99.06 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "38a327de-6e6c-4367-aa94-a14cc68943ca")
 	)
 	(junction
-		(at 118.11 57.15)
+		(at 81.28 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "39d002ea-053e-4c40-93aa-fb7f49d74f66")
+	)
+	(junction
+		(at 116.84 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "40ce5e44-2c01-4d8c-9b4c-46d9a885acd9")
 	)
 	(junction
 		(at 191.77 219.71)
@@ -3261,7 +3267,7 @@
 		(uuid "4832a0eb-c3ca-4a7a-ab0c-059bc047b564")
 	)
 	(junction
-		(at 182.88 134.62)
+		(at 184.15 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4daee7af-94bb-4641-98e2-03b1e72aa361")
@@ -3273,19 +3279,19 @@
 		(uuid "5d328c54-8fc3-4eac-b5b4-0cac51076802")
 	)
 	(junction
-		(at 219.71 129.54)
+		(at 234.95 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5e4af6ec-b3fb-4b4f-9b2f-a15413c5772e")
 	)
 	(junction
-		(at 118.11 76.2)
+		(at 81.28 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "62b93b75-e0c6-4d99-9b82-d88a876ccd57")
 	)
 	(junction
-		(at 140.97 57.15)
+		(at 135.89 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "62cf9de9-233f-4822-8759-509999423445")
@@ -3297,7 +3303,7 @@
 		(uuid "6c813fc5-2719-4ab3-9ba4-11fb48999ea5")
 	)
 	(junction
-		(at 140.97 76.2)
+		(at 135.89 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "77d7b56e-4bb4-4b9c-b548-b80d3856457a")
@@ -3309,13 +3315,13 @@
 		(uuid "83a55b66-0f8b-458a-bf5f-f0316eee22f6")
 	)
 	(junction
-		(at 140.97 129.54)
+		(at 133.35 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "896a12f6-07bf-4e2d-b4b6-f1d8285d371b")
 	)
 	(junction
-		(at 212.09 129.54)
+		(at 219.71 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8dd41c19-63c6-4dcd-8c6e-fbd7d2ba33a9")
@@ -3327,16 +3333,10 @@
 		(uuid "92c60bfd-7e51-4864-9419-f2bb6bd753de")
 	)
 	(junction
-		(at 110.49 57.15)
+		(at 67.31 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a8fa70a4-fe57-4de7-b532-6e332107501c")
-	)
-	(junction
-		(at 140.97 146.05)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b2a5181f-bd9e-4063-9ccc-f4ea8d6cfd0f")
 	)
 	(junction
 		(at 182.88 57.15)
@@ -3345,61 +3345,67 @@
 		(uuid "b4c5ca8c-d856-46f6-a07e-bcbe2c16de08")
 	)
 	(junction
-		(at 205.74 69.85)
+		(at 209.55 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b9349347-70a7-4cf3-a782-6966967a82fb")
 	)
 	(junction
-		(at 212.09 57.15)
+		(at 219.71 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b9c478e8-396f-4647-b322-1b6cded711b3")
 	)
 	(junction
-		(at 234.95 204.47)
+		(at 254 204.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bc276e07-e0aa-4b0d-9a8b-20b9f5c1b88d")
 	)
 	(junction
-		(at 219.71 57.15)
+		(at 234.95 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "be9be250-68a6-48b0-9437-580042b82c01")
 	)
 	(junction
-		(at 234.95 129.54)
+		(at 267.97 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bfa83e89-b2cf-4d6b-b7c6-17d7c0f63e97")
 	)
 	(junction
-		(at 205.74 142.24)
+		(at 210.82 142.24)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c11246c2-c52f-4938-bd5f-214e8709d39d")
 	)
 	(junction
-		(at 102.87 57.15)
+		(at 59.69 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c2846926-e80f-4a9e-9fde-9c0b58c316b2")
 	)
 	(junction
-		(at 205.74 57.15)
+		(at 209.55 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d4a84fc7-b247-4917-8036-e0cb20bf72c9")
 	)
 	(junction
-		(at 205.74 129.54)
+		(at 210.82 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dda17b1f-60d3-4151-84c0-9305ee50d7fa")
 	)
 	(junction
-		(at 125.73 129.54)
+		(at 116.84 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "de9516d7-b970-47fb-9d11-878cd48847d5")
+	)
+	(junction
+		(at 95.25 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e157203f-6744-4a80-8820-5c13ce271e71")
@@ -3411,22 +3417,16 @@
 		(uuid "e4516339-4426-4e40-af13-a660effe9fae")
 	)
 	(junction
-		(at 182.88 129.54)
+		(at 184.15 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e50337b8-4ca7-4774-83ad-71d5bbfe0014")
 	)
 	(junction
-		(at 110.49 76.2)
+		(at 67.31 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "edd2c1e1-7bf6-4370-a8d5-401e4c4d87af")
-	)
-	(junction
-		(at 133.35 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ee32bd6c-8ac2-4bf4-8eec-94b74860c2d5")
 	)
 	(junction
 		(at 160.02 146.05)
@@ -3435,13 +3435,13 @@
 		(uuid "f0395a59-6e87-4bba-8c1f-0f333249c659")
 	)
 	(junction
-		(at 133.35 129.54)
+		(at 114.3 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f82179e6-2ee1-4e94-b802-de7464c50481")
 	)
 	(junction
-		(at 227.33 57.15)
+		(at 250.19 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f90191e8-751e-4ebe-9da2-e513e017caa6")
@@ -3468,7 +3468,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 134.62) (xy 194.31 134.62)
+			(xy 195.58 134.62) (xy 199.39 134.62)
 		)
 		(stroke
 			(width 0)
@@ -3478,7 +3478,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 139.7) (xy 205.74 144.78)
+			(xy 210.82 139.7) (xy 210.82 144.78)
 		)
 		(stroke
 			(width 0)
@@ -3488,7 +3488,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 69.85) (xy 205.74 69.85)
+			(xy 175.26 69.85) (xy 209.55 69.85)
 		)
 		(stroke
 			(width 0)
@@ -3498,7 +3498,7 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 129.54) (xy 219.71 129.54)
+			(xy 234.95 129.54) (xy 267.97 129.54)
 		)
 		(stroke
 			(width 0)
@@ -3508,13 +3508,23 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 59.69) (xy 219.71 57.15)
+			(xy 234.95 59.69) (xy 234.95 57.15)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "096aaf6f-9029-4da3-bb84-4081f76997b7")
+	)
+	(wire
+		(pts
+			(xy 187.96 134.62) (xy 184.15 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0acc883b-2401-4600-8f86-47b994257ba9")
 	)
 	(wire
 		(pts
@@ -3538,7 +3548,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 57.15) (xy 102.87 62.23)
+			(xy 59.69 57.15) (xy 59.69 62.23)
 		)
 		(stroke
 			(width 0)
@@ -3548,7 +3558,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 62.23) (xy 194.31 63.5)
+			(xy 198.12 62.23) (xy 198.12 63.5)
 		)
 		(stroke
 			(width 0)
@@ -3565,16 +3575,6 @@
 			(type default)
 		)
 		(uuid "10505e38-ab41-4798-a2ca-92ec987b38c9")
-	)
-	(wire
-		(pts
-			(xy 234.95 57.15) (xy 227.33 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "13c4041d-cd4e-4cde-9e4f-0f8f61169406")
 	)
 	(wire
 		(pts
@@ -3608,7 +3608,17 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 57.15) (xy 205.74 59.69)
+			(xy 267.97 127) (xy 267.97 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2228277f-8c12-48e4-ae7f-894b805cc6e5")
+	)
+	(wire
+		(pts
+			(xy 209.55 57.15) (xy 209.55 59.69)
 		)
 		(stroke
 			(width 0)
@@ -3618,7 +3628,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 146.05) (xy 133.35 146.05)
+			(xy 95.25 146.05) (xy 114.3 146.05)
 		)
 		(stroke
 			(width 0)
@@ -3628,17 +3638,17 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 57.15) (xy 234.95 57.15)
+			(xy 267.97 54.61) (xy 267.97 57.15)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "29b771b8-843a-4656-9c03-6e7c02982293")
+		(uuid "297bb392-fe42-4823-9a57-bd538b13b4c6")
 	)
 	(wire
 		(pts
-			(xy 205.74 129.54) (xy 212.09 129.54)
+			(xy 210.82 129.54) (xy 234.95 129.54)
 		)
 		(stroke
 			(width 0)
@@ -3648,7 +3658,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 59.69) (xy 74.93 59.69)
+			(xy 33.02 59.69) (xy 35.56 59.69)
 		)
 		(stroke
 			(width 0)
@@ -3658,7 +3668,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 76.2) (xy 118.11 76.2)
+			(xy 67.31 76.2) (xy 116.84 76.2)
 		)
 		(stroke
 			(width 0)
@@ -3668,7 +3678,17 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 134.62) (xy 194.31 135.89)
+			(xy 257.81 201.93) (xy 257.81 204.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31a7b7d7-e195-4283-8c2c-b6a98b42e57c")
+	)
+	(wire
+		(pts
+			(xy 199.39 134.62) (xy 199.39 135.89)
 		)
 		(stroke
 			(width 0)
@@ -3678,7 +3698,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 57.15) (xy 212.09 57.15)
+			(xy 209.55 57.15) (xy 234.95 57.15)
 		)
 		(stroke
 			(width 0)
@@ -3688,7 +3708,17 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 132.08) (xy 212.09 129.54)
+			(xy 176.53 129.54) (xy 175.26 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "370c7af0-219a-45c9-b66c-bd523d547ff6")
+	)
+	(wire
+		(pts
+			(xy 219.71 132.08) (xy 219.71 129.54)
 		)
 		(stroke
 			(width 0)
@@ -3698,7 +3728,7 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 129.54) (xy 227.33 132.08)
+			(xy 250.19 129.54) (xy 250.19 132.08)
 		)
 		(stroke
 			(width 0)
@@ -3708,7 +3738,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 62.23) (xy 125.73 57.15)
+			(xy 99.06 62.23) (xy 99.06 57.15)
 		)
 		(stroke
 			(width 0)
@@ -3718,27 +3748,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 76.2) (xy 125.73 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3b37d316-7fc3-4f67-b66a-fe5bf416b5c1")
-	)
-	(wire
-		(pts
-			(xy 140.97 76.2) (xy 160.02 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3b4ea82f-4517-4b4c-96a0-f551a9af3050")
-	)
-	(wire
-		(pts
-			(xy 125.73 140.97) (xy 125.73 146.05)
+			(xy 95.25 140.97) (xy 95.25 146.05)
 		)
 		(stroke
 			(width 0)
@@ -3758,33 +3768,13 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 76.2) (xy 110.49 76.2)
+			(xy 59.69 76.2) (xy 67.31 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "3d9a49b6-b810-4c1e-9962-62946daba02f")
-	)
-	(wire
-		(pts
-			(xy 212.09 57.15) (xy 219.71 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "40bf9e03-e9c5-4925-b123-28ab508a8f9a")
-	)
-	(wire
-		(pts
-			(xy 240.03 129.54) (xy 234.95 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "40e2bcd8-17aa-48bc-a053-a898d6a83781")
 	)
 	(wire
 		(pts
@@ -3798,7 +3788,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 62.23) (xy 133.35 57.15)
+			(xy 116.84 62.23) (xy 116.84 57.15)
 		)
 		(stroke
 			(width 0)
@@ -3808,7 +3798,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 57.15) (xy 140.97 62.23)
+			(xy 135.89 57.15) (xy 135.89 62.23)
 		)
 		(stroke
 			(width 0)
@@ -3818,23 +3808,23 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 129.54) (xy 219.71 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "455ff78d-0978-4723-b06f-a03d57c22699")
-	)
-	(wire
-		(pts
-			(xy 175.26 142.24) (xy 175.26 139.7)
+			(xy 177.8 142.24) (xy 177.8 139.7)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "45ad422c-864a-486e-b4ee-fb293b19a5e6")
+	)
+	(wire
+		(pts
+			(xy 99.06 53.34) (xy 99.06 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46048284-46ae-4a95-ad09-946cf0dcd720")
 	)
 	(wire
 		(pts
@@ -3858,27 +3848,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 76.2) (xy 140.97 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "498a4c0c-e61b-421c-9b48-68493a0c5dea")
-	)
-	(wire
-		(pts
-			(xy 140.97 129.54) (xy 149.86 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4bace504-3a1b-4d7c-bab1-c6beb241c4cc")
-	)
-	(wire
-		(pts
-			(xy 205.74 67.31) (xy 205.74 72.39)
+			(xy 209.55 67.31) (xy 209.55 72.39)
 		)
 		(stroke
 			(width 0)
@@ -3898,7 +3868,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 128.27) (xy 125.73 129.54)
+			(xy 95.25 128.27) (xy 95.25 129.54)
 		)
 		(stroke
 			(width 0)
@@ -3918,7 +3888,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 59.69) (xy 74.93 60.96)
+			(xy 35.56 59.69) (xy 35.56 60.96)
 		)
 		(stroke
 			(width 0)
@@ -3928,7 +3898,7 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 57.15) (xy 219.71 57.15)
+			(xy 234.95 57.15) (xy 267.97 57.15)
 		)
 		(stroke
 			(width 0)
@@ -3938,7 +3908,7 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 57.15) (xy 227.33 59.69)
+			(xy 250.19 57.15) (xy 250.19 59.69)
 		)
 		(stroke
 			(width 0)
@@ -3948,7 +3918,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 129.54) (xy 205.74 129.54)
+			(xy 203.2 129.54) (xy 210.82 129.54)
 		)
 		(stroke
 			(width 0)
@@ -3958,7 +3928,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 204.47) (xy 215.9 204.47)
+			(xy 212.09 204.47) (xy 234.95 204.47)
 		)
 		(stroke
 			(width 0)
@@ -3968,7 +3938,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 129.54) (xy 140.97 133.35)
+			(xy 133.35 129.54) (xy 133.35 133.35)
 		)
 		(stroke
 			(width 0)
@@ -3978,7 +3948,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 57.15) (xy 78.74 57.15)
+			(xy 33.02 57.15) (xy 39.37 57.15)
 		)
 		(stroke
 			(width 0)
@@ -3998,7 +3968,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 133.35) (xy 125.73 129.54)
+			(xy 95.25 133.35) (xy 95.25 129.54)
 		)
 		(stroke
 			(width 0)
@@ -4008,7 +3978,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 68.58) (xy 212.09 67.31)
+			(xy 219.71 68.58) (xy 219.71 67.31)
 		)
 		(stroke
 			(width 0)
@@ -4018,13 +3988,23 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 69.85) (xy 110.49 76.2)
+			(xy 67.31 69.85) (xy 67.31 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "5b72a9ff-014a-4009-b97b-612c5043f0bb")
+	)
+	(wire
+		(pts
+			(xy 114.3 146.05) (xy 160.02 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f14508c-5c00-47ad-891f-198245b13e23")
 	)
 	(wire
 		(pts
@@ -4038,7 +4018,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 140.97) (xy 212.09 139.7)
+			(xy 219.71 140.97) (xy 219.71 139.7)
 		)
 		(stroke
 			(width 0)
@@ -4048,13 +4028,23 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 69.85) (xy 133.35 76.2)
+			(xy 116.84 69.85) (xy 116.84 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "63f3ec3f-5449-4c15-9361-7090dbb97770")
+	)
+	(wire
+		(pts
+			(xy 267.97 140.97) (xy 267.97 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64c2cc4d-d374-4701-acc7-361acfefc6c1")
 	)
 	(wire
 		(pts
@@ -4078,7 +4068,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 133.35) (xy 133.35 129.54)
+			(xy 114.3 133.35) (xy 114.3 129.54)
 		)
 		(stroke
 			(width 0)
@@ -4118,7 +4108,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 132.08) (xy 219.71 129.54)
+			(xy 234.95 132.08) (xy 234.95 129.54)
 		)
 		(stroke
 			(width 0)
@@ -4128,7 +4118,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 76.2) (xy 133.35 81.28)
+			(xy 99.06 76.2) (xy 99.06 81.28)
 		)
 		(stroke
 			(width 0)
@@ -4138,17 +4128,17 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 204.47) (xy 237.49 204.47)
+			(xy 116.84 57.15) (xy 149.86 57.15)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "775328bf-fef7-480c-a9ce-89ef9ea1c18f")
+		(uuid "7d3f8faa-097e-4868-8e90-e73fd13e9d4f")
 	)
 	(wire
 		(pts
-			(xy 118.11 69.85) (xy 118.11 76.2)
+			(xy 81.28 69.85) (xy 81.28 76.2)
 		)
 		(stroke
 			(width 0)
@@ -4168,7 +4158,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 129.54) (xy 133.35 129.54)
+			(xy 95.25 129.54) (xy 149.86 129.54)
 		)
 		(stroke
 			(width 0)
@@ -4178,7 +4168,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 59.69) (xy 212.09 57.15)
+			(xy 219.71 59.69) (xy 219.71 57.15)
 		)
 		(stroke
 			(width 0)
@@ -4198,7 +4188,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 68.58) (xy 219.71 67.31)
+			(xy 234.95 68.58) (xy 234.95 67.31)
 		)
 		(stroke
 			(width 0)
@@ -4228,7 +4218,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 57.15) (xy 205.74 57.15)
+			(xy 201.93 57.15) (xy 209.55 57.15)
 		)
 		(stroke
 			(width 0)
@@ -4238,7 +4228,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 57.15) (xy 133.35 57.15)
+			(xy 57.15 57.15) (xy 116.84 57.15)
 		)
 		(stroke
 			(width 0)
@@ -4268,7 +4258,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 62.23) (xy 118.11 57.15)
+			(xy 81.28 62.23) (xy 81.28 57.15)
 		)
 		(stroke
 			(width 0)
@@ -4278,7 +4268,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 129.54) (xy 182.88 134.62)
+			(xy 184.15 129.54) (xy 184.15 134.62)
 		)
 		(stroke
 			(width 0)
@@ -4288,7 +4278,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 69.85) (xy 102.87 76.2)
+			(xy 59.69 69.85) (xy 59.69 76.2)
 		)
 		(stroke
 			(width 0)
@@ -4298,17 +4288,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 134.62) (xy 175.26 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9cb557e1-3bfa-469c-b933-11e4fe781d56")
-	)
-	(wire
-		(pts
-			(xy 182.88 57.15) (xy 195.58 57.15)
+			(xy 182.88 57.15) (xy 194.31 57.15)
 		)
 		(stroke
 			(width 0)
@@ -4318,17 +4298,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 129.54) (xy 140.97 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a06a0b77-57e5-4b34-ad71-7f755c96ff5d")
-	)
-	(wire
-		(pts
-			(xy 140.97 140.97) (xy 140.97 146.05)
+			(xy 133.35 140.97) (xy 133.35 146.05)
 		)
 		(stroke
 			(width 0)
@@ -4338,7 +4308,27 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 57.15) (xy 234.95 59.69)
+			(xy 175.26 134.62) (xy 184.15 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2388147-c23b-43da-8382-caf24b9508b5")
+	)
+	(wire
+		(pts
+			(xy 250.19 67.31) (xy 250.19 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5a4c722-7a7e-4b5c-8772-e6f0ec09016f")
+	)
+	(wire
+		(pts
+			(xy 267.97 57.15) (xy 267.97 59.69)
 		)
 		(stroke
 			(width 0)
@@ -4358,7 +4348,17 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 129.54) (xy 234.95 132.08)
+			(xy 250.19 140.97) (xy 250.19 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad141aa0-7bca-41ed-9fae-2fea37b5b522")
+	)
+	(wire
+		(pts
+			(xy 267.97 129.54) (xy 267.97 132.08)
 		)
 		(stroke
 			(width 0)
@@ -4368,23 +4368,13 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 204.47) (xy 234.95 204.47)
+			(xy 250.19 204.47) (xy 254 204.47)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ae880e1d-4d96-4d11-af8d-8b91082b9774")
-	)
-	(wire
-		(pts
-			(xy 234.95 129.54) (xy 227.33 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ae976c8b-d3a9-4951-9d99-a6c9cb40bfd0")
 	)
 	(wire
 		(pts
@@ -4408,7 +4398,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 129.54) (xy 195.58 129.54)
+			(xy 184.15 129.54) (xy 195.58 129.54)
 		)
 		(stroke
 			(width 0)
@@ -4418,17 +4408,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 57.15) (xy 140.97 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b47be6b2-5340-48d6-8d1f-236221517974")
-	)
-	(wire
-		(pts
-			(xy 133.35 140.97) (xy 133.35 146.05)
+			(xy 114.3 140.97) (xy 114.3 146.05)
 		)
 		(stroke
 			(width 0)
@@ -4438,7 +4418,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 57.15) (xy 88.9 57.15)
+			(xy 46.99 57.15) (xy 49.53 57.15)
 		)
 		(stroke
 			(width 0)
@@ -4458,7 +4438,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 62.23) (xy 110.49 57.15)
+			(xy 67.31 62.23) (xy 67.31 57.15)
 		)
 		(stroke
 			(width 0)
@@ -4468,7 +4448,17 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 62.23) (xy 194.31 62.23)
+			(xy 257.81 204.47) (xy 254 204.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb4df8dc-bd09-4b07-b376-03bf01fdfffe")
+	)
+	(wire
+		(pts
+			(xy 194.31 62.23) (xy 198.12 62.23)
 		)
 		(stroke
 			(width 0)
@@ -4478,7 +4468,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 69.85) (xy 125.73 76.2)
+			(xy 99.06 69.85) (xy 99.06 76.2)
 		)
 		(stroke
 			(width 0)
@@ -4498,7 +4488,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 140.97) (xy 219.71 139.7)
+			(xy 234.95 140.97) (xy 234.95 139.7)
 		)
 		(stroke
 			(width 0)
@@ -4508,17 +4498,17 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 57.15) (xy 149.86 57.15)
+			(xy 186.69 62.23) (xy 182.88 62.23)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d37e6b1e-b204-46ab-adde-b52b7564e7ad")
+		(uuid "d2a76cc2-1b21-4b22-9d67-0ee05fe7a1d0")
 	)
 	(wire
 		(pts
-			(xy 205.74 129.54) (xy 205.74 132.08)
+			(xy 210.82 129.54) (xy 210.82 132.08)
 		)
 		(stroke
 			(width 0)
@@ -4528,33 +4518,23 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 146.05) (xy 140.97 146.05)
+			(xy 177.8 139.7) (xy 175.26 139.7)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d6dedba7-0ea0-4f4e-bac1-da903d05850c")
+		(uuid "e47d9a5b-d721-40b3-b7db-9c28d5d06230")
 	)
 	(wire
 		(pts
-			(xy 140.97 146.05) (xy 160.02 146.05)
+			(xy 267.97 68.58) (xy 267.97 67.31)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "daa82c8e-2dd0-4ce5-8e38-cdd6f523737c")
-	)
-	(wire
-		(pts
-			(xy 133.35 53.34) (xy 133.35 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dc4dde33-e284-4b49-aaeb-256fb137a2aa")
+		(uuid "e7ddfdd1-6209-4355-8541-78d87d5d723b")
 	)
 	(wire
 		(pts
@@ -4578,7 +4558,17 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 69.85) (xy 140.97 76.2)
+			(xy 116.84 76.2) (xy 160.02 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f909d1e5-679c-439a-838a-42f2dba23cf7")
+	)
+	(wire
+		(pts
+			(xy 135.89 69.85) (xy 135.89 76.2)
 		)
 		(stroke
 			(width 0)
@@ -4588,23 +4578,13 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 142.24) (xy 205.74 142.24)
+			(xy 177.8 142.24) (xy 210.82 142.24)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "fe0163cb-8d2e-49e9-8c5a-3c3e6bbcb190")
-	)
-	(label "unconnected-(J8-SHIELD-PadSH)_1"
-		(at 166.37 242.57 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "7cbac5a2-57ef-4f78-bed6-85b32a4201bd")
 	)
 	(global_label "USB_D+"
 		(shape input)
@@ -4656,7 +4636,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 223.52 212.09 0)
+		(at 242.57 212.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4666,7 +4646,7 @@
 		(dnp no)
 		(uuid "0504be1f-ea7c-40f3-b84f-72631c2f9f1f")
 		(property "Reference" "#PWR062"
-			(at 223.52 218.44 0)
+			(at 242.57 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4677,7 +4657,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 223.52 215.9 0)
+			(at 242.57 215.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4687,7 +4667,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 223.52 212.09 0)
+			(at 242.57 212.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4698,7 +4678,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 223.52 212.09 0)
+			(at 242.57 212.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4709,7 +4689,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 223.52 212.09 0)
+			(at 242.57 212.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4733,7 +4713,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 219.71 63.5 0)
+		(at 234.95 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4743,7 +4723,7 @@
 		(dnp no)
 		(uuid "079c70b5-6aed-495f-9bf8-3cda3a18e5a5")
 		(property "Reference" "C40"
-			(at 224.282 60.96 0)
+			(at 239.522 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4754,18 +4734,18 @@
 			)
 		)
 		(property "Value" "100uF 10V ±10%"
-			(at 220.472 65.642 0)
+			(at 229.87 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.8 0.8)
+					(size 1 1)
 				)
 				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B"
-			(at 217.932 63.5 90)
+			(at 233.172 63.5 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4776,7 +4756,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2111161030_Kyocera-AVX-TAJB107K006RNJ_C16133.pdf"
-			(at 219.71 63.5 0)
+			(at 234.95 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4787,7 +4767,7 @@
 			)
 		)
 		(property "Description" "-55℃~+125℃ 1.4Ω@100kHz 100uF 10V ±10% CASE-B-3528-19(mm) Tantalum Capacitors ROHS"
-			(at 219.71 63.5 0)
+			(at 234.95 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4798,7 +4778,7 @@
 			)
 		)
 		(property "Manufacturer" "Hunan Xiangyee in S&T"
-			(at 219.71 63.5 0)
+			(at 234.95 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4809,7 +4789,7 @@
 			)
 		)
 		(property "Tolerance" "±10%"
-			(at 219.71 63.5 0)
+			(at 234.95 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4820,7 +4800,7 @@
 			)
 		)
 		(property "MFR Part No" "TAJB107K006RNJ/CA45-B010K107T"
-			(at 219.71 63.5 0)
+			(at 234.95 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4831,7 +4811,7 @@
 			)
 		)
 		(property "JLCPCB" "C16133/C122644"
-			(at 219.71 63.5 0)
+			(at 234.95 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4842,7 +4822,7 @@
 			)
 		)
 		(property "JLC Class" "Basic/Extended"
-			(at 219.71 63.5 0)
+			(at 234.95 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4853,7 +4833,7 @@
 			)
 		)
 		(property "JLCPCB Rotation Offset" "180"
-			(at 219.71 63.5 0)
+			(at 234.95 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4864,7 +4844,7 @@
 			)
 		)
 		(property "Digikey" "Kyocera, TAJB107K010RNJ"
-			(at 219.71 63.5 0)
+			(at 234.95 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4875,7 +4855,7 @@
 			)
 		)
 		(property "Note" " 100 µF, 6,3 V or 10V, Tantal, Case B / 3528 (6,3V is cheaper)"
-			(at 219.71 63.5 0)
+			(at 234.95 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4902,7 +4882,7 @@
 	)
 	(symbol
 		(lib_id "Device:L")
-		(at 199.39 57.15 90)
+		(at 198.12 57.15 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4913,7 +4893,7 @@
 		(fields_autoplaced yes)
 		(uuid "07b06912-fffe-4c72-a427-8c8334fe4f5b")
 		(property "Reference" "L3"
-			(at 199.39 52.07 90)
+			(at 198.12 52.07 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4923,7 +4903,7 @@
 			)
 		)
 		(property "Value" "15uH"
-			(at 199.39 54.61 90)
+			(at 198.12 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4933,7 +4913,7 @@
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_Vishay_IHLP-2525"
-			(at 199.39 57.15 0)
+			(at 198.12 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4944,7 +4924,7 @@
 			)
 		)
 		(property "Datasheet" "https://file.elecfans.com/web2/M00/4B/65/poYBAGKr7H6Ae_duADZ1M6_yPl8639.pdf"
-			(at 199.39 57.15 0)
+			(at 198.12 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4955,7 +4935,7 @@
 			)
 		)
 		(property "Description" "115mΩ 15uH 3.1A 4.5A Molded Inductor ±20% SMD,7.3x6.6mm Molding Power Inductors ROHS"
-			(at 199.39 57.15 0)
+			(at 198.12 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4966,7 +4946,7 @@
 			)
 		)
 		(property "Manufacturer" "SXN(Shun Xiang Nuo Elec)"
-			(at 199.39 57.15 0)
+			(at 198.12 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4977,7 +4957,7 @@
 			)
 		)
 		(property "MFR Part No" "SMMS0630-150M"
-			(at 199.39 57.15 0)
+			(at 198.12 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4988,7 +4968,7 @@
 			)
 		)
 		(property "JLCPCB" "C128693"
-			(at 199.39 57.15 90)
+			(at 198.12 57.15 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4999,7 +4979,7 @@
 			)
 		)
 		(property "JLC Class" "Extended"
-			(at 199.39 57.15 0)
+			(at 198.12 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5010,7 +4990,7 @@
 			)
 		)
 		(property "Digikey" "118-SRP6030WA-150MCT-ND"
-			(at 199.39 57.15 90)
+			(at 198.12 57.15 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5037,7 +5017,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Schottky")
-		(at 92.71 57.15 180)
+		(at 53.34 57.15 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5047,7 +5027,7 @@
 		(dnp no)
 		(uuid "07d0c496-68e8-4aa5-a932-f88abdd1184a")
 		(property "Reference" "D1"
-			(at 92.456 51.562 0)
+			(at 53.086 51.562 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5057,7 +5037,7 @@
 			)
 		)
 		(property "Value" "SS54"
-			(at 92.71 53.848 0)
+			(at 53.34 53.848 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5067,7 +5047,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 92.71 57.15 0)
+			(at 53.34 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5078,7 +5058,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 92.71 57.15 0)
+			(at 53.34 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5089,7 +5069,7 @@
 			)
 		)
 		(property "Description" "-55℃~+125℃ 1mA@40V 40V 550mV@5A 5A Independent SMA(DO-214AC) Schottky Diodes ROHS"
-			(at 92.71 57.15 0)
+			(at 53.34 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5100,7 +5080,7 @@
 			)
 		)
 		(property "Manufacturer" "MDD(Microdiode Semiconductor)"
-			(at 92.71 57.15 0)
+			(at 53.34 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5111,7 +5091,7 @@
 			)
 		)
 		(property "MFR Part No" "SS54"
-			(at 92.71 57.15 0)
+			(at 53.34 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5122,7 +5102,7 @@
 			)
 		)
 		(property "JLCPCB" "C22452"
-			(at 92.71 57.15 0)
+			(at 53.34 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5133,7 +5113,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at 92.71 57.15 0)
+			(at 53.34 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5144,7 +5124,7 @@
 			)
 		)
 		(property "JLCPCB Rotation Offset" "180"
-			(at 92.71 57.15 0)
+			(at 53.34 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5155,7 +5135,7 @@
 			)
 		)
 		(property "Digikey" "Shenzhen Slkormicro Semicon Co., Ltd., SS54"
-			(at 92.71 57.15 0)
+			(at 53.34 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5182,7 +5162,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 74.93 60.96 0)
+		(at 35.56 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5192,7 +5172,7 @@
 		(dnp no)
 		(uuid "0e8029b3-9794-454d-a2db-22844c60bb8a")
 		(property "Reference" "#PWR046"
-			(at 74.93 67.31 0)
+			(at 35.56 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5203,7 +5183,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 74.93 64.77 0)
+			(at 35.56 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5213,7 +5193,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 74.93 60.96 0)
+			(at 35.56 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5224,7 +5204,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.93 60.96 0)
+			(at 35.56 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5235,7 +5215,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 74.93 60.96 0)
+			(at 35.56 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5259,7 +5239,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 205.74 160.02 0)
+		(at 210.82 160.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5269,7 +5249,7 @@
 		(dnp no)
 		(uuid "1251850d-d826-490d-a344-dfc1d94cdd9b")
 		(property "Reference" "#PWR056"
-			(at 205.74 166.37 0)
+			(at 210.82 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5280,7 +5260,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 205.74 163.83 0)
+			(at 210.82 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5290,7 +5270,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 205.74 160.02 0)
+			(at 210.82 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5301,7 +5281,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 160.02 0)
+			(at 210.82 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5312,7 +5292,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 205.74 160.02 0)
+			(at 210.82 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5336,7 +5316,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Schottky")
-		(at 186.69 62.23 0)
+		(at 190.5 62.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5346,7 +5326,7 @@
 		(dnp no)
 		(uuid "126176c2-8b69-48d3-a301-7b8a4128f8e9")
 		(property "Reference" "D3"
-			(at 186.69 65.278 0)
+			(at 190.5 65.278 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5356,7 +5336,7 @@
 			)
 		)
 		(property "Value" "SS54"
-			(at 186.436 67.31 0)
+			(at 190.246 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5366,7 +5346,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 186.69 62.23 0)
+			(at 190.5 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5377,7 +5357,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.69 62.23 0)
+			(at 190.5 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5388,7 +5368,7 @@
 			)
 		)
 		(property "Description" "-55℃~+125℃ 1mA@40V 40V 550mV@5A 5A Independent SMA(DO-214AC) Schottky Diodes ROHS"
-			(at 186.69 62.23 0)
+			(at 190.5 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5399,7 +5379,7 @@
 			)
 		)
 		(property "Manufacturer" "MDD(Microdiode Semiconductor)"
-			(at 186.69 62.23 0)
+			(at 190.5 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5410,7 +5390,7 @@
 			)
 		)
 		(property "MFR Part No" "SS54"
-			(at 186.69 62.23 0)
+			(at 190.5 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5421,7 +5401,7 @@
 			)
 		)
 		(property "JLCPCB" "C22452"
-			(at 186.69 62.23 0)
+			(at 190.5 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5432,7 +5412,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at 186.69 62.23 0)
+			(at 190.5 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5443,7 +5423,7 @@
 			)
 		)
 		(property "JLCPCB Rotation Offset" "180"
-			(at 186.69 62.23 0)
+			(at 190.5 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5454,7 +5434,7 @@
 			)
 		)
 		(property "Digikey" "Shenzhen Slkormicro Semicon Co., Ltd., SS54"
-			(at 186.69 62.23 0)
+			(at 190.5 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5559,7 +5539,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Zener")
-		(at 102.87 66.04 270)
+		(at 59.69 66.04 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5569,7 +5549,7 @@
 		(dnp no)
 		(uuid "23c49908-79be-40eb-9d4c-2c7de65330f9")
 		(property "Reference" "D2"
-			(at 101.854 69.088 90)
+			(at 58.674 69.088 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5580,7 +5560,7 @@
 			)
 		)
 		(property "Value" "SMBJ24A"
-			(at 101.854 71.628 90)
+			(at 58.674 71.628 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5591,7 +5571,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMB"
-			(at 102.87 66.04 0)
+			(at 59.69 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5602,7 +5582,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 102.87 66.04 0)
+			(at 59.69 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5613,7 +5593,7 @@
 			)
 		)
 		(property "Description" "-65℃~+150℃ 15.5A@10/1000us 1uA 24V 29.5V 38.9V 600W@10/1000us TVS Unidirectional DO-214AA(SMB) ESD and Surge Protection (TVS/ESD) ROHS"
-			(at 102.87 66.04 0)
+			(at 59.69 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5624,7 +5604,7 @@
 			)
 		)
 		(property "Manufacturer" "MDD(Microdiode Semiconductor)"
-			(at 102.87 66.04 0)
+			(at 59.69 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5635,7 +5615,7 @@
 			)
 		)
 		(property "MFR Part No" "SMBJ24A"
-			(at 102.87 66.04 0)
+			(at 59.69 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5646,7 +5626,7 @@
 			)
 		)
 		(property "JLCPCB" "C123819"
-			(at 102.87 66.04 0)
+			(at 59.69 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5657,7 +5637,7 @@
 			)
 		)
 		(property "JLC Class" "Extended"
-			(at 165.1 -181.61 0)
+			(at 121.92 -181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5668,7 +5648,7 @@
 			)
 		)
 		(property "JLCPCB Rotation Offset" "180"
-			(at 102.87 66.04 90)
+			(at 59.69 66.04 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5679,7 +5659,7 @@
 			)
 		)
 		(property "Digikey" "Bourns, SMBJ24A"
-			(at 102.87 66.04 90)
+			(at 59.69 66.04 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5706,7 +5686,7 @@
 	)
 	(symbol
 		(lib_id "power:+24V")
-		(at 133.35 53.34 0)
+		(at 99.06 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5717,7 +5697,7 @@
 		(fields_autoplaced yes)
 		(uuid "259b6d9e-cd5b-4215-828f-bd4935a31c0b")
 		(property "Reference" "#PWR048"
-			(at 133.35 57.15 0)
+			(at 99.06 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5728,7 +5708,7 @@
 			)
 		)
 		(property "Value" "+24V"
-			(at 133.35 48.26 0)
+			(at 99.06 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5738,7 +5718,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 133.35 53.34 0)
+			(at 99.06 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5749,7 +5729,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 53.34 0)
+			(at 99.06 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5760,7 +5740,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+24V\""
-			(at 133.35 53.34 0)
+			(at 99.06 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5929,7 +5909,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 234.95 135.89 0)
+		(at 267.97 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5939,7 +5919,7 @@
 		(dnp no)
 		(uuid "263e797c-579e-4c1e-b319-58517852e239")
 		(property "Reference" "C45"
-			(at 235.204 138.176 0)
+			(at 268.732 133.858 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5950,18 +5930,18 @@
 			)
 		)
 		(property "Value" "10uF 25V X5R ±10%"
-			(at 235.204 139.954 0)
+			(at 263.906 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 235.9152 139.7 0)
+			(at 268.9352 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5972,7 +5952,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 234.95 135.89 0)
+			(at 267.97 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5983,7 +5963,7 @@
 			)
 		)
 		(property "Description" "10uF 25V X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 234.95 135.89 0)
+			(at 267.97 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5994,7 +5974,7 @@
 			)
 		)
 		(property "JLCPCB" "C15850"
-			(at 234.95 135.89 0)
+			(at 267.97 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6005,7 +5985,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at -158.75 76.2 0)
+			(at -125.73 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6016,7 +5996,7 @@
 			)
 		)
 		(property "MFR Part No" "CL21A106KAYNNNE"
-			(at 234.95 135.89 0)
+			(at 267.97 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6027,7 +6007,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
-			(at 234.95 135.89 0)
+			(at 267.97 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6038,7 +6018,7 @@
 			)
 		)
 		(property "Note" "CAP CER 10UF 50V X5R 0805"
-			(at 234.95 135.89 0)
+			(at 267.97 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6049,7 +6029,7 @@
 			)
 		)
 		(property "Digikey" "Murata GRM21BZ71C106KE15L (10 µF, X7R, 16 V, 0805)"
-			(at 234.95 135.89 0)
+			(at 267.97 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6076,7 +6056,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 219.71 140.97 0)
+		(at 234.95 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6086,7 +6066,7 @@
 		(dnp no)
 		(uuid "2645803a-2812-449f-934b-51fcb2f10bb4")
 		(property "Reference" "#PWR061"
-			(at 219.71 147.32 0)
+			(at 234.95 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6097,7 +6077,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 219.71 144.78 0)
+			(at 234.95 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6107,7 +6087,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 219.71 140.97 0)
+			(at 234.95 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6118,7 +6098,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 219.71 140.97 0)
+			(at 234.95 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6129,7 +6109,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 219.71 140.97 0)
+			(at 234.95 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6153,7 +6133,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 227.33 139.7 0)
+		(at 250.19 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6163,7 +6143,7 @@
 		(dnp no)
 		(uuid "27a3727e-09bf-45fd-b330-65dcbeeefa9f")
 		(property "Reference" "#PWR064"
-			(at 227.33 146.05 0)
+			(at 250.19 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6174,7 +6154,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 227.33 143.51 0)
+			(at 250.19 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6184,7 +6164,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 227.33 139.7 0)
+			(at 250.19 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6195,7 +6175,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 227.33 139.7 0)
+			(at 250.19 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6206,7 +6186,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 227.33 139.7 0)
+			(at 250.19 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6230,7 +6210,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 219.71 68.58 0)
+		(at 234.95 68.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6240,7 +6220,7 @@
 		(dnp no)
 		(uuid "2febaf74-9821-4148-a39e-e1b633d5ce14")
 		(property "Reference" "#PWR060"
-			(at 219.71 74.93 0)
+			(at 234.95 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6251,7 +6231,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 219.71 72.39 0)
+			(at 234.95 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6261,7 +6241,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 219.71 68.58 0)
+			(at 234.95 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6272,7 +6252,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 219.71 68.58 0)
+			(at 234.95 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6283,7 +6263,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 219.71 68.58 0)
+			(at 234.95 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6307,7 +6287,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 227.33 67.31 0)
+		(at 250.19 68.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6317,7 +6297,7 @@
 		(dnp no)
 		(uuid "3547b6a2-6897-4278-801c-43f652c4a862")
 		(property "Reference" "#PWR063"
-			(at 227.33 73.66 0)
+			(at 250.19 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6328,7 +6308,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 227.33 71.12 0)
+			(at 250.19 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6338,7 +6318,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 227.33 67.31 0)
+			(at 250.19 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6349,7 +6329,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 227.33 67.31 0)
+			(at 250.19 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6360,7 +6340,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 227.33 67.31 0)
+			(at 250.19 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6384,7 +6364,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 205.74 156.21 0)
+		(at 210.82 156.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6394,7 +6374,7 @@
 		(dnp no)
 		(uuid "37207840-b91e-4dcc-8368-50aa234b4180")
 		(property "Reference" "R20"
-			(at 203.962 157.3784 0)
+			(at 209.042 157.3784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6405,7 +6385,7 @@
 			)
 		)
 		(property "Value" "300R"
-			(at 203.962 155.067 0)
+			(at 209.042 155.067 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6416,7 +6396,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 205.74 167.64 0)
+			(at 210.82 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6427,7 +6407,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 156.21 0)
+			(at 210.82 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6438,7 +6418,7 @@
 			)
 		)
 		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 300Ω 0603 Chip Resistor - Surface Mount ROHS"
-			(at 205.74 156.21 0)
+			(at 210.82 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6449,7 +6429,7 @@
 			)
 		)
 		(property "Note" "0603, needs to be precise!"
-			(at 205.74 156.21 0)
+			(at 210.82 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6460,7 +6440,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 205.74 156.21 0)
+			(at 210.82 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6471,7 +6451,7 @@
 			)
 		)
 		(property "MFR Part No" "0603WAF3000T5E"
-			(at 205.74 156.21 0)
+			(at 210.82 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6482,7 +6462,7 @@
 			)
 		)
 		(property "JLCPCB" "C23025"
-			(at 205.74 156.21 0)
+			(at 210.82 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6493,7 +6473,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at -158.75 76.2 0)
+			(at -153.67 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6504,7 +6484,7 @@
 			)
 		)
 		(property "Digikey" "Vishay Dale, CRCW0603300RFKEA"
-			(at 205.74 156.21 0)
+			(at 210.82 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6531,7 +6511,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 133.35 66.04 0)
+		(at 116.84 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6541,7 +6521,7 @@
 		(dnp no)
 		(uuid "38a8b09f-e68a-4abf-ac83-983d936a0cc9")
 		(property "Reference" "C31"
-			(at 133.604 68.326 0)
+			(at 117.348 63.754 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6552,18 +6532,18 @@
 			)
 		)
 		(property "Value" "10uF 50V X5R ±10%"
-			(at 133.604 70.104 0)
+			(at 112.776 68.834 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 134.3152 69.85 0)
+			(at 117.8052 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6574,7 +6554,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 66.04 0)
+			(at 116.84 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6585,7 +6565,7 @@
 			)
 		)
 		(property "Description" "10uF 50V X5R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 133.35 66.04 0)
+			(at 116.84 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6596,7 +6576,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 133.35 66.04 0)
+			(at 116.84 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6607,7 +6587,7 @@
 			)
 		)
 		(property "Note" "Basic Part at JLCPCB, 3 used instead of 2 due to smaller footprint"
-			(at 133.35 66.04 0)
+			(at 116.84 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6618,7 +6598,7 @@
 			)
 		)
 		(property "MFR Part No" "CL31A106KBHNNNE"
-			(at 133.35 66.04 0)
+			(at 116.84 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6629,7 +6609,7 @@
 			)
 		)
 		(property "JLCPCB" "C13585"
-			(at 133.35 66.04 0)
+			(at 116.84 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6640,7 +6620,7 @@
 			)
 		)
 		(property "Digikey" "Murata, GRT31CR61H106KE01K"
-			(at 133.35 66.04 0)
+			(at 116.84 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6651,7 +6631,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at 133.35 66.04 0)
+			(at 116.84 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6755,7 +6735,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x02")
-		(at 66.04 59.69 180)
+		(at 27.94 59.69 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6766,7 +6746,7 @@
 		(fields_autoplaced yes)
 		(uuid "3d326609-e32d-4dce-a1ab-380f053740df")
 		(property "Reference" "J9"
-			(at 66.04 50.8 0)
+			(at 27.94 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6776,7 +6756,7 @@
 			)
 		)
 		(property "Value" "PWR_IN"
-			(at 66.04 53.34 0)
+			(at 27.94 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6786,7 +6766,7 @@
 			)
 		)
 		(property "Footprint" "TerminalBlock_4Ucon:TerminalBlock_4Ucon_1x02_P3.50mm_Horizontal"
-			(at 66.04 59.69 0)
+			(at 27.94 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6797,7 +6777,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.04 59.69 0)
+			(at 27.94 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6808,7 +6788,7 @@
 			)
 		)
 		(property "Description" "TERM BLK 2POS SIDE ENT 3.5MM PCB"
-			(at 66.04 59.69 0)
+			(at 27.94 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6819,7 +6799,7 @@
 			)
 		)
 		(property "Note" "supports 1.5mm2 input wire"
-			(at 66.04 59.69 0)
+			(at 27.94 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6830,7 +6810,7 @@
 			)
 		)
 		(property "Manufacturer" "Phoenix Contact"
-			(at 66.04 59.69 0)
+			(at 27.94 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6841,7 +6821,7 @@
 			)
 		)
 		(property "MFR Part No" "1984617"
-			(at 66.04 59.69 0)
+			(at 27.94 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6852,7 +6832,7 @@
 			)
 		)
 		(property "JLCPCB" "C3819527"
-			(at 66.04 59.69 0)
+			(at 27.94 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6863,7 +6843,7 @@
 			)
 		)
 		(property "JLC Class" "Extended"
-			(at 66.04 59.69 0)
+			(at 27.94 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6874,7 +6854,7 @@
 			)
 		)
 		(property "Digikey" ""
-			(at 66.04 59.69 0)
+			(at 27.94 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6901,7 +6881,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 205.74 135.89 0)
+		(at 210.82 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6911,7 +6891,7 @@
 		(dnp no)
 		(uuid "428551f9-0823-4fde-af77-b1765f2d2e16")
 		(property "Reference" "R18"
-			(at 203.962 137.0584 0)
+			(at 209.042 137.0584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6922,7 +6902,7 @@
 			)
 		)
 		(property "Value" "10K"
-			(at 203.962 134.747 0)
+			(at 209.042 134.747 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6933,7 +6913,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 205.74 147.32 0)
+			(at 210.82 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6944,7 +6924,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 135.89 0)
+			(at 210.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6955,7 +6935,7 @@
 			)
 		)
 		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS"
-			(at 205.74 135.89 0)
+			(at 210.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6966,7 +6946,7 @@
 			)
 		)
 		(property "Note" "0603, needs to be precise!"
-			(at 205.74 135.89 0)
+			(at 210.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6977,7 +6957,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 205.74 135.89 0)
+			(at 210.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6988,7 +6968,7 @@
 			)
 		)
 		(property "MFR Part No" "0603WAF1002T5E"
-			(at 205.74 135.89 0)
+			(at 210.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6999,7 +6979,7 @@
 			)
 		)
 		(property "JLCPCB" "C25804"
-			(at 205.74 135.89 0)
+			(at 210.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7010,7 +6990,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at -158.75 76.2 0)
+			(at -153.67 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7021,7 +7001,7 @@
 			)
 		)
 		(property "Digikey" "Vishay Dale, CRCW060310K0FKEA"
-			(at 205.74 135.89 0)
+			(at 210.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7056,9 +7036,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "46a956fe-69f9-4318-a442-fef405db739d")
 		(property "Reference" "C35"
-			(at 175.26 58.674 90)
+			(at 179.07 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7068,12 +7049,12 @@
 			)
 		)
 		(property "Value" "10nF 50V X7R ±5%"
-			(at 179.07 61.2394 90)
+			(at 179.07 52.07 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 			)
 		)
@@ -7193,7 +7174,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 205.74 76.2 0)
+		(at 209.55 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7203,7 +7184,7 @@
 		(dnp no)
 		(uuid "4862f577-bf44-4ce4-a09e-0b5c2773cc10")
 		(property "Reference" "R16"
-			(at 203.962 77.3684 0)
+			(at 207.772 77.3684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7214,7 +7195,7 @@
 			)
 		)
 		(property "Value" "5K6"
-			(at 203.962 75.057 0)
+			(at 207.772 75.057 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7225,7 +7206,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 205.74 87.63 0)
+			(at 209.55 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7236,7 +7217,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 76.2 0)
+			(at 209.55 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7247,7 +7228,7 @@
 			)
 		)
 		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 5.6kΩ 0603 Chip Resistor - Surface Mount ROHS"
-			(at 205.74 76.2 0)
+			(at 209.55 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7258,7 +7239,7 @@
 			)
 		)
 		(property "Note" "0603, needs to be precise!"
-			(at 205.74 76.2 0)
+			(at 209.55 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7269,7 +7250,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 205.74 76.2 0)
+			(at 209.55 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7280,7 +7261,7 @@
 			)
 		)
 		(property "MFR Part No" "0603WAF5601T5E"
-			(at 205.74 76.2 0)
+			(at 209.55 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7291,7 +7272,7 @@
 			)
 		)
 		(property "JLCPCB" "C23189"
-			(at 205.74 76.2 0)
+			(at 209.55 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7302,7 +7283,7 @@
 			)
 		)
 		(property "Digikey" "Vishay Dale, CRCW06035K60FKEAC"
-			(at 205.74 76.2 0)
+			(at 209.55 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7313,7 +7294,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at 205.74 76.2 0)
+			(at 209.55 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7340,7 +7321,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 140.97 137.16 180)
+		(at 133.35 137.16 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7350,7 +7331,7 @@
 		(dnp no)
 		(uuid "4906c702-f271-4517-ac57-55eef92db2ca")
 		(property "Reference" "C34"
-			(at 141.224 139.192 0)
+			(at 134.112 134.874 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7361,18 +7342,18 @@
 			)
 		)
 		(property "Value" "100nF 50V X7R ±10%"
-			(at 141.224 141.224 0)
+			(at 128.27 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 140.0048 133.35 0)
+			(at 132.3848 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7383,7 +7364,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 140.97 137.16 0)
+			(at 133.35 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7394,7 +7375,7 @@
 			)
 		)
 		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 140.97 137.16 0)
+			(at 133.35 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7405,7 +7386,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 140.97 137.16 0)
+			(at 133.35 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7416,7 +7397,7 @@
 			)
 		)
 		(property "MFR Part No" "CC0603KRX7R9BB104"
-			(at 140.97 137.16 0)
+			(at 133.35 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7427,7 +7408,7 @@
 			)
 		)
 		(property "JLCPCB" "C14663"
-			(at 140.97 137.16 0)
+			(at 133.35 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7438,7 +7419,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at -158.75 77.47 0)
+			(at -166.37 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7449,7 +7430,7 @@
 			)
 		)
 		(property "Digikey" "Yageo, CC0603KRX7R9BB104"
-			(at 140.97 137.16 0)
+			(at 133.35 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7460,7 +7441,7 @@
 			)
 		)
 		(property "Note" "CAP CER 0.1UF 50V X7R 0603"
-			(at 140.97 137.16 0)
+			(at 133.35 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7645,7 +7626,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 125.73 137.16 0)
+		(at 95.25 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7655,7 +7636,7 @@
 		(dnp no)
 		(uuid "52a07031-d217-40d5-9ac3-1d29f3cc20cf")
 		(property "Reference" "C30"
-			(at 125.984 139.446 0)
+			(at 96.266 134.874 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7666,18 +7647,18 @@
 			)
 		)
 		(property "Value" "10uF 50V X5R ±10%"
-			(at 125.984 141.224 0)
+			(at 91.186 139.954 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 126.6952 140.97 0)
+			(at 96.2152 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7688,7 +7669,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 137.16 0)
+			(at 95.25 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7699,7 +7680,7 @@
 			)
 		)
 		(property "Description" "10uF 50V X5R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 125.73 137.16 0)
+			(at 95.25 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7710,7 +7691,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 125.73 137.16 0)
+			(at 95.25 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7721,7 +7702,7 @@
 			)
 		)
 		(property "Note" "Basic Part at JLCPCB, 3 used instead of 2 due to smaller footprint"
-			(at 125.73 137.16 0)
+			(at 95.25 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7732,7 +7713,7 @@
 			)
 		)
 		(property "MFR Part No" "CL31A106KBHNNNE"
-			(at 125.73 137.16 0)
+			(at 95.25 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7743,7 +7724,7 @@
 			)
 		)
 		(property "JLCPCB" "C13585"
-			(at 125.73 137.16 0)
+			(at 95.25 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7754,7 +7735,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at -151.13 77.47 0)
+			(at -181.61 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7765,7 +7746,7 @@
 			)
 		)
 		(property "Digikey" "Murata, GRT31CR61H106KE01K"
-			(at 125.73 137.16 0)
+			(at 95.25 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7792,7 +7773,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 227.33 135.89 180)
+		(at 250.19 135.89 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7802,7 +7783,7 @@
 		(dnp no)
 		(uuid "55bee0e4-ccbd-468b-a2c7-955b9b97602b")
 		(property "Reference" "C43"
-			(at 227.584 137.922 0)
+			(at 251.206 133.604 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7813,18 +7794,18 @@
 			)
 		)
 		(property "Value" "100nF 50V X7R ±10%"
-			(at 227.584 139.954 0)
+			(at 245.11 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 226.3648 132.08 0)
+			(at 249.2248 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7835,7 +7816,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 227.33 135.89 0)
+			(at 250.19 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7846,7 +7827,7 @@
 			)
 		)
 		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 227.33 135.89 0)
+			(at 250.19 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7857,7 +7838,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 227.33 135.89 0)
+			(at 250.19 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7868,7 +7849,7 @@
 			)
 		)
 		(property "MFR Part No" "CC0603KRX7R9BB104"
-			(at 227.33 135.89 0)
+			(at 250.19 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7879,7 +7860,7 @@
 			)
 		)
 		(property "JLCPCB" "C14663"
-			(at 227.33 135.89 0)
+			(at 250.19 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7890,7 +7871,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at -158.75 76.2 0)
+			(at -135.89 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7901,7 +7882,7 @@
 			)
 		)
 		(property "Digikey" "Yageo, CC0603KRX7R9BB104"
-			(at 227.33 135.89 0)
+			(at 250.19 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7912,7 +7893,7 @@
 			)
 		)
 		(property "Note" "CAP CER 0.1UF 50V X7R 0603"
-			(at 227.33 135.89 0)
+			(at 250.19 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7939,7 +7920,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 234.95 139.7 0)
+		(at 267.97 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7949,7 +7930,7 @@
 		(dnp no)
 		(uuid "5858c0e9-77ac-4349-aa57-6dca9996a567")
 		(property "Reference" "#PWR066"
-			(at 234.95 146.05 0)
+			(at 267.97 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7960,7 +7941,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 234.95 143.51 0)
+			(at 267.97 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7970,7 +7951,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 234.95 139.7 0)
+			(at 267.97 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7981,7 +7962,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 234.95 139.7 0)
+			(at 267.97 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7992,7 +7973,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 234.95 139.7 0)
+			(at 267.97 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8016,7 +7997,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 212.09 68.58 0)
+		(at 219.71 68.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8026,7 +8007,7 @@
 		(dnp no)
 		(uuid "5889eab5-1a61-4e46-9f21-dbc7716aae30")
 		(property "Reference" "#PWR057"
-			(at 212.09 74.93 0)
+			(at 219.71 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8037,7 +8018,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 212.09 72.39 0)
+			(at 219.71 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8047,7 +8028,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 212.09 68.58 0)
+			(at 219.71 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8058,7 +8039,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 212.09 68.58 0)
+			(at 219.71 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8069,7 +8050,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 212.09 68.58 0)
+			(at 219.71 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8093,7 +8074,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 110.49 66.04 0)
+		(at 67.31 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8103,7 +8084,7 @@
 		(dnp no)
 		(uuid "5f81850d-3f86-41de-822b-99759c2b909e")
 		(property "Reference" "C27"
-			(at 110.998 68.326 0)
+			(at 67.818 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8114,18 +8095,18 @@
 			)
 		)
 		(property "Value" "47uF 63V ±20%"
-			(at 110.998 70.358 0)
+			(at 63.246 68.834 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:CP_Elec_8x10"
-			(at 108.712 66.04 90)
+			(at 65.532 66.04 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8136,7 +8117,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 110.49 66.04 0)
+			(at 67.31 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8147,7 +8128,7 @@
 			)
 		)
 		(property "Description" "47uF 63V ±20% SMD,D8xL10mm Aluminum Electrolytic Capacitors"
-			(at 110.49 66.04 0)
+			(at 67.31 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8158,7 +8139,7 @@
 			)
 		)
 		(property "Manufacturer" "Nichicon"
-			(at 110.49 66.04 0)
+			(at 67.31 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8169,7 +8150,7 @@
 			)
 		)
 		(property "Tolerance" "±20%"
-			(at 110.49 66.04 0)
+			(at 67.31 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8180,7 +8161,7 @@
 			)
 		)
 		(property "MFR Part No" "UCD1J470MNL1GS"
-			(at 110.49 66.04 0)
+			(at 67.31 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8191,7 +8172,7 @@
 			)
 		)
 		(property "JLCPCB" "C445452"
-			(at 110.49 66.04 0)
+			(at 67.31 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8202,7 +8183,7 @@
 			)
 		)
 		(property "JLC Class" "Extended"
-			(at -152.4 3.81 0)
+			(at -195.58 3.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8213,7 +8194,7 @@
 			)
 		)
 		(property "Digikey" "Nichicon, UCD1J470MNL1GS"
-			(at 110.49 66.04 0)
+			(at 67.31 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8224,7 +8205,7 @@
 			)
 		)
 		(property "Note" "Electrolytic Capacitor"
-			(at 110.49 66.04 0)
+			(at 67.31 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8251,7 +8232,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 133.35 81.28 0)
+		(at 99.06 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8261,7 +8242,7 @@
 		(dnp no)
 		(uuid "5fe48089-7254-469f-9bff-a75e0ac4fbd6")
 		(property "Reference" "#PWR049"
-			(at 133.35 87.63 0)
+			(at 99.06 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8272,7 +8253,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 133.35 85.09 0)
+			(at 99.06 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8282,7 +8263,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 133.35 81.28 0)
+			(at 99.06 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8293,7 +8274,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 81.28 0)
+			(at 99.06 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8304,7 +8285,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 133.35 81.28 0)
+			(at 99.06 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8439,7 +8420,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 234.95 212.09 0)
+		(at 254 212.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8449,7 +8430,7 @@
 		(dnp no)
 		(uuid "6bd1b6c0-629a-493b-8663-5b68f5f24589")
 		(property "Reference" "#PWR067"
-			(at 234.95 218.44 0)
+			(at 254 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8460,7 +8441,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 234.95 215.9 0)
+			(at 254 215.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8470,7 +8451,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 234.95 212.09 0)
+			(at 254 212.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8481,7 +8462,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 234.95 212.09 0)
+			(at 254 212.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8492,7 +8473,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 234.95 212.09 0)
+			(at 254 212.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8516,7 +8497,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 212.09 140.97 0)
+		(at 219.71 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8526,7 +8507,7 @@
 		(dnp no)
 		(uuid "6d73e8ea-83a2-49de-92f9-1427521485eb")
 		(property "Reference" "#PWR058"
-			(at 212.09 147.32 0)
+			(at 219.71 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8537,7 +8518,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 212.09 144.78 0)
+			(at 219.71 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8547,7 +8528,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 212.09 140.97 0)
+			(at 219.71 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8558,7 +8539,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 212.09 140.97 0)
+			(at 219.71 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8569,7 +8550,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 212.09 140.97 0)
+			(at 219.71 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8671,7 +8652,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 118.11 66.04 0)
+		(at 81.28 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8681,7 +8662,7 @@
 		(dnp no)
 		(uuid "709c2f61-a4fe-4945-abc5-98756691decf")
 		(property "Reference" "C28"
-			(at 118.364 68.326 0)
+			(at 81.788 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8692,18 +8673,18 @@
 			)
 		)
 		(property "Value" "10uF 50V X5R ±10%"
-			(at 118.364 70.104 0)
+			(at 77.216 68.834 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 119.0752 69.85 0)
+			(at 82.2452 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8714,7 +8695,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 118.11 66.04 0)
+			(at 81.28 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8725,7 +8706,7 @@
 			)
 		)
 		(property "Description" "10uF 50V X5R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 118.11 66.04 0)
+			(at 81.28 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8736,7 +8717,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 118.11 66.04 0)
+			(at 81.28 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8747,7 +8728,7 @@
 			)
 		)
 		(property "Note" "Basic Part at JLCPCB, 3 used instead of 2 due to smaller footprint"
-			(at 118.11 66.04 0)
+			(at 81.28 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8758,7 +8739,7 @@
 			)
 		)
 		(property "MFR Part No" "CL31A106KBHNNNE"
-			(at 118.11 66.04 0)
+			(at 81.28 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8769,7 +8750,7 @@
 			)
 		)
 		(property "JLCPCB" "C13585"
-			(at 118.11 66.04 0)
+			(at 81.28 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8780,7 +8761,7 @@
 			)
 		)
 		(property "Digikey" "Murata, GRT31CR61H106KE01K"
-			(at 118.11 66.04 0)
+			(at 81.28 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8791,7 +8772,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at 118.11 66.04 0)
+			(at 81.28 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9017,7 +8998,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 194.31 135.89 0)
+		(at 199.39 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9027,7 +9008,7 @@
 		(dnp no)
 		(uuid "74297dd5-1705-48c5-a682-a14e42af70ac")
 		(property "Reference" "#PWR053"
-			(at 194.31 142.24 0)
+			(at 199.39 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9038,7 +9019,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 194.31 139.7 0)
+			(at 199.39 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9048,7 +9029,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 194.31 135.89 0)
+			(at 199.39 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9059,7 +9040,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 194.31 135.89 0)
+			(at 199.39 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9070,7 +9051,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 194.31 135.89 0)
+			(at 199.39 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9094,7 +9075,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 140.97 66.04 180)
+		(at 135.89 66.04 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9104,7 +9085,7 @@
 		(dnp no)
 		(uuid "75b8b213-ddaf-4936-8f61-734de8c2b003")
 		(property "Reference" "C33"
-			(at 141.224 68.072 0)
+			(at 136.398 63.754 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9115,18 +9096,18 @@
 			)
 		)
 		(property "Value" "100nF 50V X7R ±10%"
-			(at 141.224 70.104 0)
+			(at 130.81 68.834 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 140.0048 62.23 0)
+			(at 134.9248 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9137,7 +9118,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 140.97 66.04 0)
+			(at 135.89 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9148,7 +9129,7 @@
 			)
 		)
 		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 140.97 66.04 0)
+			(at 135.89 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9159,7 +9140,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 140.97 66.04 0)
+			(at 135.89 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9170,7 +9151,7 @@
 			)
 		)
 		(property "MFR Part No" "CC0603KRX7R9BB104"
-			(at 140.97 66.04 0)
+			(at 135.89 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9181,7 +9162,7 @@
 			)
 		)
 		(property "JLCPCB" "C14663"
-			(at 140.97 66.04 0)
+			(at 135.89 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9192,7 +9173,7 @@
 			)
 		)
 		(property "Digikey" "Yageo, CC0603KRX7R9BB104"
-			(at 140.97 66.04 0)
+			(at 135.89 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9203,7 +9184,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at 140.97 66.04 0)
+			(at 135.89 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9214,7 +9195,7 @@
 			)
 		)
 		(property "Note" "CAP CER 0.1UF 50V X7R 0603"
-			(at 140.97 66.04 0)
+			(at 135.89 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9241,7 +9222,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 179.07 129.54 90)
+		(at 180.34 129.54 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9249,9 +9230,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "778cbc5f-3721-47a9-bd86-1b60620e109b")
 		(property "Reference" "C36"
-			(at 175.26 131.064 90)
+			(at 180.34 121.92 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9261,17 +9243,17 @@
 			)
 		)
 		(property "Value" "10nF 50V X7R ±5%"
-			(at 179.07 133.6294 90)
+			(at 180.34 124.46 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 182.88 128.5748 0)
+			(at 184.15 128.5748 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9282,7 +9264,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 179.07 129.54 0)
+			(at 180.34 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9293,7 +9275,7 @@
 			)
 		)
 		(property "Description" "10nF 50V X7R ±5% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 179.07 129.54 0)
+			(at 180.34 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9304,7 +9286,7 @@
 			)
 		)
 		(property "Note" "10nF 50V X7R ±5%"
-			(at 179.07 129.54 90)
+			(at 180.34 129.54 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9315,7 +9297,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 179.07 129.54 90)
+			(at 180.34 129.54 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9326,7 +9308,7 @@
 			)
 		)
 		(property "MFR Part No" "CC0603JRX7R9BB103"
-			(at 179.07 129.54 90)
+			(at 180.34 129.54 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9337,7 +9319,7 @@
 			)
 		)
 		(property "JLCPCB" "C115056"
-			(at 179.07 129.54 90)
+			(at 180.34 129.54 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9348,7 +9330,7 @@
 			)
 		)
 		(property "JLC Class" "Extended"
-			(at -158.75 76.2 0)
+			(at -157.48 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9359,7 +9341,7 @@
 			)
 		)
 		(property "Digikey" "Yageo, CC0603KRX7R9BB103"
-			(at 179.07 129.54 90)
+			(at 180.34 129.54 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9386,7 +9368,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 205.74 87.63 0)
+		(at 209.55 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9396,7 +9378,7 @@
 		(dnp no)
 		(uuid "7c6b9490-ded1-46bd-b53b-c79d8b1d2141")
 		(property "Reference" "#PWR055"
-			(at 205.74 93.98 0)
+			(at 209.55 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9407,7 +9389,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 205.74 91.44 0)
+			(at 209.55 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9417,7 +9399,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 205.74 87.63 0)
+			(at 209.55 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9428,7 +9410,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 87.63 0)
+			(at 209.55 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9439,7 +9421,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 205.74 87.63 0)
+			(at 209.55 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9463,7 +9445,7 @@
 	)
 	(symbol
 		(lib_id "Device:Polyfuse")
-		(at 82.55 57.15 90)
+		(at 43.18 57.15 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9473,7 +9455,7 @@
 		(dnp no)
 		(uuid "7cafd7ad-aa28-40e9-8bef-3c0b720c9c42")
 		(property "Reference" "F2"
-			(at 80.95 54.65 0)
+			(at 41.58 54.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9484,7 +9466,7 @@
 			)
 		)
 		(property "Value" "1.5A"
-			(at 84.15 54.65 0)
+			(at 44.78 54.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9495,7 +9477,7 @@
 			)
 		)
 		(property "Footprint" "Homekey Footprints:Fuse_2016_5041Metric"
-			(at 82.55 58.928 90)
+			(at 43.18 58.928 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9506,7 +9488,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 57.15 0)
+			(at 43.18 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9517,7 +9499,7 @@
 			)
 		)
 		(property "Description" "PTC resettable fuse 1.5A hold 33V 2016"
-			(at 82.55 57.15 0)
+			(at 43.18 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9528,7 +9510,7 @@
 			)
 		)
 		(property "Manufacturer" "Littelfuse Inc."
-			(at 82.55 57.15 0)
+			(at 43.18 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9539,7 +9521,7 @@
 			)
 		)
 		(property "Tolerance" ""
-			(at 82.55 57.15 0)
+			(at 43.18 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9550,7 +9532,7 @@
 			)
 		)
 		(property "MFR Part No" "2016L150/33DR"
-			(at 82.55 57.15 0)
+			(at 43.18 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9561,7 +9543,7 @@
 			)
 		)
 		(property "JLCPCB" "C2154106"
-			(at 82.55 57.15 0)
+			(at 43.18 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9572,7 +9554,7 @@
 			)
 		)
 		(property "JLC Class" "Extended"
-			(at 20.32 288.29 0)
+			(at -19.05 288.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9583,7 +9565,7 @@
 			)
 		)
 		(property "Digikey" "Littlefuse Inc., 2016L150/33DR"
-			(at 82.55 57.15 0)
+			(at 43.18 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9745,7 +9727,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Schottky")
-		(at 186.69 134.62 0)
+		(at 191.77 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9755,7 +9737,7 @@
 		(dnp no)
 		(uuid "8b032f82-cd74-4b51-a9e1-8c5b1c095773")
 		(property "Reference" "D4"
-			(at 186.69 137.668 0)
+			(at 191.77 137.668 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9765,7 +9747,7 @@
 			)
 		)
 		(property "Value" "SS54"
-			(at 186.436 139.7 0)
+			(at 191.516 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9775,7 +9757,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 186.69 134.62 0)
+			(at 191.77 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9786,7 +9768,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.69 134.62 0)
+			(at 191.77 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9797,7 +9779,7 @@
 			)
 		)
 		(property "Description" "-55℃~+125℃ 1mA@40V 40V 550mV@5A 5A Independent SMA(DO-214AC) Schottky Diodes ROHS"
-			(at 186.69 134.62 0)
+			(at 191.77 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9808,7 +9790,7 @@
 			)
 		)
 		(property "Manufacturer" "MDD(Microdiode Semiconductor)"
-			(at 186.69 134.62 0)
+			(at 191.77 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9819,7 +9801,7 @@
 			)
 		)
 		(property "MFR Part No" "SS54"
-			(at 186.69 134.62 0)
+			(at 191.77 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9830,7 +9812,7 @@
 			)
 		)
 		(property "JLCPCB" "C22452"
-			(at 186.69 134.62 0)
+			(at 191.77 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9841,7 +9823,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at -158.75 76.2 0)
+			(at -153.67 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9852,7 +9834,7 @@
 			)
 		)
 		(property "JLCPCB Rotation Offset" "180"
-			(at 186.69 134.62 0)
+			(at 191.77 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9863,7 +9845,7 @@
 			)
 		)
 		(property "Digikey" "Shenzhen Slkormicro Semicon Co., Ltd., SS54"
-			(at 186.69 134.62 0)
+			(at 191.77 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9890,7 +9872,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 227.33 63.5 180)
+		(at 250.19 63.5 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9900,7 +9882,7 @@
 		(dnp no)
 		(uuid "8c307da5-e8d8-49b4-966a-55f00d505803")
 		(property "Reference" "C42"
-			(at 227.584 65.532 0)
+			(at 250.952 61.214 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9911,18 +9893,18 @@
 			)
 		)
 		(property "Value" "100nF 50V X7R ±10%"
-			(at 227.584 67.564 0)
+			(at 245.11 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 226.3648 59.69 0)
+			(at 249.2248 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9933,7 +9915,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 227.33 63.5 0)
+			(at 250.19 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9944,7 +9926,7 @@
 			)
 		)
 		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 227.33 63.5 0)
+			(at 250.19 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9955,7 +9937,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 227.33 63.5 0)
+			(at 250.19 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9966,7 +9948,7 @@
 			)
 		)
 		(property "MFR Part No" "CC0603KRX7R9BB104"
-			(at 227.33 63.5 0)
+			(at 250.19 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9977,7 +9959,7 @@
 			)
 		)
 		(property "JLCPCB" "C14663"
-			(at 227.33 63.5 0)
+			(at 250.19 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9988,7 +9970,7 @@
 			)
 		)
 		(property "Digikey" "Yageo, CC0603KRX7R9BB104"
-			(at 227.33 63.5 0)
+			(at 250.19 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9999,7 +9981,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at 227.33 63.5 0)
+			(at 250.19 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10010,7 +9992,7 @@
 			)
 		)
 		(property "Note" "CAP CER 0.1UF 50V X7R 0603"
-			(at 227.33 63.5 0)
+			(at 250.19 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10037,7 +10019,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 205.74 148.59 0)
+		(at 210.82 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10047,7 +10029,7 @@
 		(dnp no)
 		(uuid "8ee45be7-961f-4960-a7de-3d9da4d1d77e")
 		(property "Reference" "R19"
-			(at 203.962 149.7584 0)
+			(at 209.042 149.7584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10058,7 +10040,7 @@
 			)
 		)
 		(property "Value" "3K"
-			(at 203.962 147.447 0)
+			(at 209.042 147.447 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10069,7 +10051,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 205.74 160.02 0)
+			(at 210.82 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10080,7 +10062,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 148.59 0)
+			(at 210.82 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10091,7 +10073,7 @@
 			)
 		)
 		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 3kΩ 0603 Chip Resistor - Surface Mount ROHS"
-			(at 205.74 148.59 0)
+			(at 210.82 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10102,7 +10084,7 @@
 			)
 		)
 		(property "Note" "0603, needs to be precise!"
-			(at 205.74 148.59 0)
+			(at 210.82 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10113,7 +10095,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 205.74 148.59 0)
+			(at 210.82 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10124,7 +10106,7 @@
 			)
 		)
 		(property "MFR Part No" "0603WAF3001T5E"
-			(at 205.74 148.59 0)
+			(at 210.82 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10135,7 +10117,7 @@
 			)
 		)
 		(property "JLCPCB" "C4211"
-			(at 205.74 148.59 0)
+			(at 210.82 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10146,7 +10128,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at -158.75 76.2 0)
+			(at -153.67 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10157,7 +10139,7 @@
 			)
 		)
 		(property "Digikey" "Vishay Dale, CRCW06033K00FKEA"
-			(at 205.74 148.59 0)
+			(at 210.82 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10353,7 +10335,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 219.71 135.89 0)
+		(at 234.95 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10363,29 +10345,29 @@
 		(dnp no)
 		(uuid "9bda25a8-6b01-4778-aa25-6109f45b36ed")
 		(property "Reference" "C41"
-			(at 224.282 133.35 0)
+			(at 235.712 133.604 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "100uF 10V ±10%"
-			(at 220.472 138.032 0)
+			(at 229.87 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.8 0.8)
+					(size 1 1)
 				)
 				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B"
-			(at 217.932 135.89 90)
+			(at 233.172 135.89 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10396,7 +10378,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 219.71 135.89 0)
+			(at 234.95 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10407,7 +10389,7 @@
 			)
 		)
 		(property "Description" "-55℃~+125℃ 1.4Ω@100kHz 100uF 10V ±10% CASE-B-3528-19(mm) Tantalum Capacitors ROHS"
-			(at 219.71 135.89 0)
+			(at 234.95 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10418,7 +10400,7 @@
 			)
 		)
 		(property "Manufacturer" "Hunan Xiangyee in S&T"
-			(at 219.71 135.89 0)
+			(at 234.95 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10429,7 +10411,7 @@
 			)
 		)
 		(property "Tolerance" "±10%"
-			(at 219.71 135.89 0)
+			(at 234.95 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10440,7 +10422,7 @@
 			)
 		)
 		(property "MFR Part No" "CA45-B010K107T"
-			(at 219.71 135.89 0)
+			(at 234.95 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10451,7 +10433,7 @@
 			)
 		)
 		(property "JLCPCB" "C122644"
-			(at 219.71 135.89 0)
+			(at 234.95 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10462,7 +10444,7 @@
 			)
 		)
 		(property "JLC Class" "Extended"
-			(at -158.75 76.2 0)
+			(at -143.51 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10473,7 +10455,7 @@
 			)
 		)
 		(property "JLCPCB Rotation Offset" "180"
-			(at 219.71 135.89 0)
+			(at 234.95 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10484,7 +10466,7 @@
 			)
 		)
 		(property "Digikey" "Kyocera, TAJB107K010RNJ"
-			(at 219.71 135.89 0)
+			(at 234.95 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10495,7 +10477,7 @@
 			)
 		)
 		(property "Note" " 100 µF, 10 V, Tantal, Case B / 3528"
-			(at 219.71 135.89 0)
+			(at 234.95 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10522,7 +10504,7 @@
 	)
 	(symbol
 		(lib_id "power:+24V")
-		(at 125.73 128.27 0)
+		(at 95.25 128.27 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10533,7 +10515,7 @@
 		(fields_autoplaced yes)
 		(uuid "a081aef9-18b8-4164-920a-812efc5567ad")
 		(property "Reference" "#PWR047"
-			(at 125.73 132.08 0)
+			(at 95.25 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10544,7 +10526,7 @@
 			)
 		)
 		(property "Value" "+24V"
-			(at 125.73 123.19 0)
+			(at 95.25 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10554,7 +10536,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 125.73 128.27 0)
+			(at 95.25 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10565,7 +10547,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 128.27 0)
+			(at 95.25 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10576,7 +10558,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+24V\""
-			(at 125.73 128.27 0)
+			(at 95.25 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10758,7 +10740,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 194.31 63.5 0)
+		(at 198.12 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10768,7 +10750,7 @@
 		(dnp no)
 		(uuid "aa553954-d329-4a3f-8742-5990d30c8eff")
 		(property "Reference" "#PWR052"
-			(at 194.31 69.85 0)
+			(at 198.12 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10779,7 +10761,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 194.31 67.31 0)
+			(at 198.12 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10789,7 +10771,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 194.31 63.5 0)
+			(at 198.12 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10800,7 +10782,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 194.31 63.5 0)
+			(at 198.12 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10811,7 +10793,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 194.31 63.5 0)
+			(at 198.12 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10835,7 +10817,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 205.74 83.82 0)
+		(at 209.55 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10845,7 +10827,7 @@
 		(dnp no)
 		(uuid "b98db8f7-5104-4ca1-bb9e-490ca836d3c1")
 		(property "Reference" "R17"
-			(at 203.962 84.9884 0)
+			(at 207.772 84.9884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10856,7 +10838,7 @@
 			)
 		)
 		(property "Value" "300R"
-			(at 203.962 82.677 0)
+			(at 207.772 82.677 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10867,7 +10849,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 205.74 95.25 0)
+			(at 209.55 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10878,7 +10860,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 83.82 0)
+			(at 209.55 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10889,7 +10871,7 @@
 			)
 		)
 		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 300Ω 0603 Chip Resistor - Surface Mount ROHS"
-			(at 205.74 83.82 0)
+			(at 209.55 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10900,7 +10882,7 @@
 			)
 		)
 		(property "Note" "0603, needs to be precise!"
-			(at 205.74 83.82 0)
+			(at 209.55 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10911,7 +10893,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 205.74 83.82 0)
+			(at 209.55 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10922,7 +10904,7 @@
 			)
 		)
 		(property "MFR Part No" "0603WAF3000T5E"
-			(at 205.74 83.82 0)
+			(at 209.55 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10933,7 +10915,7 @@
 			)
 		)
 		(property "JLCPCB" "C23025"
-			(at 205.74 83.82 0)
+			(at 209.55 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10944,7 +10926,7 @@
 			)
 		)
 		(property "Digikey" "Vishay Dale, CRCW0603300RFKEA"
-			(at 205.74 83.82 0)
+			(at 209.55 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10955,7 +10937,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at 205.74 83.82 0)
+			(at 209.55 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10982,7 +10964,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 234.95 63.5 0)
+		(at 267.97 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10992,7 +10974,7 @@
 		(dnp no)
 		(uuid "b9e684ff-78e7-45b2-8040-6dc584dcae5b")
 		(property "Reference" "C44"
-			(at 235.204 65.786 0)
+			(at 268.732 61.214 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11003,18 +10985,18 @@
 			)
 		)
 		(property "Value" "10uF 25V X5R ±10%"
-			(at 235.204 67.564 0)
+			(at 263.906 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 235.9152 67.31 0)
+			(at 268.9352 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11025,7 +11007,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 234.95 63.5 0)
+			(at 267.97 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11036,7 +11018,7 @@
 			)
 		)
 		(property "Description" "10uF 25V X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 234.95 63.5 0)
+			(at 267.97 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11047,7 +11029,7 @@
 			)
 		)
 		(property "JLCPCB" "C15850"
-			(at 234.95 63.5 0)
+			(at 267.97 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11058,7 +11040,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at 234.95 63.5 0)
+			(at 267.97 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11069,7 +11051,7 @@
 			)
 		)
 		(property "MFR Part No" "CL21A106KAYNNNE"
-			(at 234.95 63.5 0)
+			(at 267.97 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11080,7 +11062,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
-			(at 234.95 63.5 0)
+			(at 267.97 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11091,7 +11073,7 @@
 			)
 		)
 		(property "Note" "CAP CER 10UF 50V X5R 0805"
-			(at 234.95 63.5 0)
+			(at 267.97 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11102,7 +11084,7 @@
 			)
 		)
 		(property "Digikey" "Murata GRM21BZ71C106KE15L (10 µF, X7R, 16 V, 0805)"
-			(at 234.95 63.5 0)
+			(at 267.97 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11129,7 +11111,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 240.03 129.54 270)
+		(at 267.97 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11137,10 +11119,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "bb3c1bf4-8e00-49a9-96b5-f6531516654f")
 		(property "Reference" "#PWR070"
-			(at 236.22 129.54 0)
+			(at 267.97 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11151,18 +11132,17 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 243.84 129.5399 90)
+			(at 267.716 122.682 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 240.03 129.54 0)
+			(at 267.97 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11173,7 +11153,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 240.03 129.54 0)
+			(at 267.97 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11184,7 +11164,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 240.03 129.54 0)
+			(at 267.97 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11353,7 +11333,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 212.09 135.89 0)
+		(at 219.71 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11363,29 +11343,29 @@
 		(dnp no)
 		(uuid "cb827f0e-02d3-4926-8d33-b5f70877c82d")
 		(property "Reference" "C38"
-			(at 216.662 133.35 0)
+			(at 220.98 133.604 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "100uF 10V ±10%"
-			(at 212.852 138.032 0)
+			(at 214.376 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.8 0.8)
+					(size 1 1)
 				)
 				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B"
-			(at 210.312 135.89 90)
+			(at 217.932 135.89 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11396,7 +11376,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 212.09 135.89 0)
+			(at 219.71 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11407,7 +11387,7 @@
 			)
 		)
 		(property "Description" "-55℃~+125℃ 1.4Ω@100kHz 100uF 10V ±10% CASE-B-3528-19(mm) Tantalum Capacitors ROHS"
-			(at 212.09 135.89 0)
+			(at 219.71 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11418,7 +11398,7 @@
 			)
 		)
 		(property "Manufacturer" "Hunan Xiangyee in S&T"
-			(at 212.09 135.89 0)
+			(at 219.71 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11429,7 +11409,7 @@
 			)
 		)
 		(property "Tolerance" "±10%"
-			(at 212.09 135.89 0)
+			(at 219.71 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11440,7 +11420,7 @@
 			)
 		)
 		(property "MFR Part No" "CA45-B010K107T"
-			(at 212.09 135.89 0)
+			(at 219.71 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11451,7 +11431,7 @@
 			)
 		)
 		(property "JLCPCB" "C122644"
-			(at 212.09 135.89 0)
+			(at 219.71 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11462,7 +11442,7 @@
 			)
 		)
 		(property "JLC Class" "Extended"
-			(at -158.75 76.2 0)
+			(at -151.13 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11473,7 +11453,7 @@
 			)
 		)
 		(property "JLCPCB Rotation Offset" "180"
-			(at 212.09 135.89 0)
+			(at 219.71 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11484,7 +11464,7 @@
 			)
 		)
 		(property "Digikey" "Kyocera, TAJB107K010RNJ"
-			(at 212.09 135.89 0)
+			(at 219.71 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11495,7 +11475,7 @@
 			)
 		)
 		(property "Note" " 100 µF, 10 V, Tantal, Case B / 3528"
-			(at 212.09 135.89 0)
+			(at 219.71 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11600,7 +11580,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 133.35 137.16 0)
+		(at 114.3 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11610,7 +11590,7 @@
 		(dnp no)
 		(uuid "d08bdaa6-e5d6-4311-b437-3707af9435c4")
 		(property "Reference" "C32"
-			(at 133.604 139.446 0)
+			(at 115.062 134.874 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11621,18 +11601,18 @@
 			)
 		)
 		(property "Value" "10uF 50V X5R ±10%"
-			(at 133.604 141.224 0)
+			(at 110.236 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 134.3152 140.97 0)
+			(at 115.2652 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11643,7 +11623,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 137.16 0)
+			(at 114.3 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11654,7 +11634,7 @@
 			)
 		)
 		(property "Description" "10uF 50V X5R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 133.35 137.16 0)
+			(at 114.3 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11665,7 +11645,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 133.35 137.16 0)
+			(at 114.3 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11676,7 +11656,7 @@
 			)
 		)
 		(property "Note" "Basic Part at JLCPCB, 3 used instead of 2 due to smaller footprint"
-			(at 133.35 137.16 0)
+			(at 114.3 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11687,7 +11667,7 @@
 			)
 		)
 		(property "MFR Part No" "CL31A106KBHNNNE"
-			(at 133.35 137.16 0)
+			(at 114.3 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11698,7 +11678,7 @@
 			)
 		)
 		(property "JLCPCB" "C13585"
-			(at 133.35 137.16 0)
+			(at 114.3 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11709,7 +11689,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at -151.13 77.47 0)
+			(at -170.18 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11720,7 +11700,7 @@
 			)
 		)
 		(property "Digikey" "Murata, GRT31CR61H106KE01K"
-			(at 133.35 137.16 0)
+			(at 114.3 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11747,7 +11727,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 237.49 204.47 270)
+		(at 257.81 201.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11755,10 +11735,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "d0ea6dda-1755-4657-b122-29474f0cf1da")
 		(property "Reference" "#PWR068"
-			(at 233.68 204.47 0)
+			(at 257.81 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11769,18 +11748,17 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 241.3 204.4699 90)
+			(at 257.556 196.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 237.49 204.47 0)
+			(at 257.81 201.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11791,7 +11769,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 237.49 204.47 0)
+			(at 257.81 201.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11802,7 +11780,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 237.49 204.47 0)
+			(at 257.81 201.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12083,7 +12061,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 125.73 66.04 0)
+		(at 99.06 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12093,7 +12071,7 @@
 		(dnp no)
 		(uuid "df20ba4e-022c-4528-b6fc-50f98bd3d55d")
 		(property "Reference" "C29"
-			(at 125.984 68.326 0)
+			(at 99.822 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12104,18 +12082,18 @@
 			)
 		)
 		(property "Value" "10uF 50V X5R ±10%"
-			(at 125.984 70.104 0)
+			(at 94.996 68.834 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 126.6952 69.85 0)
+			(at 100.0252 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12126,7 +12104,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 66.04 0)
+			(at 99.06 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12137,7 +12115,7 @@
 			)
 		)
 		(property "Description" "10uF 50V X5R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 125.73 66.04 0)
+			(at 99.06 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12148,7 +12126,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 125.73 66.04 0)
+			(at 99.06 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12159,7 +12137,7 @@
 			)
 		)
 		(property "Note" "Basic Part at JLCPCB, 3 used instead of 2 due to smaller footprint"
-			(at 125.73 66.04 0)
+			(at 99.06 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12170,7 +12148,7 @@
 			)
 		)
 		(property "MFR Part No" "CL31A106KBHNNNE"
-			(at 125.73 66.04 0)
+			(at 99.06 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12181,7 +12159,7 @@
 			)
 		)
 		(property "JLCPCB" "C13585"
-			(at 125.73 66.04 0)
+			(at 99.06 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12192,7 +12170,7 @@
 			)
 		)
 		(property "Digikey" "Murata, GRT31CR61H106KE01K"
-			(at 125.73 66.04 0)
+			(at 99.06 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12203,7 +12181,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at 125.73 66.04 0)
+			(at 99.06 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12307,7 +12285,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 234.95 67.31 0)
+		(at 267.97 68.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12317,7 +12295,7 @@
 		(dnp no)
 		(uuid "e0a5bf9e-73c8-4071-87f3-660829019303")
 		(property "Reference" "#PWR065"
-			(at 234.95 73.66 0)
+			(at 267.97 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12328,7 +12306,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 234.95 71.12 0)
+			(at 267.97 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12338,7 +12316,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 234.95 67.31 0)
+			(at 267.97 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12349,7 +12327,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 234.95 67.31 0)
+			(at 267.97 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12360,7 +12338,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 234.95 67.31 0)
+			(at 267.97 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12538,7 +12516,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 234.95 208.28 0)
+		(at 254 208.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12546,9 +12524,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "e705d311-371d-4c9c-8b44-5988f3821a1f")
 		(property "Reference" "C46"
-			(at 235.204 210.566 0)
+			(at 257.81 207.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12559,7 +12538,7 @@
 			)
 		)
 		(property "Value" "10uF 25V X5R ±10%"
-			(at 235.204 212.344 0)
+			(at 257.81 209.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12570,7 +12549,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 235.9152 212.09 0)
+			(at 254.9652 212.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12581,7 +12560,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706853607202816-C15850.pdf?response-content-disposition=attachment%3B%20filename%3DC15850.pdf%3B%20filename%2A%3DUTF-8%27%27C15850.pdf&x-oss-date=20261111T164404Z&x-oss-expires=1799&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5qGefvStItV846AZEjArFMiP9t0hLbKqjz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qa4viDw1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWsqnQfEtrJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIQ%2FKt1qKWD5sagAGYMXE1bZu%2FzuIggJyrzs2FS16lIjzpSup%2FJuzAA2CtPdzKwQnQz6LL0ETTepijbM8l%2FBxVB18LSuYVqeJQkuuHWcBcxepLKRcjjcVJyILgcP2yLKi0vqpQSxFCSeO3iuZObhDPoUc%2BnEh7mUcYuvJKP01%2Fgo53n11BnjFj6w7azyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NY32AfYTtDLkfnqHSw3TXksaH%2F20261111%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=ab0533a693684ad5162ad95f4c66f499704ec0334f27212115f4c6285cb59f05"
-			(at 234.95 208.28 0)
+			(at 254 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12592,7 +12571,7 @@
 			)
 		)
 		(property "Description" "10uF 25V X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 234.95 208.28 0)
+			(at 254 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12603,7 +12582,7 @@
 			)
 		)
 		(property "JLCPCB" "C15850"
-			(at 234.95 208.28 0)
+			(at 254 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12614,7 +12593,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at 234.95 208.28 0)
+			(at 254 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12625,7 +12604,7 @@
 			)
 		)
 		(property "MFR Part No" "CL21A106KAYNNNE"
-			(at 234.95 208.28 0)
+			(at 254 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12636,7 +12615,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
-			(at 234.95 208.28 0)
+			(at 254 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12647,7 +12626,7 @@
 			)
 		)
 		(property "Note" "CAP CER 10UF 50V X5R 0805"
-			(at 234.95 208.28 0)
+			(at 254 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12658,7 +12637,7 @@
 			)
 		)
 		(property "Digikey" "Murata GRM21BZ71C106KE15L (10 µF, X7R, 16 V, 0805)"
-			(at 234.95 208.28 0)
+			(at 254 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12685,7 +12664,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 240.03 57.15 270)
+		(at 267.97 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12693,10 +12672,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "f089770a-efe8-4d8c-a6a5-042d68ab8115")
 		(property "Reference" "#PWR069"
-			(at 236.22 57.15 0)
+			(at 267.97 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12707,18 +12685,18 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 243.84 57.1499 90)
+			(at 267.716 50.292 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify bottom)
 			)
 		)
 		(property "Footprint" ""
-			(at 240.03 57.15 0)
+			(at 267.97 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12729,7 +12707,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 240.03 57.15 0)
+			(at 267.97 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12740,7 +12718,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 240.03 57.15 0)
+			(at 267.97 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12764,7 +12742,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 205.74 63.5 0)
+		(at 209.55 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12774,7 +12752,7 @@
 		(dnp no)
 		(uuid "f1f486bc-c398-4639-a802-af6d9469e6d3")
 		(property "Reference" "R15"
-			(at 203.962 64.6684 0)
+			(at 207.772 64.6684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12785,7 +12763,7 @@
 			)
 		)
 		(property "Value" "10K"
-			(at 203.962 62.357 0)
+			(at 207.772 62.357 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12796,7 +12774,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 205.74 74.93 0)
+			(at 209.55 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12807,7 +12785,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 63.5 0)
+			(at 209.55 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12818,7 +12796,7 @@
 			)
 		)
 		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS"
-			(at 205.74 63.5 0)
+			(at 209.55 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12829,7 +12807,7 @@
 			)
 		)
 		(property "Note" "0603, needs to be precise!"
-			(at 205.74 63.5 0)
+			(at 209.55 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12840,7 +12818,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 205.74 63.5 0)
+			(at 209.55 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12851,7 +12829,7 @@
 			)
 		)
 		(property "MFR Part No" "0603WAF1002T5E"
-			(at 205.74 63.5 0)
+			(at 209.55 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12862,7 +12840,7 @@
 			)
 		)
 		(property "JLCPCB" "C25804"
-			(at 205.74 63.5 0)
+			(at 209.55 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12873,7 +12851,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at 205.74 63.5 0)
+			(at 209.55 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12884,7 +12862,7 @@
 			)
 		)
 		(property "Digikey" "Vishay Dale, CRCW060310K0FKEA"
-			(at 205.74 63.5 0)
+			(at 209.55 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12911,7 +12889,7 @@
 	)
 	(symbol
 		(lib_id "Regulator_Linear:AMS1117-3.3")
-		(at 223.52 204.47 0)
+		(at 242.57 204.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12922,7 +12900,7 @@
 		(fields_autoplaced yes)
 		(uuid "f2e12e18-3117-4a96-8843-953f9363c688")
 		(property "Reference" "U5"
-			(at 223.52 198.12 0)
+			(at 242.57 198.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12932,7 +12910,7 @@
 			)
 		)
 		(property "Value" "AMS1117"
-			(at 223.52 200.66 0)
+			(at 242.57 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12942,7 +12920,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
-			(at 223.52 214.63 0)
+			(at 242.57 214.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12954,7 +12932,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121508_Advanced-Monolithic-Systems-AMS1117-3-3_C6186.pdf"
-			(at 221.234 204.343 0)
+			(at 240.284 204.343 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12966,7 +12944,7 @@
 			)
 		)
 		(property "Description" "72dB@(120Hz) 1A Fixed 3.3V Positive electrode SOT-223 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS"
-			(at 223.52 204.47 0)
+			(at 242.57 204.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12977,7 +12955,7 @@
 			)
 		)
 		(property "Manufacturer" "Advanced Monolithic Systems"
-			(at 223.52 204.47 0)
+			(at 242.57 204.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12988,7 +12966,7 @@
 			)
 		)
 		(property "MFR Part No" "AMS1117-3.3"
-			(at 223.52 204.47 0)
+			(at 242.57 204.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12999,7 +12977,7 @@
 			)
 		)
 		(property "JLCPCB" "C6186"
-			(at 223.52 204.47 0)
+			(at 242.57 204.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13010,7 +12988,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at 223.52 204.47 0)
+			(at 242.57 204.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13021,7 +12999,7 @@
 			)
 		)
 		(property "Digikey" "Aliexpress"
-			(at 223.52 204.47 0)
+			(at 242.57 204.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13051,7 +13029,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 212.09 63.5 0)
+		(at 219.71 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13061,7 +13039,7 @@
 		(dnp no)
 		(uuid "f8b50528-5f25-4ea2-9253-5c2f52c54004")
 		(property "Reference" "C37"
-			(at 216.662 60.96 0)
+			(at 224.282 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13072,18 +13050,18 @@
 			)
 		)
 		(property "Value" "100uF 10V ±10%"
-			(at 212.852 65.642 0)
+			(at 214.63 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.8 0.8)
+					(size 1 1)
 				)
 				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B"
-			(at 210.312 63.5 90)
+			(at 217.932 63.5 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13094,7 +13072,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2111161030_Kyocera-AVX-TAJB107K006RNJ_C16133.pdf"
-			(at 212.09 63.5 0)
+			(at 219.71 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13105,7 +13083,7 @@
 			)
 		)
 		(property "Description" "-55℃~+125℃ 1.4Ω@100kHz 100uF 10V ±10% CASE-B-3528-19(mm) Tantalum Capacitors ROHS"
-			(at 212.09 63.5 0)
+			(at 219.71 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13116,7 +13094,7 @@
 			)
 		)
 		(property "Manufacturer" "Hunan Xiangyee in S&T"
-			(at 212.09 63.5 0)
+			(at 219.71 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13127,7 +13105,7 @@
 			)
 		)
 		(property "Tolerance" "±10%"
-			(at 212.09 63.5 0)
+			(at 219.71 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13138,7 +13116,7 @@
 			)
 		)
 		(property "MFR Part No" "TAJB107K006RNJ/CA45-B010K107T"
-			(at 212.09 63.5 0)
+			(at 219.71 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13149,7 +13127,7 @@
 			)
 		)
 		(property "JLCPCB" "C16133/C122644"
-			(at 212.09 63.5 0)
+			(at 219.71 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13160,7 +13138,7 @@
 			)
 		)
 		(property "JLC Class" "Basic/Extended"
-			(at 212.09 63.5 0)
+			(at 219.71 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13171,7 +13149,7 @@
 			)
 		)
 		(property "JLCPCB Rotation Offset" "180"
-			(at 212.09 63.5 0)
+			(at 219.71 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13182,7 +13160,7 @@
 			)
 		)
 		(property "Digikey" "Kyocera, TAJB107K010RNJ"
-			(at 212.09 63.5 0)
+			(at 219.71 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13193,7 +13171,7 @@
 			)
 		)
 		(property "Note" " 100 µF, 6,3 V or 10V, Tantal, Case B / 3528 (6,3V is cheaper)"
-			(at 212.09 63.5 0)
+			(at 219.71 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13228,9 +13206,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "f9e7fa2f-e6a4-4078-ab78-e24586ed1ba3")
 		(property "Reference" "C39"
-			(at 212.344 210.566 0)
+			(at 215.9 207.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13241,7 +13220,7 @@
 			)
 		)
 		(property "Value" "10uF 25V X5R ±10%"
-			(at 212.344 212.344 0)
+			(at 215.9 209.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

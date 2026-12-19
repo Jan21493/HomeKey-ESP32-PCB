@@ -665,12 +665,6 @@
         },
         {
           "group_by": false,
-          "label": "#",
-          "name": "${ITEM_NUMBER}",
-          "show": true
-        },
-        {
-          "group_by": false,
           "label": "JLCPCB",
           "name": "JLCPCB",
           "show": true
@@ -691,6 +685,12 @@
           "group_by": false,
           "label": "Digikey",
           "name": "Digikey",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
           "show": true
         },
         {
@@ -728,6 +728,18 @@
           "label": "JLCPCB Rotation Offset",
           "name": "JLCPCB Rotation Offset",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Ordering",
+          "name": "Ordering",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Value_Info",
+          "name": "Value_Info",
+          "show": true
         }
       ],
       "filter_string": "",
@@ -752,6 +764,11 @@
         },
         {
           "name": "JLCPCB Rotation Offset",
+          "url": false,
+          "visible": false
+        },
+        {
+          "name": "Ordering",
           "url": false,
           "visible": false
         }

@@ -4733,7 +4733,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100uF 10V ±10%"
+		(property "Value" "100uF 16V ±10%"
 			(at 229.87 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4744,7 +4744,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-6032-20_AVX-F"
 			(at 233.172 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -4766,7 +4766,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+125℃ 1.4Ω@100kHz 100uF 10V ±10% CASE-B-3528-19(mm) Tantalum Capacitors ROHS"
+		(property "Description" "-55℃~+125℃ 100uF 16V 1Ω@100kHz ±10% CASE-C-6032-28(mm) Tantalum Capacitors ROHS"
 			(at 234.95 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -4777,7 +4777,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Hunan Xiangyee in S&T"
+		(property "Manufacturer" "-"
 			(at 234.95 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -4799,7 +4799,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "TAJB107K006RNJ/CA45-B010K107T"
+		(property "MFR Part No" "TAJC107K016RNJ"
 			(at 234.95 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -4810,7 +4810,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C16133/C122644"
+		(property "JLCPCB" "C11375"
 			(at 234.95 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -4821,7 +4821,7 @@
 				)
 			)
 		)
-		(property "JLC Class" "Basic/Extended"
+		(property "JLC Class" "Extended"
 			(at 234.95 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -4843,7 +4843,7 @@
 				)
 			)
 		)
-		(property "Digikey" "Kyocera, TAJB107K010RNJ"
+		(property "Digikey" "Kyocera, TAJC107K016RNJ"
 			(at 234.95 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -4854,7 +4854,7 @@
 				)
 			)
 		)
-		(property "Note" " 100 µF, 6,3 V or 10V, Tantal, Case B / 3528 (6,3V is cheaper)"
+		(property "Note" "100 µF, 16 V, Tantal, Case C / 6032, low ESR"
 			(at 234.95 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -4862,6 +4862,27 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Ordering" ""
+			(at 234.95 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value_Info" "1Ω@100kHz"
+			(at 235.204 67.818 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -10355,7 +10376,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100uF 10V ±10%"
+		(property "Value" "100uF 16V ±10%"
 			(at 229.87 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10366,7 +10387,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-6032-20_AVX-F"
 			(at 233.172 135.89 90)
 			(hide yes)
 			(show_name no)
@@ -10388,7 +10409,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+125℃ 1.4Ω@100kHz 100uF 10V ±10% CASE-B-3528-19(mm) Tantalum Capacitors ROHS"
+		(property "Description" "-55℃~+125℃ 100uF 16V 1Ω@100kHz ±10% CASE-C-6032-28(mm) Tantalum Capacitors ROHS"
 			(at 234.95 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -10399,7 +10420,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Hunan Xiangyee in S&T"
+		(property "Manufacturer" "-"
 			(at 234.95 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -10421,7 +10442,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "CA45-B010K107T"
+		(property "MFR Part No" "TAJC107K016RNJ"
 			(at 234.95 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -10432,7 +10453,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C122644"
+		(property "JLCPCB" "C11375"
 			(at 234.95 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -10465,7 +10486,7 @@
 				)
 			)
 		)
-		(property "Digikey" "Kyocera, TAJB107K010RNJ"
+		(property "Digikey" "Kyocera, TAJC107K016RNJ"
 			(at 234.95 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -10476,7 +10497,7 @@
 				)
 			)
 		)
-		(property "Note" " 100 µF, 10 V, Tantal, Case B / 3528"
+		(property "Note" "100 µF, 16 V, Tantal, Case C / 6032, low ESR"
 			(at 234.95 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -10484,6 +10505,27 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Ordering" ""
+			(at 234.95 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value_Info" "1Ω@100kHz"
+			(at 235.204 140.208 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -11353,8 +11395,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100uF 10V ±10%"
-			(at 214.376 138.43 0)
+		(property "Value" "100uF 16V ±10%"
+			(at 214.63 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11364,7 +11406,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-6032-20_AVX-F"
 			(at 217.932 135.89 90)
 			(hide yes)
 			(show_name no)
@@ -11375,7 +11417,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheets.kyocera-avx.com/TAJ.pdf"
 			(at 219.71 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -11386,7 +11428,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+125℃ 1.4Ω@100kHz 100uF 10V ±10% CASE-B-3528-19(mm) Tantalum Capacitors ROHS"
+		(property "Description" "-55℃~+125℃ 100uF 16V 1Ω@100kHz ±10% CASE-C-6032-28(mm) Tantalum Capacitors ROHS"
 			(at 219.71 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -11397,7 +11439,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Hunan Xiangyee in S&T"
+		(property "Manufacturer" "-"
 			(at 219.71 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -11419,7 +11461,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "CA45-B010K107T"
+		(property "MFR Part No" "TAJC107K016RNJ"
 			(at 219.71 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -11430,7 +11472,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C122644"
+		(property "JLCPCB" "C11375"
 			(at 219.71 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -11463,7 +11505,7 @@
 				)
 			)
 		)
-		(property "Digikey" "Kyocera, TAJB107K010RNJ"
+		(property "Digikey" "Kyocera, TAJC107K016RNJ"
 			(at 219.71 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -11474,7 +11516,7 @@
 				)
 			)
 		)
-		(property "Note" " 100 µF, 10 V, Tantal, Case B / 3528"
+		(property "Note" "100 µF, 16 V, Tantal, Case C / 6032, low ESR"
 			(at 219.71 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -11482,6 +11524,27 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Ordering" ""
+			(at 219.71 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value_Info" "1Ω@100kHz"
+			(at 219.964 140.208 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -13049,7 +13112,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100uF 10V ±10%"
+		(property "Value" "100uF 16V ±10%"
 			(at 214.63 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13060,7 +13123,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-6032-20_AVX-F"
 			(at 217.932 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -13071,7 +13134,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2111161030_Kyocera-AVX-TAJB107K006RNJ_C16133.pdf"
+		(property "Datasheet" "https://datasheets.kyocera-avx.com/TAJ.pdf"
 			(at 219.71 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -13082,7 +13145,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+125℃ 1.4Ω@100kHz 100uF 10V ±10% CASE-B-3528-19(mm) Tantalum Capacitors ROHS"
+		(property "Description" "-55℃~+125℃ 100uF 16V 1Ω@100kHz ±10% CASE-C-6032-28(mm) Tantalum Capacitors ROHS"
 			(at 219.71 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -13093,7 +13156,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Hunan Xiangyee in S&T"
+		(property "Manufacturer" "-"
 			(at 219.71 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -13115,7 +13178,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "TAJB107K006RNJ/CA45-B010K107T"
+		(property "MFR Part No" "TAJC107K016RNJ"
 			(at 219.71 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -13126,7 +13189,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C16133/C122644"
+		(property "JLCPCB" "C11375"
 			(at 219.71 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -13137,7 +13200,7 @@
 				)
 			)
 		)
-		(property "JLC Class" "Basic/Extended"
+		(property "JLC Class" "Extended"
 			(at 219.71 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -13159,7 +13222,7 @@
 				)
 			)
 		)
-		(property "Digikey" "Kyocera, TAJB107K010RNJ"
+		(property "Digikey" "Kyocera, TAJC107K016RNJ"
 			(at 219.71 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -13170,7 +13233,7 @@
 				)
 			)
 		)
-		(property "Note" " 100 µF, 6,3 V or 10V, Tantal, Case B / 3528 (6,3V is cheaper)"
+		(property "Note" "100 µF, 16 V, Tantal, Case C / 6032, low ESR"
 			(at 219.71 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -13178,6 +13241,27 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Ordering" "Digikey recommended for small quantities"
+			(at 219.71 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value_Info" "1Ω@100kHz"
+			(at 219.964 67.818 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)

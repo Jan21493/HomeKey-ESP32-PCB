@@ -3010,7 +3010,7 @@
 		(uuid "081c5b64-ba5f-40fd-b60a-0e7209038522")
 	)
 	(junction
-		(at 60.96 138.43)
+		(at 59.69 138.43)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "085675cd-b1b3-4592-b562-8a9ac30982f0")
@@ -3022,7 +3022,7 @@
 		(uuid "0c60e3fa-b6cf-48c1-94a0-ad0622553e5b")
 	)
 	(junction
-		(at 33.02 138.43)
+		(at 29.21 138.43)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "14c56854-441a-4532-9c99-4eed593c005d")
@@ -3118,7 +3118,7 @@
 		(uuid "613d4bb2-b8fd-4e7b-9554-001745a9a348")
 	)
 	(junction
-		(at 33.02 134.62)
+		(at 29.21 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7d411fba-cf39-4388-a884-cec86b99cd35")
@@ -3154,7 +3154,7 @@
 		(uuid "bde09747-7d51-4577-a3cc-fd14160e2982")
 	)
 	(junction
-		(at 60.96 130.81)
+		(at 59.69 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "de0edef3-3b07-4aba-918d-cdb4603c133f")
@@ -3273,7 +3273,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 130.81) (xy 43.18 130.81)
+			(xy 29.21 130.81) (xy 39.37 130.81)
 		)
 		(stroke
 			(width 0)
@@ -3353,7 +3353,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 130.81) (xy 60.96 130.81)
+			(xy 68.58 130.81) (xy 59.69 130.81)
 		)
 		(stroke
 			(width 0)
@@ -3823,7 +3823,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 138.43) (xy 43.18 138.43)
+			(xy 29.21 138.43) (xy 39.37 138.43)
 		)
 		(stroke
 			(width 0)
@@ -3843,7 +3843,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 134.62) (xy 33.02 134.62)
+			(xy 54.61 134.62) (xy 29.21 134.62)
 		)
 		(stroke
 			(width 0)
@@ -3983,7 +3983,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 138.43) (xy 60.96 138.43)
+			(xy 68.58 138.43) (xy 59.69 138.43)
 		)
 		(stroke
 			(width 0)
@@ -4053,7 +4053,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 130.81) (xy 50.8 130.81)
+			(xy 59.69 130.81) (xy 46.99 130.81)
 		)
 		(stroke
 			(width 0)
@@ -4063,7 +4063,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 140.97) (xy 33.02 138.43)
+			(xy 29.21 140.97) (xy 29.21 138.43)
 		)
 		(stroke
 			(width 0)
@@ -4073,7 +4073,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 138.43) (xy 60.96 138.43)
+			(xy 46.99 138.43) (xy 59.69 138.43)
 		)
 		(stroke
 			(width 0)
@@ -4163,7 +4163,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 130.81) (xy 33.02 134.62)
+			(xy 29.21 130.81) (xy 29.21 134.62)
 		)
 		(stroke
 			(width 0)
@@ -4173,7 +4173,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 138.43) (xy 33.02 134.62)
+			(xy 29.21 138.43) (xy 29.21 134.62)
 		)
 		(stroke
 			(width 0)
@@ -6601,7 +6601,7 @@
 	)
 	(symbol
 		(lib_id "Device:Crystal_GND24")
-		(at 60.96 134.62 270)
+		(at 59.69 134.62 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6611,7 +6611,7 @@
 		(dnp no)
 		(uuid "3ae62994-6dbd-45b2-b01b-c80fc892c921")
 		(property "Reference" "Y1"
-			(at 63.246 139.7 90)
+			(at 61.976 139.7 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6622,7 +6622,7 @@
 			)
 		)
 		(property "Value" "27.12MHz"
-			(at 56.134 141.732 90)
+			(at 54.864 141.732 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6633,7 +6633,7 @@
 			)
 		)
 		(property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"
-			(at 60.96 134.62 0)
+			(at 59.69 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6643,8 +6643,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.co.uk/ProductDetail/815-ABM81-271-10B1UT"
-			(at 60.96 134.62 0)
+		(property "Datasheet" ""
+			(at 59.69 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6654,8 +6654,8 @@
 				)
 			)
 		)
-		(property "Description" "-40℃~+125℃ 10pF 27.12MHz 60Ω Crystal Oscillator SMD2016-4P Crystals ROHS"
-			(at 60.96 134.62 0)
+		(property "Description" "-40℃~+85℃ 10pF 27.12MHz 30Ω SMD crystal oscillator ±10ppm ±30ppm SMD3225-4P Crystals ROHS"
+			(at 59.69 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6665,8 +6665,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "NDK"
-			(at 60.96 134.62 0)
+		(property "Manufacturer" "Shenzhen SCTF Elec"
+			(at 59.69 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6676,8 +6676,8 @@
 				)
 			)
 		)
-		(property "MFR Part No" "NX2016SA-27.12MHZ-EXS00A-CS06346"
-			(at 60.96 134.62 90)
+		(property "MFR Part No" "SX3B27.120F1010F30"
+			(at 59.69 134.62 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6687,8 +6687,8 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C3008209"
-			(at 60.96 134.62 0)
+		(property "JLCPCB" "C2901697"
+			(at 59.69 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6699,7 +6699,7 @@
 			)
 		)
 		(property "JLC Class" "Extended"
-			(at 60.96 134.62 0)
+			(at 59.69 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6709,8 +6709,51 @@
 				)
 			)
 		)
-		(property "Digikey" "CS06346-27.12M"
-			(at 60.96 134.62 90)
+		(property "Digikey" "ECS, ECS-271.2-10-33B-CKM-TR"
+			(at 59.69 134.62 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Rotation Offset" ""
+			(at 59.69 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Ordering" ""
+			(at 59.69 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value_Info" "10pF, 30Ω"
+			(at 59.944 144.018 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "Low ESR, <50Ω, needs to match C1/C2"
+			(at 59.69 134.62 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8028,7 +8071,7 @@
 				)
 			)
 		)
-		(property "Note" "Type NP0 / C0G, size 0603, ±1% or ±2%"
+		(property "Note" "Type NP0 / C0G, size 0603, ±1% or ±2% recommended"
 			(at 219.71 121.92 90)
 			(hide yes)
 			(show_name no)
@@ -8084,6 +8127,39 @@
 			)
 		)
 		(property "JLC Class" "Basic"
+			(at 219.71 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Rotation Offset" ""
+			(at 219.71 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Ordering" ""
+			(at 219.71 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value_Info" ""
 			(at 219.71 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -8390,7 +8466,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 46.99 138.43 270)
+		(at 43.18 138.43 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8400,7 +8476,7 @@
 		(dnp no)
 		(uuid "7fc6ee52-78db-4c0f-b0b1-ca141e900bf5")
 		(property "Reference" "C2"
-			(at 46.99 143.002 90)
+			(at 43.18 143.002 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8409,8 +8485,8 @@
 				)
 			)
 		)
-		(property "Value" "22pF 50V C0G ±5%"
-			(at 46.99 145.542 90)
+		(property "Value" "15pF 50V C0G ±1%"
+			(at 43.18 145.542 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8420,7 +8496,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 43.18 139.3952 0)
+			(at 39.37 139.3952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8431,7 +8507,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 46.99 138.43 0)
+			(at 43.18 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8441,8 +8517,8 @@
 				)
 			)
 		)
-		(property "Description" "22pF 50V C0G ±5% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 46.99 138.43 0)
+		(property "Description" "15pF 50V NP0 ±1% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 43.18 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8453,7 +8529,7 @@
 			)
 		)
 		(property "Note" "Type NP0 / C0G, size 0603, ±1% or ±2%"
-			(at 46.99 138.43 0)
+			(at 43.18 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8463,8 +8539,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung"
-			(at 46.99 138.43 0)
+		(property "Manufacturer" "Yageo"
+			(at 43.18 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8474,8 +8550,8 @@
 				)
 			)
 		)
-		(property "MFR Part No" "CL10C220JB8NNNC"
-			(at 46.99 138.43 90)
+		(property "MFR Part No" "CC0603FRNPO9BN150"
+			(at 43.18 138.43 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8485,8 +8561,8 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C1653"
-			(at 46.99 138.43 90)
+		(property "JLCPCB" "C519483"
+			(at 43.18 138.43 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8496,8 +8572,8 @@
 				)
 			)
 		)
-		(property "Digikey" "Yageo, CC0603FRNPO9BN220"
-			(at 46.99 138.43 90)
+		(property "Digikey" "Yageo, CC0603FRNPO9BN150"
+			(at 43.18 138.43 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8507,8 +8583,8 @@
 				)
 			)
 		)
-		(property "JLC Class" "Basic"
-			(at 46.99 138.43 90)
+		(property "JLC Class" "Extended"
+			(at 43.18 138.43 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9423,7 +9499,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 33.02 140.97 0)
+		(at 29.21 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9433,7 +9509,7 @@
 		(dnp no)
 		(uuid "a4f17834-dff7-4ce3-a1bb-993ac83b9a05")
 		(property "Reference" "#PWR01"
-			(at 33.02 147.32 0)
+			(at 29.21 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9444,7 +9520,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 33.147 145.3642 0)
+			(at 29.337 145.3642 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9454,7 +9530,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 33.02 140.97 0)
+			(at 29.21 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9465,7 +9541,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 140.97 0)
+			(at 29.21 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9476,7 +9552,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 33.02 140.97 0)
+			(at 29.21 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11282,7 +11358,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 46.99 130.81 270)
+		(at 43.18 130.81 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11293,7 +11369,7 @@
 		(fields_autoplaced yes)
 		(uuid "f9723583-0f36-462f-93e9-59c3f3fae1eb")
 		(property "Reference" "C1"
-			(at 46.99 123.19 90)
+			(at 43.18 123.19 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11302,8 +11378,8 @@
 				)
 			)
 		)
-		(property "Value" "22pF 50V C0G ±5%"
-			(at 46.99 125.73 90)
+		(property "Value" "15pF 50V C0G ±1%"
+			(at 43.18 125.73 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11313,7 +11389,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 43.18 131.7752 0)
+			(at 39.37 131.7752 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11324,7 +11400,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 46.99 130.81 0)
+			(at 43.18 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11334,8 +11410,8 @@
 				)
 			)
 		)
-		(property "Description" "22pF 50V C0G ±5% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 46.99 130.81 0)
+		(property "Description" "15pF 50V NP0 ±1% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 43.18 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11346,7 +11422,7 @@
 			)
 		)
 		(property "Note" "Type NP0 / C0G, size 0603, ±1% or ±2%"
-			(at 46.99 130.81 0)
+			(at 43.18 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11356,8 +11432,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung"
-			(at 46.99 130.81 0)
+		(property "Manufacturer" "Yageo"
+			(at 43.18 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11367,8 +11443,8 @@
 				)
 			)
 		)
-		(property "MFR Part No" "CL10C220JB8NNNC"
-			(at 46.99 130.81 90)
+		(property "MFR Part No" "CC0603FRNPO9BN150"
+			(at 43.18 130.81 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11378,8 +11454,8 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C1653"
-			(at 46.99 130.81 90)
+		(property "JLCPCB" "C519483"
+			(at 43.18 130.81 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11389,8 +11465,8 @@
 				)
 			)
 		)
-		(property "Digikey" "Yageo, CC0603FRNPO9BN220"
-			(at 46.99 130.81 90)
+		(property "Digikey" "Yageo, CC0603FRNPO9BN150"
+			(at 43.18 130.81 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11400,8 +11476,41 @@
 				)
 			)
 		)
-		(property "JLC Class" "Basic"
-			(at 46.99 130.81 90)
+		(property "JLC Class" "Extened"
+			(at 43.18 130.81 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Rotation Offset" ""
+			(at 43.18 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Ordering" ""
+			(at 43.18 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value_Info" ""
+			(at 43.18 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

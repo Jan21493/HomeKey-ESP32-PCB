@@ -3182,7 +3182,7 @@
 	)
 	(text "+3.3V for PN532, ESP32-S3"
 		(exclude_from_sim no)
-		(at 281.94 57.404 0)
+		(at 267.97 57.404 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3203,7 +3203,7 @@
 	)
 	(text "+5V / 2A for LEDs, Pixel"
 		(exclude_from_sim no)
-		(at 279.4 129.032 0)
+		(at 265.43 129.032 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3213,7 +3213,7 @@
 		(uuid "ac5c5d95-ce1b-4b76-9664-f945f8c0fd84")
 	)
 	(junction
-		(at 267.97 57.15)
+		(at 254 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0ab46136-8cb9-4717-9076-6c39ff01a85a")
@@ -3231,7 +3231,7 @@
 		(uuid "1889259c-a581-4772-a547-f3bb9d0c1b6f")
 	)
 	(junction
-		(at 250.19 129.54)
+		(at 236.22 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2d47d6df-37bf-4839-a027-4938f621855a")
@@ -3277,12 +3277,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5d328c54-8fc3-4eac-b5b4-0cac51076802")
-	)
-	(junction
-		(at 234.95 129.54)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5e4af6ec-b3fb-4b4f-9b2f-a15413c5772e")
 	)
 	(junction
 		(at 81.28 76.2)
@@ -3363,13 +3357,7 @@
 		(uuid "bc276e07-e0aa-4b0d-9a8b-20b9f5c1b88d")
 	)
 	(junction
-		(at 234.95 57.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "be9be250-68a6-48b0-9437-580042b82c01")
-	)
-	(junction
-		(at 267.97 129.54)
+		(at 254 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bfa83e89-b2cf-4d6b-b7c6-17d7c0f63e97")
@@ -3441,7 +3429,7 @@
 		(uuid "f82179e6-2ee1-4e94-b802-de7464c50481")
 	)
 	(junction
-		(at 250.19 57.15)
+		(at 236.22 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f90191e8-751e-4ebe-9da2-e513e017caa6")
@@ -3498,23 +3486,13 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 129.54) (xy 267.97 129.54)
+			(xy 210.82 129.54) (xy 254 129.54)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "08b8d0b8-2922-4a09-8a41-5f59ac1ed180")
-	)
-	(wire
-		(pts
-			(xy 234.95 59.69) (xy 234.95 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "096aaf6f-9029-4da3-bb84-4081f76997b7")
 	)
 	(wire
 		(pts
@@ -3608,7 +3586,7 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 127) (xy 267.97 129.54)
+			(xy 254 127) (xy 254 129.54)
 		)
 		(stroke
 			(width 0)
@@ -3638,23 +3616,13 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 54.61) (xy 267.97 57.15)
+			(xy 254 54.61) (xy 254 57.15)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "297bb392-fe42-4823-9a57-bd538b13b4c6")
-	)
-	(wire
-		(pts
-			(xy 210.82 129.54) (xy 234.95 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e94d71a-5027-40c3-9169-f4ba3ce6e841")
 	)
 	(wire
 		(pts
@@ -3698,16 +3666,6 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 57.15) (xy 234.95 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3503d453-340a-44a0-b5aa-c4c894f33c68")
-	)
-	(wire
-		(pts
 			(xy 176.53 129.54) (xy 175.26 129.54)
 		)
 		(stroke
@@ -3728,7 +3686,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 129.54) (xy 250.19 132.08)
+			(xy 236.22 129.54) (xy 236.22 132.08)
 		)
 		(stroke
 			(width 0)
@@ -3898,7 +3856,7 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 57.15) (xy 267.97 57.15)
+			(xy 209.55 57.15) (xy 254 57.15)
 		)
 		(stroke
 			(width 0)
@@ -3908,7 +3866,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 57.15) (xy 250.19 59.69)
+			(xy 236.22 57.15) (xy 236.22 59.69)
 		)
 		(stroke
 			(width 0)
@@ -4038,7 +3996,7 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 140.97) (xy 267.97 139.7)
+			(xy 254 140.97) (xy 254 139.7)
 		)
 		(stroke
 			(width 0)
@@ -4105,16 +4063,6 @@
 			(type default)
 		)
 		(uuid "6e704aa8-6054-4ac0-ae8b-2d6ab9864e1d")
-	)
-	(wire
-		(pts
-			(xy 234.95 132.08) (xy 234.95 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "708a7e80-e8fb-4ae1-91c3-415cc899ce24")
 	)
 	(wire
 		(pts
@@ -4185,16 +4133,6 @@
 			(type default)
 		)
 		(uuid "88878553-2a87-420d-913a-fc5360fd788f")
-	)
-	(wire
-		(pts
-			(xy 234.95 68.58) (xy 234.95 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "89bdb2d0-48df-4c29-8093-9b2944eca382")
 	)
 	(wire
 		(pts
@@ -4318,7 +4256,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 67.31) (xy 250.19 68.58)
+			(xy 236.22 67.31) (xy 236.22 68.58)
 		)
 		(stroke
 			(width 0)
@@ -4328,7 +4266,7 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 57.15) (xy 267.97 59.69)
+			(xy 254 57.15) (xy 254 59.69)
 		)
 		(stroke
 			(width 0)
@@ -4348,7 +4286,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 140.97) (xy 250.19 139.7)
+			(xy 236.22 140.97) (xy 236.22 139.7)
 		)
 		(stroke
 			(width 0)
@@ -4358,7 +4296,7 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 129.54) (xy 267.97 132.08)
+			(xy 254 129.54) (xy 254 132.08)
 		)
 		(stroke
 			(width 0)
@@ -4488,16 +4426,6 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 140.97) (xy 234.95 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cf03f309-0db7-4519-953e-4ffe167b07ad")
-	)
-	(wire
-		(pts
 			(xy 186.69 62.23) (xy 182.88 62.23)
 		)
 		(stroke
@@ -4528,7 +4456,7 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 68.58) (xy 267.97 67.31)
+			(xy 254 68.58) (xy 254 67.31)
 		)
 		(stroke
 			(width 0)
@@ -4712,196 +4640,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 234.95 63.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "079c70b5-6aed-495f-9bf8-3cda3a18e5a5")
-		(property "Reference" "C40"
-			(at 239.522 60.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100uF 16V ±10%"
-			(at 229.87 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-6032-20_AVX-F"
-			(at 233.172 63.5 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2111161030_Kyocera-AVX-TAJB107K006RNJ_C16133.pdf"
-			(at 234.95 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "-55℃~+125℃ 100uF 16V 1Ω@100kHz ±10% CASE-C-6032-28(mm) Tantalum Capacitors ROHS"
-			(at 234.95 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "-"
-			(at 234.95 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "±10%"
-			(at 234.95 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFR Part No" "TAJC107K016RNJ"
-			(at 234.95 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB" "C11375"
-			(at 234.95 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC Class" "Extended"
-			(at 234.95 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Rotation Offset" "180"
-			(at 234.95 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey" "Kyocera, TAJC107K016RNJ"
-			(at 234.95 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "100 µF, 16 V, Tantal, Case C / 6032, low ESR"
-			(at 234.95 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Ordering" ""
-			(at 234.95 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value_Info" "1Ω@100kHz"
-			(at 235.204 67.818 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "4edc7147-998f-4017-9f3e-44307b0aac4f")
-		)
-		(pin "1"
-			(uuid "6f746ab3-1879-4e10-baa6-021e6d020eaa")
-		)
-		(instances
-			(project "Homekey"
-				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/e280ed20-7e15-4ef2-ac9d-516095406e26"
-					(reference "C40")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:L")
 		(at 198.12 57.15 90)
 		(unit 1)
@@ -4933,7 +4671,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_Vishay_IHLP-2525"
+		(property "Footprint" "Homekey Footprints:L_Bourns_SRP6030WA"
 			(at 198.12 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -5010,8 +4748,41 @@
 				)
 			)
 		)
-		(property "Digikey" "118-SRP6030WA-150MCT-ND"
+		(property "Digikey" "Bourns, 118-SRP6030WA-150MCT-ND"
 			(at 198.12 57.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Rotation Offset" ""
+			(at 198.12 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Ordering" ""
+			(at 198.12 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value_Info" ""
+			(at 198.12 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5690,6 +5461,28 @@
 				)
 			)
 		)
+		(property "Ordering" ""
+			(at 59.69 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value_Info" ""
+			(at 59.69 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "22938686-443f-4eb7-9aab-95dbe81dff0b")
 		)
@@ -5930,7 +5723,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 267.97 135.89 0)
+		(at 254 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5940,7 +5733,7 @@
 		(dnp no)
 		(uuid "263e797c-579e-4c1e-b319-58517852e239")
 		(property "Reference" "C45"
-			(at 268.732 133.858 0)
+			(at 254.762 133.858 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5951,7 +5744,7 @@
 			)
 		)
 		(property "Value" "10uF 25V X5R ±10%"
-			(at 263.906 138.43 0)
+			(at 249.936 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5962,7 +5755,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 268.9352 139.7 0)
+			(at 254.9652 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5973,7 +5766,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 267.97 135.89 0)
+			(at 254 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5984,7 +5777,7 @@
 			)
 		)
 		(property "Description" "10uF 25V X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 267.97 135.89 0)
+			(at 254 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5995,7 +5788,7 @@
 			)
 		)
 		(property "JLCPCB" "C15850"
-			(at 267.97 135.89 0)
+			(at 254 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6006,7 +5799,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at -125.73 76.2 0)
+			(at -139.7 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6017,7 +5810,7 @@
 			)
 		)
 		(property "MFR Part No" "CL21A106KAYNNNE"
-			(at 267.97 135.89 0)
+			(at 254 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6028,7 +5821,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
-			(at 267.97 135.89 0)
+			(at 254 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6039,7 +5832,7 @@
 			)
 		)
 		(property "Note" "CAP CER 10UF 50V X5R 0805"
-			(at 267.97 135.89 0)
+			(at 254 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6050,7 +5843,7 @@
 			)
 		)
 		(property "Digikey" "Murata GRM21BZ71C106KE15L (10 µF, X7R, 16 V, 0805)"
-			(at 267.97 135.89 0)
+			(at 254 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6077,84 +5870,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 234.95 140.97 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2645803a-2812-449f-934b-51fcb2f10bb4")
-		(property "Reference" "#PWR061"
-			(at 234.95 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 234.95 144.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 234.95 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 234.95 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 234.95 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7e2d99b3-0f67-4938-b19f-2128a332ccc4")
-		)
-		(instances
-			(project "Homekey"
-				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/e280ed20-7e15-4ef2-ac9d-516095406e26"
-					(reference "#PWR061")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 250.19 140.97 0)
+		(at 236.22 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6164,7 +5880,7 @@
 		(dnp no)
 		(uuid "27a3727e-09bf-45fd-b330-65dcbeeefa9f")
 		(property "Reference" "#PWR064"
-			(at 250.19 147.32 0)
+			(at 236.22 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6175,7 +5891,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 250.19 144.78 0)
+			(at 236.22 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6185,7 +5901,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 250.19 140.97 0)
+			(at 236.22 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6196,7 +5912,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 250.19 140.97 0)
+			(at 236.22 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6207,7 +5923,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 250.19 140.97 0)
+			(at 236.22 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6231,84 +5947,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 234.95 68.58 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2febaf74-9821-4148-a39e-e1b633d5ce14")
-		(property "Reference" "#PWR060"
-			(at 234.95 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 234.95 72.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 234.95 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 234.95 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 234.95 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "831db429-3ffd-48b7-b16c-60f210c0e086")
-		)
-		(instances
-			(project "Homekey"
-				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/e280ed20-7e15-4ef2-ac9d-516095406e26"
-					(reference "#PWR060")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 250.19 68.58 0)
+		(at 236.22 68.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6318,7 +5957,7 @@
 		(dnp no)
 		(uuid "3547b6a2-6897-4278-801c-43f652c4a862")
 		(property "Reference" "#PWR063"
-			(at 250.19 74.93 0)
+			(at 236.22 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6329,7 +5968,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 250.19 72.39 0)
+			(at 236.22 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6339,7 +5978,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 250.19 68.58 0)
+			(at 236.22 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6350,7 +5989,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 250.19 68.58 0)
+			(at 236.22 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6361,7 +6000,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 250.19 68.58 0)
+			(at 236.22 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7069,7 +6708,7 @@
 				)
 			)
 		)
-		(property "Value" "10nF 50V X7R ±5%"
+		(property "Value" "10nF 50V X7R ±10%"
 			(at 179.07 52.07 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7101,7 +6740,7 @@
 				)
 			)
 		)
-		(property "Description" "10nF 50V X7R ±5% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "10nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 179.07 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -7112,7 +6751,7 @@
 				)
 			)
 		)
-		(property "Note" "10nF 50V X7R ±5%"
+		(property "Note" "10nF 50V X7R ±10%"
 			(at 179.07 57.15 90)
 			(hide yes)
 			(show_name no)
@@ -7123,7 +6762,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
 			(at 179.07 57.15 90)
 			(hide yes)
 			(show_name no)
@@ -7134,7 +6773,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "CC0603JRX7R9BB103"
+		(property "MFR Part No" "0603B103K500NT"
 			(at 179.07 57.15 90)
 			(hide yes)
 			(show_name no)
@@ -7145,7 +6784,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C115056"
+		(property "JLCPCB" "C57112"
 			(at 179.07 57.15 90)
 			(hide yes)
 			(show_name no)
@@ -7167,8 +6806,41 @@
 				)
 			)
 		)
-		(property "JLC Class" "Extended"
+		(property "JLC Class" "Basic"
 			(at 179.07 57.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Rotation Offset" ""
+			(at 179.07 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Ordering" ""
+			(at 179.07 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value_Info" ""
+			(at 179.07 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7794,7 +7466,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 250.19 135.89 180)
+		(at 236.22 135.89 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7804,7 +7476,7 @@
 		(dnp no)
 		(uuid "55bee0e4-ccbd-468b-a2c7-955b9b97602b")
 		(property "Reference" "C43"
-			(at 251.206 133.604 0)
+			(at 237.236 133.604 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7815,7 +7487,7 @@
 			)
 		)
 		(property "Value" "100nF 50V X7R ±10%"
-			(at 245.11 138.43 0)
+			(at 231.14 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7826,7 +7498,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 249.2248 132.08 0)
+			(at 235.2548 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7837,7 +7509,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 250.19 135.89 0)
+			(at 236.22 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7848,7 +7520,7 @@
 			)
 		)
 		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 250.19 135.89 0)
+			(at 236.22 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7859,7 +7531,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 250.19 135.89 0)
+			(at 236.22 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7870,7 +7542,7 @@
 			)
 		)
 		(property "MFR Part No" "CC0603KRX7R9BB104"
-			(at 250.19 135.89 0)
+			(at 236.22 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7881,7 +7553,7 @@
 			)
 		)
 		(property "JLCPCB" "C14663"
-			(at 250.19 135.89 0)
+			(at 236.22 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7892,7 +7564,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at -135.89 76.2 0)
+			(at -149.86 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7903,7 +7575,7 @@
 			)
 		)
 		(property "Digikey" "Yageo, CC0603KRX7R9BB104"
-			(at 250.19 135.89 0)
+			(at 236.22 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7914,7 +7586,7 @@
 			)
 		)
 		(property "Note" "CAP CER 0.1UF 50V X7R 0603"
-			(at 250.19 135.89 0)
+			(at 236.22 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7941,7 +7613,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 267.97 140.97 0)
+		(at 254 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7951,7 +7623,7 @@
 		(dnp no)
 		(uuid "5858c0e9-77ac-4349-aa57-6dca9996a567")
 		(property "Reference" "#PWR066"
-			(at 267.97 147.32 0)
+			(at 254 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7962,7 +7634,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 267.97 144.78 0)
+			(at 254 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7972,7 +7644,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 267.97 140.97 0)
+			(at 254 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7983,7 +7655,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 267.97 140.97 0)
+			(at 254 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7994,7 +7666,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 267.97 140.97 0)
+			(at 254 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9263,7 +8935,7 @@
 				)
 			)
 		)
-		(property "Value" "10nF 50V X7R ±5%"
+		(property "Value" "10nF 50V X7R ±10%"
 			(at 180.34 124.46 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9295,7 +8967,7 @@
 				)
 			)
 		)
-		(property "Description" "10nF 50V X7R ±5% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "10nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 180.34 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -9306,7 +8978,7 @@
 				)
 			)
 		)
-		(property "Note" "10nF 50V X7R ±5%"
+		(property "Note" "10nF 50V X7R ±10%"
 			(at 180.34 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -9317,7 +8989,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
 			(at 180.34 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -9328,7 +9000,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "CC0603JRX7R9BB103"
+		(property "MFR Part No" "0603B103K500NT"
 			(at 180.34 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -9339,7 +9011,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C115056"
+		(property "JLCPCB" "C57112"
 			(at 180.34 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -9350,7 +9022,7 @@
 				)
 			)
 		)
-		(property "JLC Class" "Extended"
+		(property "JLC Class" "Basic"
 			(at -157.48 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -9633,7 +9305,7 @@
 				)
 			)
 		)
-		(property "Value" "15uH"
+		(property "Value" "22uH"
 			(at 199.39 127 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9643,7 +9315,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_Vishay_IHLP-2525"
+		(property "Footprint" "Homekey Footprints:L_Bourns_SRP6030WA"
 			(at 199.39 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -9654,7 +9326,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://file.elecfans.com/web2/M00/4B/65/poYBAGKr7H6Ae_duADZ1M6_yPl8639.pdf"
+		(property "Datasheet" "https://www.bourns.com/data/global/pdfs/SRP6030WA.pdf"
 			(at 199.39 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -9665,7 +9337,7 @@
 				)
 			)
 		)
-		(property "Description" "115mΩ 15uH 3.1A 4.5A Molded Inductor ±20% SMD,7.3x6.6mm Molding Power Inductors ROHS"
+		(property "Description" "150mΩ 2.9A 22uH 3A ±20% SMD,7.1x6.6mm Power Inductors ROHS"
 			(at 199.39 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -9676,7 +9348,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SXN(Shun Xiang Nuo Elec)"
+		(property "Manufacturer" "Bourns"
 			(at 199.39 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -9687,7 +9359,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "SMMS0630-150M"
+		(property "MFR Part No" "SRP6030WA-220M"
 			(at 199.39 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -9698,7 +9370,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C128693"
+		(property "JLCPCB" "C19947690"
 			(at 199.39 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -9720,8 +9392,41 @@
 				)
 			)
 		)
-		(property "Digikey" "118-SRP6030WA-150MCT-ND"
+		(property "Digikey" "118-SRP6030WA-220MCT-ND"
 			(at 199.39 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Rotation Offset" ""
+			(at 199.39 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Ordering" "May not be in stock at JLCPCB"
+			(at 199.39 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value_Info" ""
+			(at 199.39 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9893,7 +9598,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 250.19 63.5 180)
+		(at 236.22 63.5 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9903,7 +9608,7 @@
 		(dnp no)
 		(uuid "8c307da5-e8d8-49b4-966a-55f00d505803")
 		(property "Reference" "C42"
-			(at 250.952 61.214 0)
+			(at 236.982 61.214 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9914,7 +9619,7 @@
 			)
 		)
 		(property "Value" "100nF 50V X7R ±10%"
-			(at 245.11 66.04 0)
+			(at 231.14 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9925,7 +9630,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 249.2248 59.69 0)
+			(at 235.2548 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9936,7 +9641,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 250.19 63.5 0)
+			(at 236.22 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9947,7 +9652,7 @@
 			)
 		)
 		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 250.19 63.5 0)
+			(at 236.22 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9958,7 +9663,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 250.19 63.5 0)
+			(at 236.22 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9969,7 +9674,7 @@
 			)
 		)
 		(property "MFR Part No" "CC0603KRX7R9BB104"
-			(at 250.19 63.5 0)
+			(at 236.22 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9980,7 +9685,7 @@
 			)
 		)
 		(property "JLCPCB" "C14663"
-			(at 250.19 63.5 0)
+			(at 236.22 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9991,7 +9696,7 @@
 			)
 		)
 		(property "Digikey" "Yageo, CC0603KRX7R9BB104"
-			(at 250.19 63.5 0)
+			(at 236.22 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10002,7 +9707,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at 250.19 63.5 0)
+			(at 236.22 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10013,7 +9718,7 @@
 			)
 		)
 		(property "Note" "CAP CER 0.1UF 50V X7R 0603"
-			(at 250.19 63.5 0)
+			(at 236.22 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10349,196 +10054,6 @@
 			(project "Homekey"
 				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/e280ed20-7e15-4ef2-ac9d-516095406e26"
 					(reference "J8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 234.95 135.89 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9bda25a8-6b01-4778-aa25-6109f45b36ed")
-		(property "Reference" "C41"
-			(at 235.712 133.604 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100uF 16V ±10%"
-			(at 229.87 138.43 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-6032-20_AVX-F"
-			(at 233.172 135.89 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 234.95 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "-55℃~+125℃ 100uF 16V 1Ω@100kHz ±10% CASE-C-6032-28(mm) Tantalum Capacitors ROHS"
-			(at 234.95 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "-"
-			(at 234.95 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "±10%"
-			(at 234.95 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFR Part No" "TAJC107K016RNJ"
-			(at 234.95 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB" "C11375"
-			(at 234.95 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC Class" "Extended"
-			(at -143.51 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Rotation Offset" "180"
-			(at 234.95 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey" "Kyocera, TAJC107K016RNJ"
-			(at 234.95 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "100 µF, 16 V, Tantal, Case C / 6032, low ESR"
-			(at 234.95 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Ordering" ""
-			(at 234.95 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value_Info" "1Ω@100kHz"
-			(at 235.204 140.208 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "46106783-e47d-4488-93ab-38fb8e6a6443")
-		)
-		(pin "1"
-			(uuid "23a2e648-ee2c-408d-8443-1971332f85ff")
-		)
-		(instances
-			(project "Homekey"
-				(path "/8ef12b84-4556-413e-8e5a-ce52402aeac0/e280ed20-7e15-4ef2-ac9d-516095406e26"
-					(reference "C41")
 					(unit 1)
 				)
 			)
@@ -11006,7 +10521,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 267.97 63.5 0)
+		(at 254 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11016,7 +10531,7 @@
 		(dnp no)
 		(uuid "b9e684ff-78e7-45b2-8040-6dc584dcae5b")
 		(property "Reference" "C44"
-			(at 268.732 61.214 0)
+			(at 254.762 61.214 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11027,7 +10542,7 @@
 			)
 		)
 		(property "Value" "10uF 25V X5R ±10%"
-			(at 263.906 66.04 0)
+			(at 249.936 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11038,7 +10553,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 268.9352 67.31 0)
+			(at 254.9652 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11049,7 +10564,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 267.97 63.5 0)
+			(at 254 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11060,7 +10575,7 @@
 			)
 		)
 		(property "Description" "10uF 25V X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 267.97 63.5 0)
+			(at 254 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11071,7 +10586,7 @@
 			)
 		)
 		(property "JLCPCB" "C15850"
-			(at 267.97 63.5 0)
+			(at 254 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11082,7 +10597,7 @@
 			)
 		)
 		(property "JLC Class" "Basic"
-			(at 267.97 63.5 0)
+			(at 254 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11093,7 +10608,7 @@
 			)
 		)
 		(property "MFR Part No" "CL21A106KAYNNNE"
-			(at 267.97 63.5 0)
+			(at 254 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11104,7 +10619,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
-			(at 267.97 63.5 0)
+			(at 254 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11115,7 +10630,7 @@
 			)
 		)
 		(property "Note" "CAP CER 10UF 50V X5R 0805"
-			(at 267.97 63.5 0)
+			(at 254 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11126,7 +10641,7 @@
 			)
 		)
 		(property "Digikey" "Murata GRM21BZ71C106KE15L (10 µF, X7R, 16 V, 0805)"
-			(at 267.97 63.5 0)
+			(at 254 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11153,7 +10668,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 267.97 127 0)
+		(at 254 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11163,7 +10678,7 @@
 		(dnp no)
 		(uuid "bb3c1bf4-8e00-49a9-96b5-f6531516654f")
 		(property "Reference" "#PWR070"
-			(at 267.97 130.81 0)
+			(at 254 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11174,7 +10689,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 267.716 122.682 0)
+			(at 253.746 122.682 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11184,7 +10699,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 267.97 127 0)
+			(at 254 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11195,7 +10710,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 267.97 127 0)
+			(at 254 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11206,7 +10721,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 267.97 127 0)
+			(at 254 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11395,7 +10910,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100uF 16V ±10%"
+		(property "Value" "220uF 10V ±20%"
 			(at 214.63 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11406,7 +10921,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-6032-20_AVX-F"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D"
 			(at 217.932 135.89 90)
 			(hide yes)
 			(show_name no)
@@ -11428,7 +10943,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+125℃ 100uF 16V 1Ω@100kHz ±10% CASE-C-6032-28(mm) Tantalum Capacitors ROHS"
+		(property "Description" "-55℃~+105℃ 10V 220uF 25mΩ@100kHz ±20% CASE-D-7343-31(mm) Tantalum Capacitors ROHS"
 			(at 219.71 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -11439,7 +10954,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "-"
+		(property "Manufacturer" "Kemet"
 			(at 219.71 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -11461,7 +10976,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "TAJC107K016RNJ"
+		(property "MFR Part No" "T520D227M010ATE025"
 			(at 219.71 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -11472,7 +10987,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C11375"
+		(property "JLCPCB" "C116743"
 			(at 219.71 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -11505,7 +11020,7 @@
 				)
 			)
 		)
-		(property "Digikey" "Kyocera, TAJC107K016RNJ"
+		(property "Digikey" "Kemet, T591D227M010ATE025"
 			(at 219.71 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -11516,7 +11031,7 @@
 				)
 			)
 		)
-		(property "Note" "100 µF, 16 V, Tantal, Case C / 6032, low ESR"
+		(property "Note" "220 µF, 10 V, 25mΩ@100kHz, ±20%, Tantal Polymer, Case D / 7343, low ESR"
 			(at 219.71 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -11538,7 +11053,7 @@
 				)
 			)
 		)
-		(property "Value_Info" "1Ω@100kHz"
+		(property "Value_Info" "25mΩ@100kHz"
 			(at 219.964 140.208 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12348,7 +11863,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 267.97 68.58 0)
+		(at 254 68.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12358,7 +11873,7 @@
 		(dnp no)
 		(uuid "e0a5bf9e-73c8-4071-87f3-660829019303")
 		(property "Reference" "#PWR065"
-			(at 267.97 74.93 0)
+			(at 254 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12369,7 +11884,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 267.97 72.39 0)
+			(at 254 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12379,7 +11894,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 267.97 68.58 0)
+			(at 254 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12390,7 +11905,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 267.97 68.58 0)
+			(at 254 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12401,7 +11916,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 267.97 68.58 0)
+			(at 254 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12727,7 +12242,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 267.97 54.61 0)
+		(at 254 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12737,7 +12252,7 @@
 		(dnp no)
 		(uuid "f089770a-efe8-4d8c-a6a5-042d68ab8115")
 		(property "Reference" "#PWR069"
-			(at 267.97 58.42 0)
+			(at 254 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12748,7 +12263,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 267.716 50.292 0)
+			(at 253.746 50.292 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12759,7 +12274,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 267.97 54.61 0)
+			(at 254 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12770,7 +12285,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 267.97 54.61 0)
+			(at 254 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12781,7 +12296,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 267.97 54.61 0)
+			(at 254 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13112,7 +12627,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100uF 16V ±10%"
+		(property "Value" "220uF 10V ±20%"
 			(at 214.63 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13123,7 +12638,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-6032-20_AVX-F"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D"
 			(at 217.932 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -13134,7 +12649,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheets.kyocera-avx.com/TAJ.pdf"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_T2073_T59X"
 			(at 219.71 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -13145,7 +12660,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+125℃ 100uF 16V 1Ω@100kHz ±10% CASE-C-6032-28(mm) Tantalum Capacitors ROHS"
+		(property "Description" "-55℃~+105℃ 10V 220uF 25mΩ@100kHz ±20% CASE-D-7343-31(mm) Tantalum Capacitors ROHS"
 			(at 219.71 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -13156,7 +12671,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "-"
+		(property "Manufacturer" "Kemet"
 			(at 219.71 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -13167,7 +12682,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "±10%"
+		(property "Tolerance" "10%"
 			(at 219.71 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -13178,7 +12693,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "TAJC107K016RNJ"
+		(property "MFR Part No" "T520D227M010ATE025"
 			(at 219.71 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -13189,7 +12704,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C11375"
+		(property "JLCPCB" "C116743"
 			(at 219.71 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -13222,7 +12737,7 @@
 				)
 			)
 		)
-		(property "Digikey" "Kyocera, TAJC107K016RNJ"
+		(property "Digikey" "Kemet, T591D227M010ATE025"
 			(at 219.71 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -13233,7 +12748,7 @@
 				)
 			)
 		)
-		(property "Note" "100 µF, 16 V, Tantal, Case C / 6032, low ESR"
+		(property "Note" "220 µF, 10 V, 25mΩ@100kHz, ±20%, Tantal Polymer, Case D / 7343, low ESR"
 			(at 219.71 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -13244,7 +12759,7 @@
 				)
 			)
 		)
-		(property "Ordering" "Digikey recommended for small quantities"
+		(property "Ordering" ""
 			(at 219.71 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -13255,7 +12770,7 @@
 				)
 			)
 		)
-		(property "Value_Info" "1Ω@100kHz"
+		(property "Value_Info" "25mΩ@100kHz"
 			(at 219.964 67.818 0)
 			(show_name no)
 			(do_not_autoplace no)

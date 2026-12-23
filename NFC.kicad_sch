@@ -5353,6 +5353,39 @@
 				)
 			)
 		)
+		(property "JLCPCB Rotation Offset" ""
+			(at 260.35 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Ordering" ""
+			(at 260.35 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value_Info" ""
+			(at 260.35 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "44e1dc19-9269-4174-a570-e72870ea626c")
 		)
@@ -5817,9 +5850,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "1a8a4cfb-5e67-41f6-a0c6-d5f9eccf40a9")
 		(property "Reference" "L1"
@@ -6605,9 +6638,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "3ae62994-6dbd-45b2-b01b-c80fc892c921")
 		(property "Reference" "Y1"
@@ -7089,9 +7122,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "4d3ab225-149a-4951-a99b-47d01ee3c8be")
 		(property "Reference" "L2"
@@ -8383,7 +8416,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+125℃ 1 300mΩ 500mA 600Ω@100MHz ±25% 0805 Ferrite Beads ROHS"
+		(property "Description" "-55℃~+125℃ 1 200mA 450mΩ 600Ω@100MHz ±25% 0603 Ferrite Beads ROHS"
 			(at 140.97 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -8405,7 +8438,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "GZ2012D601TF"
+		(property "MFR Part No" "GZ1608D601TF"
 			(at 140.97 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -8438,7 +8471,7 @@
 				)
 			)
 		)
-		(property "Digikey" "GZ2012D601TF"
+		(property "Digikey" "Sunlord, GZ1608D601TF"
 			(at 140.97 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -11588,7 +11621,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+125℃ 1 300mΩ 500mA 600Ω@100MHz ±25% 0805 Ferrite Beads ROHS"
+		(property "Description" "-55℃~+125℃ 1 200mA 450mΩ 600Ω@100MHz ±25% 0603 Ferrite Beads ROHS"
 			(at 140.97 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -11610,7 +11643,7 @@
 				)
 			)
 		)
-		(property "MFR Part No" "GZ2012D601TF"
+		(property "MFR Part No" "GZ1608D601TF"
 			(at 140.97 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -11643,7 +11676,40 @@
 				)
 			)
 		)
-		(property "Digikey" "GZ2012D601TF"
+		(property "Digikey" "Sunlord, GZ1608D601TF"
+			(at 140.97 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Rotation Offset" ""
+			(at 140.97 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Ordering" ""
+			(at 140.97 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value_Info" ""
 			(at 140.97 34.29 0)
 			(hide yes)
 			(show_name no)
